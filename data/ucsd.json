@@ -597,8 +597,8 @@
     },
     "url:https://aero.wd5.myworkdayjobs.com/external/job/chantilly-va/xmlname-2027-software-engineering-grad-intern_r016759": {
       "eligible": false,
-      "fingerprint": "30ef186e6ad7dfede7e45be1dbf4256b807f02ab229d33de9bc9f0717593b836",
-      "revision": 3
+      "fingerprint": "fb93b96de5852bd1fb28c254c184efe1fd5ee60d316e6fa18d1261c19aac4e9e",
+      "revision": 4
     },
     "url:https://aero.wd5.myworkdayjobs.com/external/job/colorado-springs-co/xmlname-2027-enterprise-performance-modeling-and-simulation-graduate-intern_r016942": {
       "eligible": false,
@@ -19073,18 +19073,18 @@
     },
     "url:https://clearwateranalytics.wd1.myworkdayjobs.com/clearwater_analytics_careers/job/office---new-york/quant-developer-intern_r12182": {
       "eligible": false,
-      "fingerprint": "d11a2e5708e525310470424a1cd0daf2b4e7a1df6bd44daba29eeb3f1a9d9f1d",
-      "revision": 10
+      "fingerprint": "8e002e0a9fe39888585ebe233bd278080955dab5fd3d2d4279532433cfb3bee8",
+      "revision": 11
     },
     "url:https://clearwateranalytics.wd1.myworkdayjobs.com/clearwater_analytics_careers/job/office---new-york/quant-developer-intern_r12183": {
       "eligible": false,
-      "fingerprint": "d11a2e5708e525310470424a1cd0daf2b4e7a1df6bd44daba29eeb3f1a9d9f1d",
-      "revision": 14
+      "fingerprint": "8e002e0a9fe39888585ebe233bd278080955dab5fd3d2d4279532433cfb3bee8",
+      "revision": 15
     },
     "url:https://clearwateranalytics.wd1.myworkdayjobs.com/clearwater_analytics_careers/job/office---new-york/quant-developer-intern_r12184": {
       "eligible": false,
-      "fingerprint": "8e002e0a9fe39888585ebe233bd278080955dab5fd3d2d4279532433cfb3bee8",
-      "revision": 11
+      "fingerprint": "d11a2e5708e525310470424a1cd0daf2b4e7a1df6bd44daba29eeb3f1a9d9f1d",
+      "revision": 12
     },
     "url:https://clearwateranalytics.wd1.myworkdayjobs.com/clearwater_analytics_careers/job/office---new-york/quant-developer-intern_r12185": {
       "eligible": false,
@@ -33830,9 +33830,25 @@
       "revision": 6
     },
     "url:https://hp.wd5.myworkdayjobs.com/exteu-ac-careersite/job/san-francisco-california-united-states-of-america/software-engineering-intern--aiml-platform---hp-iq_uni4800": {
-      "eligible": false,
-      "fingerprint": "2aaf750e84ebbd3a575368718d6b76cea125978c93f0f7a3e4642fd801aed332",
-      "revision": 5
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "hp inc.",
+        "degrees": [
+          "bachelor's"
+        ],
+        "locations": [
+          "san francisco, ca",
+          "sf"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "software engineer intern - aiml platform - hp iq"
+      },
+      "fingerprint": "6da0a879a32cd3ff5728a57b3497bfd85f0ddfa7c1a28e99f2595e7ec91159f0",
+      "revision": 6
     },
     "url:https://hp.wd5.myworkdayjobs.com/exteu-ac-careersite/job/san-francisco-california-united-states-of-america/software-engineering-intern--connectivity---hp-iq_uni4812": {
       "eligible": false,
@@ -34774,6 +34790,32 @@
       "eligible": false,
       "fingerprint": "1d373dfb3173e84df5a26163a3051e8843acfa5960b1093ec528fce3dcfe4a42",
       "revision": 0
+    },
+    "url:https://ibqbjb.fa.ocs.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1/job/155557": {
+      "eligible": true,
+      "evidence": {
+        "category": "",
+        "company": "honeywell",
+        "degrees": [],
+        "locations": [
+          "usa"
+        ],
+        "requirements": [],
+        "terms": [],
+        "title": "software engineer & computer science - summer 2027 intern - us person required"
+      },
+      "fingerprint": "c5b7a157393729af72a9305513c9db01ef7400f855f1dd847e7e6f5361da99b0",
+      "revision": 1
+    },
+    "url:https://ibqbjb.fa.ocs.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1/job/158088": {
+      "eligible": false,
+      "fingerprint": "80c6cac9ac64375468597880db4b8090cee1082d7348780d4f79c8954c0f3db1",
+      "revision": 1
+    },
+    "url:https://ibqbjb.fa.ocs.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1/job/158957": {
+      "eligible": false,
+      "fingerprint": "24d24394c2f71be1dbc8eeec22b4117d21b8520e4588b56ef99959e362c4a9ee",
+      "revision": 1
     },
     "url:https://ibqbjb.fa.ocs.oraclecloud.com/hcmui/candidateexperience/en/sites/honeywell/job/155522": {
       "eligible": true,
@@ -46134,8 +46176,8 @@
     },
     "url:https://jobs.ashbyhq.com/heliux/c71c0650-b6f7-491f-b291-6b280f58ee9c": {
       "eligible": false,
-      "fingerprint": "03a4f1b1ad1801d871a557e4c1b927672550e10e05ab8ccd4f48d510874de33b",
-      "revision": 0
+      "fingerprint": "acc1e3877672dffa8882e0d08f60eb4e41fa411f90ab3061f0bee68028ac0deb",
+      "revision": 1
     },
     "url:https://jobs.ashbyhq.com/heliux/ff2b6f4b-00d0-4afe-b4f5-2dbf443409ef": {
       "eligible": true,
@@ -87222,7 +87264,7 @@
     "https://go.vansh.nyc/hp": "https://jobs.ashbyhq.com/tracelabs/dec74a24-a2d5-46d2-b5b9-e7a4e3f29525/application?embed=true"
   },
   "pending": [],
-  "scan_sequence": 457,
+  "scan_sequence": 458,
   "short_baseline": [
     "https://go.vansh.nyc/8j"
   ],
