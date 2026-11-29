@@ -79537,6 +79537,11 @@
       "fingerprint": "a3049f6027f26068a8438c498c9f3683f34babbec73b190ee471c73841dd7eda",
       "revision": 1
     },
+    "url:https://waterforgood.bamboohr.com/careers/175": {
+      "eligible": false,
+      "fingerprint": "6825f56275afd9275f8f52fef859974350b46f4c8cb869c6365b533f54598900",
+      "revision": 1
+    },
     "url:https://wattswater.wd5.myworkdayjobs.com/intern-external/job/north-andover-ma/product-data-analyst--marketing-intern_10017538": {
       "eligible": true,
       "evidence": {
@@ -79758,6 +79763,24 @@
       },
       "fingerprint": "8cc858508e5588830c5f0dda7d117e755d53430aa4f42e4b1e3eea0e43941455",
       "revision": 3
+    },
+    "url:https://weworkremotely.com/remote-jobs/pinterest-software-engineer-intern-2027-usa": {
+      "eligible": true,
+      "evidence": {
+        "category": "",
+        "company": "pinterest",
+        "degrees": [],
+        "locations": [
+          "united states"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "software engineer intern"
+      },
+      "fingerprint": "839efcdfd33ffe21a6446ec481dc6ea541ce08a596ed42dff9d2e0cdf222a6da",
+      "revision": 1
     },
     "url:https://wexinc.wd5.myworkdayjobs.com/wexinc/job/us---remote/software-engineer-intern_r22542": {
       "eligible": false,
@@ -84278,6 +84301,7 @@
     "https://go.vansh.nyc/1Lk": 454,
     "https://go.vansh.nyc/1Lq": 455,
     "https://go.vansh.nyc/1M2": 456,
+    "https://go.vansh.nyc/1M4": 459,
     "https://go.vansh.nyc/1as": 94,
     "https://go.vansh.nyc/1b9": 94,
     "https://go.vansh.nyc/1bA": 95,
@@ -86018,6 +86042,7 @@
     "https://go.vansh.nyc/1Lk": "https://siemens.avature.net/externaljobs/JobDetail/526477",
     "https://go.vansh.nyc/1Lq": "https://tmobile.wd1.myworkdayjobs.com/external/job/bellevue-washington/summer-2027-software-engineering-internship_req382091",
     "https://go.vansh.nyc/1M2": "https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/BI---AI-Analyst-Intern_26_09294",
+    "https://go.vansh.nyc/1M4": "https://weworkremotely.com/remote-jobs/pinterest-software-engineer-intern-2027-usa",
     "https://go.vansh.nyc/1as": "https://www.tesla.com/careers/search/job/284004",
     "https://go.vansh.nyc/1b9": "https://kla.wd1.myworkdayjobs.com/search/job/Austin-TX/Software-Engineering-Intern_2642004-1",
     "https://go.vansh.nyc/1bA": "https://phf.tbe.taleo.net/phf02/ats/careers/v2/viewRequisition?org=COSTCO&cws=41&rid=10994",
@@ -87264,7 +87289,7 @@
     "https://go.vansh.nyc/hp": "https://jobs.ashbyhq.com/tracelabs/dec74a24-a2d5-46d2-b5b9-e7a4e3f29525/application?embed=true"
   },
   "pending": [],
-  "scan_sequence": 458,
+  "scan_sequence": 459,
   "short_baseline": [
     "https://go.vansh.nyc/8j"
   ],
