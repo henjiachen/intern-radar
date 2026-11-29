@@ -29436,6 +29436,11 @@
       "fingerprint": "44d0da647fe3bff377c948b25dc1a5c16ff260b131f5e5c548953d282c3eb7ca",
       "revision": 1
     },
+    "url:https://go.vansh.nyc/1kx": {
+      "eligible": false,
+      "fingerprint": "db2d6cd78653f958200639cf5e6f5550544d05f9483107ee077bdd762905632c",
+      "revision": 1
+    },
     "url:https://go.vansh.nyc/1la": {
       "eligible": false,
       "fingerprint": "40f3297cde4c375c5460d64c1ab409746f85d1c9080a2af3308fbdd3ba0e8dc5",
@@ -67385,21 +67390,103 @@
       "fingerprint": "517a2dbaf264b7afa3b796851e64780ff6e8a16a6c1ed94d79837354abc9753b",
       "revision": 1
     },
+    "url:https://paypal.wd1.myworkdayjobs.com/jobs/job/san-jose-california-united-states-of-america/data-scientist-intern---summer-2027_r0138582": {
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "paypal",
+        "degrees": [
+          "bachelor's",
+          "master's"
+        ],
+        "locations": [
+          "san jose, ca"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "data scientist intern"
+      },
+      "fingerprint": "925bc6e0e2500fbf2083e98db9639b746106ae1665b34d3e1c5948770ce30f56",
+      "revision": 1
+    },
+    "url:https://paypal.wd1.myworkdayjobs.com/jobs/job/san-jose-california-united-states-of-america/machine-learning-engineer-intern---summer-2027_r0138581": {
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "paypal",
+        "degrees": [
+          "bachelor's",
+          "master's"
+        ],
+        "locations": [
+          "san jose, ca"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "machine learning engineer intern"
+      },
+      "fingerprint": "2d87c5fd4237dad84aec258e865fddd1d6027230ec3cc63dded3bbcd859757aa",
+      "revision": 1
+    },
+    "url:https://paypal.wd1.myworkdayjobs.com/jobs/job/san-jose-california-united-states-of-america/machine-learning-engineer-phd-intern---summer-2027_r0138579": {
+      "eligible": false,
+      "fingerprint": "517a2dbaf264b7afa3b796851e64780ff6e8a16a6c1ed94d79837354abc9753b",
+      "revision": 1
+    },
+    "url:https://paypal.wd1.myworkdayjobs.com/jobs/job/san-jose-california-united-states-of-america/mobile-engineer-intern---summer-2027_r0138583": {
+      "eligible": true,
+      "evidence": {
+        "category": "software",
+        "company": "paypal",
+        "degrees": [
+          "bachelor's",
+          "master's"
+        ],
+        "locations": [
+          "austin, tx",
+          "chicago, il",
+          "omaha, ne",
+          "san jose, ca",
+          "scottsdale, az"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "mobile engineer intern"
+      },
+      "fingerprint": "861db277dd4e3267e623cad53254deb70765d7554dc9950f054e6e39458a74da",
+      "revision": 1
+    },
     "url:https://paypal.wd1.myworkdayjobs.com/jobs/job/san-jose-california-united-states-of-america/software-engineer-intern---summer-2027_r0138586": {
       "eligible": true,
       "evidence": {
-        "category": "",
+        "category": "software",
         "company": "paypal",
-        "degrees": [],
+        "degrees": [
+          "bachelor's",
+          "master's"
+        ],
         "locations": [
-          "san jose, ca +4"
+          "austin, tx",
+          "chicago, il",
+          "omaha, ne",
+          "san jose, ca",
+          "san jose, ca +4",
+          "scottsdale, az"
         ],
         "requirements": [],
-        "terms": [],
-        "title": "software engineer intern - summer 2027"
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "software engineer intern"
       },
-      "fingerprint": "25b4fc6cba7a6fcee5669a4fdc4a07a91dca4f75a08ca47efd182acf32873873",
-      "revision": 1
+      "fingerprint": "b2d7a271010998872fc9e15333298a3e1e64a1cc418083d8409dff6f30690954",
+      "revision": 2
     },
     "url:https://peraton.jibeapply.com/jobs/169665?icims=1": {
       "eligible": true,
@@ -76218,10 +76305,10 @@
         "terms": [
           "summer 2027"
         ],
-        "title": "software engineer intern"
+        "title": "summer 2027 software engineer internship"
       },
-      "fingerprint": "6e1c6c38d2fbfd2a866eb8eebc0871b984a4a58a2e849d42bf2dea9e6663863d",
-      "revision": 2
+      "fingerprint": "55c52072938276928c2a99a4b77073465e6df4574ee678656e68e7567da3dde5",
+      "revision": 3
     },
     "url:https://tmobile.wd1.myworkdayjobs.com/external/job/overland-park-kansas/summer-2027-software-engineering-intern_req381315": {
       "eligible": true,
@@ -77202,25 +77289,44 @@
       "revision": 0
     },
     "url:https://ttmtech.wd5.myworkdayjobs.com/jobs/job/farmingdale-ny/software-engineering-internship_r17948": {
-      "eligible": false,
-      "fingerprint": "d6c49f51b55bfa41927b5862dc4868a913aef4bf966dc053f77fb191820c3bc3",
-      "revision": 0
+      "eligible": true,
+      "evidence": {
+        "category": "software",
+        "company": "ttm technologies",
+        "degrees": [
+          "bachelor's"
+        ],
+        "locations": [
+          "farmingdale, ny"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "software engineer intern"
+      },
+      "fingerprint": "41a3264fb826e514021b5b4b8dda66738cfde2d23118a5fa03944d32f7c69e7c",
+      "revision": 1
     },
     "url:https://ttmtech.wd5.myworkdayjobs.com/jobs/job/syracuse-ny/software-engineering-intern---summer-2027_r18253": {
       "eligible": true,
       "evidence": {
-        "category": "",
+        "category": "software",
         "company": "ttm technologies",
-        "degrees": [],
+        "degrees": [
+          "bachelor's"
+        ],
         "locations": [
           "syracuse, ny"
         ],
         "requirements": [],
-        "terms": [],
-        "title": "software engineering intern - summer 2027"
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "software engineer intern"
       },
-      "fingerprint": "784ad0470a5f94955701bb02aad4a6fa8aff511f0bc30cc4940a3d3de24446e3",
-      "revision": 0
+      "fingerprint": "d49888a60534c554cf1651566539649c8c3867862f91a937de93ae5006fdf8a1",
+      "revision": 1
     },
     "url:https://twosigma.avature.net/careers/jobdetail/14016": {
       "eligible": false,
@@ -84302,6 +84408,7 @@
     "https://go.vansh.nyc/1Lq": 455,
     "https://go.vansh.nyc/1M2": 456,
     "https://go.vansh.nyc/1M4": 459,
+    "https://go.vansh.nyc/1M5": 460,
     "https://go.vansh.nyc/1as": 94,
     "https://go.vansh.nyc/1b9": 94,
     "https://go.vansh.nyc/1bA": 95,
@@ -86043,6 +86150,7 @@
     "https://go.vansh.nyc/1Lq": "https://tmobile.wd1.myworkdayjobs.com/external/job/bellevue-washington/summer-2027-software-engineering-internship_req382091",
     "https://go.vansh.nyc/1M2": "https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/BI---AI-Analyst-Intern_26_09294",
     "https://go.vansh.nyc/1M4": "https://weworkremotely.com/remote-jobs/pinterest-software-engineer-intern-2027-usa",
+    "https://go.vansh.nyc/1M5": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-NY/Software-Engineering-Intern---Summer-2027_R18253",
     "https://go.vansh.nyc/1as": "https://www.tesla.com/careers/search/job/284004",
     "https://go.vansh.nyc/1b9": "https://kla.wd1.myworkdayjobs.com/search/job/Austin-TX/Software-Engineering-Intern_2642004-1",
     "https://go.vansh.nyc/1bA": "https://phf.tbe.taleo.net/phf02/ats/careers/v2/viewRequisition?org=COSTCO&cws=41&rid=10994",
@@ -87289,7 +87397,7 @@
     "https://go.vansh.nyc/hp": "https://jobs.ashbyhq.com/tracelabs/dec74a24-a2d5-46d2-b5b9-e7a4e3f29525/application?embed=true"
   },
   "pending": [],
-  "scan_sequence": 459,
+  "scan_sequence": 460,
   "short_baseline": [
     "https://go.vansh.nyc/8j"
   ],
