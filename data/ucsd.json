@@ -39598,28 +39598,9 @@
       "revision": 0
     },
     "url:https://job-boards.greenhouse.io/eqtcorporation/jobs/5462562008": {
-      "eligible": true,
-      "evidence": {
-        "category": "ai/ml/data",
-        "company": "eqt corporation",
-        "degrees": [
-          "bachelor's",
-          "master's"
-        ],
-        "locations": [
-          "remote",
-          "remote in usa",
-          "united states"
-        ],
-        "requirements": [],
-        "terms": [
-          "n/a",
-          "summer 2027"
-        ],
-        "title": "ai intern"
-      },
-      "fingerprint": "526ac375cf3b7caaa147210fe67103ff37d22bf16162fd7cbae0a4ba883e8107",
-      "revision": 1
+      "eligible": false,
+      "fingerprint": "043d732c714672432107a35c12137c6219495df27c58b978b3d82c70aacb30ae",
+      "revision": 2
     },
     "url:https://job-boards.greenhouse.io/eudia/jobs/4020078009": {
       "eligible": false,
@@ -76326,10 +76307,10 @@
         "terms": [
           "summer 2027"
         ],
-        "title": "software engineer intern"
+        "title": "summer 2027 software engineering intern"
       },
-      "fingerprint": "6e1c6c38d2fbfd2a866eb8eebc0871b984a4a58a2e849d42bf2dea9e6663863d",
-      "revision": 2
+      "fingerprint": "d0d4d0695a5b5bfba718da3f08798c706ff4bd5272a07baf745dda793207bffb",
+      "revision": 3
     },
     "url:https://tmobile.wd1.myworkdayjobs.com/external/job/overland-park-kansas/summer-2027-software-engineering-intern_req381362": {
       "eligible": true,
@@ -87397,7 +87378,7 @@
     "https://go.vansh.nyc/hp": "https://jobs.ashbyhq.com/tracelabs/dec74a24-a2d5-46d2-b5b9-e7a4e3f29525/application?embed=true"
   },
   "pending": [],
-  "scan_sequence": 460,
+  "scan_sequence": 461,
   "short_baseline": [
     "https://go.vansh.nyc/8j"
   ],
