@@ -5638,6 +5638,7 @@
           "master's"
         ],
         "locations": [
+          "boston",
           "boston, ma"
         ],
         "requirements": [],
@@ -5646,8 +5647,8 @@
         ],
         "title": "quantitative developer intern"
       },
-      "fingerprint": "4a461a67a42322d86a0205da4efd76377722a95dd7a1a050128cf94b2ed46c81",
-      "revision": 9
+      "fingerprint": "9e0ccc2dd27465744b12c763db00ae456d5e24ebf3462ddd0ff6a90f163fbaa1",
+      "revision": 10
     },
     "url:https://arrowstreetcapital.wd5.myworkdayjobs.com/campus_careers/job/boston/software-engineer-intern--summer-2027_r1561": {
       "eligible": true,
@@ -5658,6 +5659,7 @@
           "bachelor's"
         ],
         "locations": [
+          "boston",
           "boston, ma"
         ],
         "requirements": [],
@@ -5666,8 +5668,8 @@
         ],
         "title": "software engineer intern"
       },
-      "fingerprint": "537bf968139523d33edbdc4b577a2f36bd6a47cbcf2ac3e67ccb785ba0fb7627",
-      "revision": 10
+      "fingerprint": "b7ccaaa7202416c3b7b4a5c6a04960c979e259b669b8e0521dd85396ebf7bbf5",
+      "revision": 11
     },
     "url:https://artofproblemsolving.com/careers/job/8199296003?gh_jid=8199296003": {
       "eligible": true,
@@ -6705,20 +6707,9 @@
       "revision": 0
     },
     "url:https://ats.rippling.com/rippling/jobs/f9de04c3-e2c5-41f9-8e46-a0684707f89d": {
-      "eligible": true,
-      "evidence": {
-        "category": "",
-        "company": "rippling",
-        "degrees": [],
-        "locations": [
-          "san francisco, ca"
-        ],
-        "requirements": [],
-        "terms": [],
-        "title": "machine learning software engineer intern - summer 2027"
-      },
-      "fingerprint": "b599e281202e6af94b015ca50a415954a42aac1698b50b71ddcfa190adaa53e0",
-      "revision": 2
+      "eligible": false,
+      "fingerprint": "0e1ec8c565a50abb92833b2bc33561db6b1465640eeccbb8aa34fa36bb7355f3",
+      "revision": 3
     },
     "url:https://ats.rippling.com/smarty/jobs/9bdebab0-e5e9-49d3-b995-cdaa62796be6": {
       "eligible": false,
@@ -45504,6 +45495,29 @@
       "fingerprint": "31fdcedc42cf4e61fa77454fa1003dd0408f3e7eaba5a5924edcbfa80050d730",
       "revision": 0
     },
+    "url:https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008": {
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "seven research",
+        "degrees": [
+          "bachelor's",
+          "master's",
+          "phd"
+        ],
+        "locations": [
+          "new york, ny",
+          "nyc"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "machine learning engineer intern"
+      },
+      "fingerprint": "0641a27bb955599d17dca73b861bf50ede335e4e4f8e222231b3e1186323e5e7",
+      "revision": 1
+    },
     "url:https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721682006": {
       "eligible": true,
       "evidence": {
@@ -70276,10 +70290,10 @@
         "terms": [
           "summer 2027"
         ],
-        "title": "software engineer intern"
+        "title": "2027 software engineering intern - chandler az"
       },
-      "fingerprint": "4163230942e2670dfc22d2683d220b784112b1e3597e14f1042f19cc12ee3151",
-      "revision": 1
+      "fingerprint": "9119c07e61c71f6cf1c3432ca254f72c2fdf8e361b448ff9babdacb9c099e870",
+      "revision": 2
     },
     "url:https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/united-states-california-azusa/xmlname-2027-software-engineer-intern---azusa-ca_r10257903": {
       "eligible": true,
@@ -77435,6 +77449,11 @@
     "url:https://roche.wd3.myworkdayjobs.com/roche-ext/job/santa-clara/xmlname-2027-summer-intern---computational-science_202611-130266": {
       "eligible": false,
       "fingerprint": "69f11ad02b8b2c01140e3cff7dd1a46f6690f7ad4e5884cdd5f1e196bfc54fb8",
+      "revision": 1
+    },
+    "url:https://roche.wd3.myworkdayjobs.com/roche-ext/job/santa-clara/xmlname-2027-summer-intern---roche-diagnostic-solution--rds---computational-science-and-informatics--csi----pathology-lab-solution_202611-129666": {
+      "eligible": false,
+      "fingerprint": "a430b98335b13d8a90fc4f9aec5ebd8005f782df3358f91b4656b57059ef807a",
       "revision": 1
     },
     "url:https://roche.wd3.myworkdayjobs.com/roche-ext/job/santa-clara/xmlname-2027-summer-intern---software-applications-and-pipelines--r-d-internal-solutions--computational-science-and-informatics-_202611-128312": {
@@ -91666,6 +91685,7 @@
     "https://go.vansh.nyc/1T4": 471,
     "https://go.vansh.nyc/1T5": 471,
     "https://go.vansh.nyc/1T7": 471,
+    "https://go.vansh.nyc/1Tc": 472,
     "https://go.vansh.nyc/1as": 94,
     "https://go.vansh.nyc/1b9": 94,
     "https://go.vansh.nyc/1bA": 95,
@@ -93578,6 +93598,7 @@
     "https://go.vansh.nyc/1T4": "https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e",
     "https://go.vansh.nyc/1T5": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4712568",
     "https://go.vansh.nyc/1T7": "https://amazon.jobs/en/jobs/10621265/software-engineering-intern",
+    "https://go.vansh.nyc/1Tc": "https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008",
     "https://go.vansh.nyc/1as": "https://www.tesla.com/careers/search/job/284004",
     "https://go.vansh.nyc/1b9": "https://kla.wd1.myworkdayjobs.com/search/job/Austin-TX/Software-Engineering-Intern_2642004-1",
     "https://go.vansh.nyc/1bA": "https://phf.tbe.taleo.net/phf02/ats/careers/v2/viewRequisition?org=COSTCO&cws=41&rid=10994",
@@ -94824,7 +94845,7 @@
     "https://go.vansh.nyc/hp": "https://jobs.ashbyhq.com/tracelabs/dec74a24-a2d5-46d2-b5b9-e7a4e3f29525/application?embed=true"
   },
   "pending": [],
-  "scan_sequence": 471,
+  "scan_sequence": 472,
   "short_baseline": [
     "https://go.vansh.nyc/8j"
   ],
