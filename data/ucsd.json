@@ -5638,6 +5638,7 @@
           "master's"
         ],
         "locations": [
+          "boston",
           "boston, ma"
         ],
         "requirements": [],
@@ -5646,8 +5647,8 @@
         ],
         "title": "quantitative developer intern"
       },
-      "fingerprint": "4a461a67a42322d86a0205da4efd76377722a95dd7a1a050128cf94b2ed46c81",
-      "revision": 11
+      "fingerprint": "9e0ccc2dd27465744b12c763db00ae456d5e24ebf3462ddd0ff6a90f163fbaa1",
+      "revision": 12
     },
     "url:https://arrowstreetcapital.wd5.myworkdayjobs.com/campus_careers/job/boston/software-engineer-intern--summer-2027_r1561": {
       "eligible": true,
@@ -5658,6 +5659,7 @@
           "bachelor's"
         ],
         "locations": [
+          "boston",
           "boston, ma"
         ],
         "requirements": [],
@@ -5666,8 +5668,8 @@
         ],
         "title": "software engineer intern"
       },
-      "fingerprint": "537bf968139523d33edbdc4b577a2f36bd6a47cbcf2ac3e67ccb785ba0fb7627",
-      "revision": 12
+      "fingerprint": "b7ccaaa7202416c3b7b4a5c6a04960c979e259b669b8e0521dd85396ebf7bbf5",
+      "revision": 13
     },
     "url:https://artofproblemsolving.com/careers/job/8199296003?gh_jid=8199296003": {
       "eligible": true,
@@ -12390,6 +12392,24 @@
       "fingerprint": "f7b96aae51d85ee60541e540c6353bbd05f7d462bcf7c617e3898d35f97d36a1",
       "revision": 1
     },
+    "url:https://careers-capbluecross.icims.com/jobs/5237/job": {
+      "eligible": true,
+      "evidence": {
+        "category": "",
+        "company": "capital blue cross",
+        "degrees": [],
+        "locations": [
+          "harrisburg, pa"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "ai-assisted development intern"
+      },
+      "fingerprint": "1a6021b9d0f0a3a0dcd518f4a6fcabbf816c8c0bd392fdd02830a041d283572b",
+      "revision": 1
+    },
     "url:https://careers-capbluecross.icims.com/jobs/5241/job": {
       "eligible": true,
       "evidence": {
@@ -18032,6 +18052,11 @@
       "fingerprint": "bf3c31ca636daac27bd40b3d4e5f87e316aaced3979b310a335cd986d75a0fc1",
       "revision": 1
     },
+    "url:https://careers.skyworksinc.com/job/apopka-database-intern-fl-32703/1443734000?ats=successfactors": {
+      "eligible": false,
+      "fingerprint": "e96f4bc845dca2e8b9545195a24aa2f69cb5ecbaa844e2eff7da08b710496508",
+      "revision": 1
+    },
     "url:https://careers.skyworksinc.com/job/austin-intern-tx-78702/1431938900?ats=successfactors": {
       "eligible": false,
       "fingerprint": "b844fbf70fcfe1fd9704d73abffc4e5281d5e30fea88adf1f5c4236ae6bda9fb",
@@ -18042,9 +18067,86 @@
       "fingerprint": "04b3787f80725c3c19dde4a6dd3c67f73f81ea3de892a730c7ea00956fa772d8",
       "revision": 1
     },
+    "url:https://careers.skyworksinc.com/job/greensboro-software-engineering-intern-nc-27409/1444250500?ats=successfactors": {
+      "eligible": false,
+      "fingerprint": "b844fbf70fcfe1fd9704d73abffc4e5281d5e30fea88adf1f5c4236ae6bda9fb",
+      "revision": 1
+    },
+    "url:https://careers.skyworksinc.com/job/hillsboro-audio-ai-engineering-intern-summer-2027-or-97006/1419829600?ats=successfactors": {
+      "eligible": false,
+      "fingerprint": "ac33125c2a9b76f638cbff49104960f21e5d18e65308400a26256fd4f5abf889",
+      "revision": 1
+    },
     "url:https://careers.skyworksinc.com/job/hillsboro-firmware-co-op-or-97006/1453487200?ats=successfactors": {
       "eligible": false,
       "fingerprint": "08bb5e6030f41fd425d3446057ab931974e51b81d0e08b154934c3967fc8b484",
+      "revision": 1
+    },
+    "url:https://careers.skyworksinc.com/job/irvine-agentic-mixed-signal-verification-platform-winterspring-co-op-(jan-june-'27)-ca-92617/1433417400?ats=successfactors": {
+      "eligible": false,
+      "fingerprint": "867a3c4151144343f353192287309a1dd263175f83d1007039829a18832a81bf",
+      "revision": 1
+    },
+    "url:https://careers.skyworksinc.com/job/irvine-aiml-intern-ca-92617/1433610500?ats=successfactors": {
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "skyworks",
+        "degrees": [],
+        "locations": [
+          "united states"
+        ],
+        "requirements": [],
+        "terms": [
+          "fall 2027",
+          "summer 2027",
+          "winter 2027"
+        ],
+        "title": "ai/ml intern"
+      },
+      "fingerprint": "1cb2ecbeb528620151f17694435b000295ba39a73139900e7b320bb26e716737",
+      "revision": 1
+    },
+    "url:https://careers.skyworksinc.com/job/irvine-data-engineering-summerfall-co-op-(june-dec-'27)-ca-92617/1424302600?ats=successfactors": {
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "skyworks",
+        "degrees": [
+          "bachelor's",
+          "master's"
+        ],
+        "locations": [
+          "united states"
+        ],
+        "requirements": [],
+        "terms": [
+          "fall 2027",
+          "summer 2027"
+        ],
+        "title": "data engineering co-op"
+      },
+      "fingerprint": "5cf8bd2d28e1a54ac7704701366eea6b1af7d911fed7340f22317af57bdf28ef",
+      "revision": 1
+    },
+    "url:https://careers.te.com/job/webster-software-engineering-intern-ny-14580-9709/1440124000?ats=successfactors": {
+      "eligible": true,
+      "evidence": {
+        "category": "hardware",
+        "company": "te connectivity",
+        "degrees": [
+          "bachelor's"
+        ],
+        "locations": [
+          "webster, ny"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "software engineer intern"
+      },
+      "fingerprint": "db811384f6f01ec68629dcac1c014dc6cd343a13c6342ce45e8099f05c1f2b5a",
       "revision": 1
     },
     "url:https://careers.tranetechnologies.com/global/en/job/jr-15648": {
@@ -32248,6 +32350,11 @@
       "fingerprint": "e69f4d8cb52a35367a935af519035af1cca963e7747d31b478c6c4c7410cd0c4",
       "revision": 1
     },
+    "url:https://go.vansh.nyc/1tw": {
+      "eligible": false,
+      "fingerprint": "29f51a1fe893d4a438d6b8d817154455011731aa2c6a1317d89e6be81ecbe5af",
+      "revision": 1
+    },
     "url:https://go.vansh.nyc/1un": {
       "eligible": false,
       "fingerprint": "7b2c9dfb3cb5d860060984f4cb6352147c4616995c43e0130e8b7da59ed968ea",
@@ -38873,6 +38980,11 @@
       "eligible": false,
       "fingerprint": "3df9acabcdb4714babd8a1de770cf3cd073b6555e2d840750504021274486c80",
       "revision": 0
+    },
+    "url:https://intel.wd1.myworkdayjobs.com/external/job/us-oregon-hillsboro/gpu-compiler-engineering-intern_jr0287517": {
+      "eligible": false,
+      "fingerprint": "a4758f35ce0b0a222abf006e81ff7af37f5239c8b879f18deece00c51407cd93",
+      "revision": 1
     },
     "url:https://intel.wd1.myworkdayjobs.com/external/job/us-oregon-hillsboro/research-phd-intern---ai-systems_jr0289305": {
       "eligible": false,
@@ -53882,6 +53994,11 @@
       "fingerprint": "832ca2f613f2b10e854c4ad0c5bc3b9a585aa789963d2f4dbc105115d7bd9208",
       "revision": 1
     },
+    "url:https://jobs.colgate.com/job/new-york-data-analyst-&-visualization-intern-ny-10001/1454046500?ats=successfactors": {
+      "eligible": false,
+      "fingerprint": "3986031ccdf74fd63110f2db5336c47432d5433c770d0808702e79aaf74e55ab",
+      "revision": 1
+    },
     "url:https://jobs.colgate.com/job/overland-park-cx-measurement-analyst-intern-ks-66062/1432946400?ats=successfactors": {
       "eligible": true,
       "evidence": {
@@ -58434,8 +58551,8 @@
     },
     "url:https://jobs.lever.co/tri/11da7518-14d4-4960-a3aa-57dc010f3642": {
       "eligible": false,
-      "fingerprint": "2d194927112347c12882bcada1a17da430fb484a2fa67653268c893ee1e57015",
-      "revision": 5
+      "fingerprint": "78d4a5391f025708517285014215a8f6ba9edb7029053b0b9db2d81dcd309f8d",
+      "revision": 6
     },
     "url:https://jobs.lever.co/tri/11f5b186-4016-43b8-b180-12ec70f95149": {
       "eligible": false,
@@ -58575,8 +58692,8 @@
     },
     "url:https://jobs.lever.co/tri/9c48b236-e6ad-4b97-9380-c675e5432415": {
       "eligible": false,
-      "fingerprint": "8c96e22d34aaaaafc3e78779459bd4cc837c17893e5e6231a09ae0e0bb27666c",
-      "revision": 6
+      "fingerprint": "7898f6e2db406de440b4c83fd492870f4f88acbe69a4d56d88452f99f0fc4f56",
+      "revision": 7
     },
     "url:https://jobs.lever.co/tri/ad346610-e4a6-4cd2-a357-11d731b136a2": {
       "eligible": false,
@@ -91857,6 +91974,7 @@
     "https://go.vansh.nyc/1Tj": 473,
     "https://go.vansh.nyc/1Tm": 473,
     "https://go.vansh.nyc/1Tp": 473,
+    "https://go.vansh.nyc/1Tx": 475,
     "https://go.vansh.nyc/1as": 94,
     "https://go.vansh.nyc/1b9": 94,
     "https://go.vansh.nyc/1bA": 95,
@@ -93776,6 +93894,7 @@
     "https://go.vansh.nyc/1Tj": "https://usfoods.wd1.myworkdayjobs.com/en-US/usfoodscareersexternal/job/Rosemont-IL/Intern---Application-Developer--Hybrid--Onsite---Remote-_R284447",
     "https://go.vansh.nyc/1Tm": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Data-Science-Intern--Summer-2027-_R189304",
     "https://go.vansh.nyc/1Tp": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036",
+    "https://go.vansh.nyc/1Tx": "https://careers-capbluecross.icims.com/jobs/5237/intern-ai-assisted-development/job",
     "https://go.vansh.nyc/1as": "https://www.tesla.com/careers/search/job/284004",
     "https://go.vansh.nyc/1b9": "https://kla.wd1.myworkdayjobs.com/search/job/Austin-TX/Software-Engineering-Intern_2642004-1",
     "https://go.vansh.nyc/1bA": "https://phf.tbe.taleo.net/phf02/ats/careers/v2/viewRequisition?org=COSTCO&cws=41&rid=10994",
@@ -95022,7 +95141,7 @@
     "https://go.vansh.nyc/hp": "https://jobs.ashbyhq.com/tracelabs/dec74a24-a2d5-46d2-b5b9-e7a4e3f29525/application?embed=true"
   },
   "pending": [],
-  "scan_sequence": 474,
+  "scan_sequence": 475,
   "short_baseline": [
     "https://go.vansh.nyc/8j"
   ],
