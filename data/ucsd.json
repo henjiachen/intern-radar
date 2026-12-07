@@ -20814,8 +20814,8 @@
     },
     "url:https://clearwateranalytics.wd1.myworkdayjobs.com/clearwater_analytics_careers/job/office---new-york/quant-developer-intern_r12183": {
       "eligible": false,
-      "fingerprint": "d11a2e5708e525310470424a1cd0daf2b4e7a1df6bd44daba29eeb3f1a9d9f1d",
-      "revision": 18
+      "fingerprint": "8e002e0a9fe39888585ebe233bd278080955dab5fd3d2d4279532433cfb3bee8",
+      "revision": 19
     },
     "url:https://clearwateranalytics.wd1.myworkdayjobs.com/clearwater_analytics_careers/job/office---new-york/quant-developer-intern_r12184": {
       "eligible": false,
@@ -20824,8 +20824,8 @@
     },
     "url:https://clearwateranalytics.wd1.myworkdayjobs.com/clearwater_analytics_careers/job/office---new-york/quant-developer-intern_r12185": {
       "eligible": false,
-      "fingerprint": "8e002e0a9fe39888585ebe233bd278080955dab5fd3d2d4279532433cfb3bee8",
-      "revision": 11
+      "fingerprint": "d11a2e5708e525310470424a1cd0daf2b4e7a1df6bd44daba29eeb3f1a9d9f1d",
+      "revision": 12
     },
     "url:https://clearwateranalytics.wd1.myworkdayjobs.com/clearwater_analytics_careers/job/office---seattle/gen-ai-intern_r12193": {
       "eligible": true,
@@ -32336,8 +32336,27 @@
       "revision": 1
     },
     "url:https://go.vansh.nyc/1te": {
+      "eligible": true,
+      "evidence": {
+        "category": "",
+        "company": "capital de recherche tower",
+        "degrees": [],
+        "locations": [
+          "montreal, canada",
+          "omaha, ne"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "machine learning intern"
+      },
+      "fingerprint": "061fd724d102358c86eac78eae6aa5ff0ec3452dd65dbe90a58c66d8f995e7de",
+      "revision": 2
+    },
+    "url:https://go.vansh.nyc/1tj": {
       "eligible": false,
-      "fingerprint": "870c73e5db3c4533a284e8703307aae496f77a72224ee51385aa6f73ee397c8a",
+      "fingerprint": "d00a623304e3f1dfc508dc33df843b51c5e9ebab1d5188a2a6e8a7accb6ec41e",
       "revision": 1
     },
     "url:https://go.vansh.nyc/1tn": {
@@ -54817,6 +54836,24 @@
       "fingerprint": "a4b738e83505ae3aab846c194dd18991044bb4cb1f2ee0e369d621966c971662",
       "revision": 1
     },
+    "url:https://jobs.dover.com/semianalysis/92a27ba4-b4e4-42e2-b427-26918df47b58": {
+      "eligible": true,
+      "evidence": {
+        "category": "",
+        "company": "semianalysis",
+        "degrees": [],
+        "locations": [
+          "san francisco, ca"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "ai tokenomics intern"
+      },
+      "fingerprint": "cb74423e43d2096e68c89595a1b38f6a06066fd4e6ff0da053eaeef9188ade96",
+      "revision": 1
+    },
     "url:https://jobs.dover.com/semianalysis/fc7fae10-0e48-4c21-bd72-09791d0a308f": {
       "eligible": true,
       "evidence": {
@@ -67644,6 +67681,11 @@
       "fingerprint": "ef4f4a8d7f27b184a734141d29eb407daa10c07284a610ea054921700c12a70a",
       "revision": 1
     },
+    "url:https://lockheedmartin.eightfold.ai/careers/job/996477971944": {
+      "eligible": false,
+      "fingerprint": "1f9ae568324e68eecc06b710c761694df836dcd3a527754b0befbc10c3146577",
+      "revision": 1
+    },
     "url:https://lockheedmartin.eightfold.ai/careers/job/996477984584": {
       "eligible": false,
       "fingerprint": "ef5e4d15d59cc75403c779f4c0b1a3cd52bd403e78f4686f8752b5a38da36c98",
@@ -70228,6 +70270,11 @@
       "eligible": false,
       "fingerprint": "9c8cc12f5792ebe1b9b5325528a4e09d0d41992672a056fa638ce43aeb3c893b",
       "revision": 0
+    },
+    "url:https://ncr.wd1.myworkdayjobs.com/ext_intern/job/atlanta-ga-usa/software-engineer-intern--_r0158553-2": {
+      "eligible": false,
+      "fingerprint": "997459c4e9a61e888a1dc6f6c0000b21240f04e0a64040902dbc5cc47c550ef0",
+      "revision": 1
     },
     "url:https://ncr.wd1.myworkdayjobs.com/ext_us/job/atlanta-ga-usa/software-engineer-intern--_r0158553-3": {
       "eligible": true,
@@ -73496,6 +73543,26 @@
         "title": "software developer intern - software engineer - costco travel"
       },
       "fingerprint": "533f1818057a7e902d8dd03cd069efd99c18614102b498b592821e3e449b04fd",
+      "revision": 1
+    },
+    "url:https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/bedford-massachusetts-united-states/intern---service-operations---bedford--ma---summer-2027_596710": {
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "philips",
+        "degrees": [
+          "bachelor's"
+        ],
+        "locations": [
+          "bedford, ma"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "service operations intern"
+      },
+      "fingerprint": "584bf9eeb452f935d9a7c96cf443127baa8932c794a6318310beee5ac01e5540",
       "revision": 1
     },
     "url:https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/bothell-washington-united-states/intern---ai-agentic-embedded-software-development---bothell--wa---summer-2027_594989": {
@@ -78087,6 +78154,22 @@
       "eligible": false,
       "fingerprint": "1217c83af03e7447e57e1ca2877ad6575617ea6414777a419c347bfc467e00b2",
       "revision": 2
+    },
+    "url:https://rockwellautomation.wd1.myworkdayjobs.com/external_rockwell_automation/job/united-states-of-america-mayfield-heights/spring-2027-co-op--embedded-software-engineer--january-2027---august-2027-_r26-3473-1": {
+      "eligible": true,
+      "evidence": {
+        "category": "",
+        "company": "rockwell automation",
+        "degrees": [],
+        "locations": [
+          "usa"
+        ],
+        "requirements": [],
+        "terms": [],
+        "title": "co-op - embedded software engineer - jun - dec 2027"
+      },
+      "fingerprint": "e6b23801aae966f5a01145601801117c48c55d072e51a9a6918e00a32aabd4e7",
+      "revision": 1
     },
     "url:https://rockwellautomation.wd1.myworkdayjobs.com/external_rockwell_automation/job/waterloo-ontario-canada/co-op--robotics-research---data-engineering--otto-at-rockwell-automation-_r26-6871-1": {
       "eligible": false,
@@ -91967,6 +92050,7 @@
     "https://go.vansh.nyc/1T4": 471,
     "https://go.vansh.nyc/1T5": 471,
     "https://go.vansh.nyc/1T7": 471,
+    "https://go.vansh.nyc/1TB": 476,
     "https://go.vansh.nyc/1Tc": 472,
     "https://go.vansh.nyc/1Te": 473,
     "https://go.vansh.nyc/1Tf": 473,
@@ -93887,6 +93971,7 @@
     "https://go.vansh.nyc/1T4": "https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e",
     "https://go.vansh.nyc/1T5": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4712568",
     "https://go.vansh.nyc/1T7": "https://amazon.jobs/en/jobs/10621265/software-engineering-intern",
+    "https://go.vansh.nyc/1TB": "https://jobs.dover.com/semianalysis/92a27ba4-b4e4-42e2-b427-26918df47b58",
     "https://go.vansh.nyc/1Tc": "https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008",
     "https://go.vansh.nyc/1Te": "https://careers-reyescocacola.icims.com/jobs/42962/job?in_iframe=1",
     "https://go.vansh.nyc/1Tf": "https://careers-reyescocacola.icims.com/jobs/42963/job?in_iframe=1",
@@ -95141,7 +95226,7 @@
     "https://go.vansh.nyc/hp": "https://jobs.ashbyhq.com/tracelabs/dec74a24-a2d5-46d2-b5b9-e7a4e3f29525/application?embed=true"
   },
   "pending": [],
-  "scan_sequence": 475,
+  "scan_sequence": 476,
   "short_baseline": [
     "https://go.vansh.nyc/8j"
   ],
