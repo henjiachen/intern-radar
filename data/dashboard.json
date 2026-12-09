@@ -437,15 +437,15 @@
       "graduation_status": "unknown",
       "id": "a75fb3934f6b1028e051422d6a3cf744dce13bf5d8d9a10e8877d26965f246f1",
       "locations": [
-        "Canada",
         "Santa Clara, CA",
+        "Canada",
         "United States"
       ],
       "posted_at": "2026-11-25",
       "priority": 7,
       "priority_program": false,
-      "source": "simplify",
-      "title": "Software Engineer Intern - Simulation Technology",
+      "source": "vanshb03",
+      "title": "Software Engineer Intern, Simulation Technology",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineering-Intern--Simulation-Technology---Summer-2027_JR2029531"
     },
     {
@@ -4100,6 +4100,21 @@
       "url": "https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Software-Developer-Internship_R_2121"
     },
     {
+      "company": "Autonomique",
+      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
+      "graduation_status": "unknown",
+      "id": "5c1317442db11e9fd7b1de87eaa71d8d1c6533ed672748357c817944076e4afc",
+      "locations": [
+        "Menlo Park, CA"
+      ],
+      "posted_at": "2026-12-09",
+      "priority": 11,
+      "priority_program": false,
+      "source": "vanshb03",
+      "title": "Robotics/Physical AI Manipulation Intern",
+      "url": "https://jobs.dover.com/autonomique/207ff871-e11d-4f40-9563-aa7374014009"
+    },
+    {
       "company": "AutoZone",
       "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
       "graduation_status": "unknown",
@@ -5241,36 +5256,6 @@
       "company": "Booz Allen",
       "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
       "graduation_status": "unknown",
-      "id": "5e4064aee528ab5a01489f15aff726e2bf956df4bc796d0b5205ee01cc55c86c",
-      "locations": [
-        "Albuquerque, NM"
-      ],
-      "posted_at": "2026-10-26",
-      "priority": 11,
-      "priority_program": false,
-      "source": "simplify",
-      "title": "Software Developer Intern",
-      "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Albuquerque-NM/University---2027-Summer-Games-Software-Developer-Intern---Albuquerque--NM_R0252335"
-    },
-    {
-      "company": "Booz Allen",
-      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
-      "graduation_status": "unknown",
-      "id": "b198302e089663e2e78b1881839f5469e5bcd547ed2f0f088da8b51953f6c6bc",
-      "locations": [
-        "Honolulu, HI"
-      ],
-      "posted_at": "2026-09-01",
-      "priority": 11,
-      "priority_program": false,
-      "source": "simplify",
-      "title": "Software Developer Intern - University",
-      "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Honolulu-HI/University---2027-Summer-Games-Software-Developer-Intern---Honolulu--HI_R0248393"
-    },
-    {
-      "company": "Booz Allen",
-      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
-      "graduation_status": "unknown",
       "id": "b01b673affcbc9df9c4b82b8d95dbb3388816a67a4f644a650dbcbf1091d45ab",
       "locations": [
         "Dayton, OH"
@@ -5298,6 +5283,21 @@
       "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Colorado-Springs-CO/University---2027-Summer-Games-Systems-Engineer-Intern---Colorado-Springs--CO_R0248368"
     },
     {
+      "company": "Booz Allen",
+      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
+      "graduation_status": "unknown",
+      "id": "b198302e089663e2e78b1881839f5469e5bcd547ed2f0f088da8b51953f6c6bc",
+      "locations": [
+        "Honolulu, HI"
+      ],
+      "posted_at": "2026-12-08",
+      "priority": 11,
+      "priority_program": false,
+      "source": "speedyapply",
+      "title": "University - 2027 Summer Games Software Developer Intern - Honolulu - HI",
+      "url": "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/Honolulu-HI/University---2027-Summer-Games-Software-Developer-Intern---Honolulu--HI_R0248393"
+    },
+    {
       "company": "Booz Allen Hamilton",
       "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
       "graduation_status": "unknown",
@@ -5311,6 +5311,21 @@
       "source": "vanshb03",
       "title": "Quantum Computing Research Intern",
       "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/University---Summer-2027-Quantum-Computing-Research-Intern_R0249046"
+    },
+    {
+      "company": "Booz Allen Hamilton",
+      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
+      "graduation_status": "unknown",
+      "id": "5e4064aee528ab5a01489f15aff726e2bf956df4bc796d0b5205ee01cc55c86c",
+      "locations": [
+        "Albuquerque, NM"
+      ],
+      "posted_at": "2026-10-26",
+      "priority": 11,
+      "priority_program": false,
+      "source": "vanshb03",
+      "title": "Software Developer Intern, Games",
+      "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Albuquerque-NM/University---2027-Summer-Games-Software-Developer-Intern---Albuquerque--NM_R0252335"
     },
     {
       "company": "Booz Allen Hamilton",
@@ -5518,7 +5533,7 @@
       "posted_at": "2026-12-08",
       "priority": 11,
       "priority_program": false,
-      "source": "simplify",
+      "source": "vanshb03",
       "title": "Software Engineer Intern",
       "url": "https://bostonscientific.eightfold.ai/careers/job/563602813542891"
     },
@@ -6821,25 +6836,6 @@
       "url": "https://boards.greenhouse.io/capitaltg/jobs/5281563007?gh_jid=5281563007"
     },
     {
-      "company": "CareBridge",
-      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
-      "graduation_status": "unknown",
-      "id": "30dc4a6f2c8d18433af5616a26da704a32627443ef1b1b887b0233852858c41f",
-      "locations": [
-        "Indianapolis, IN",
-        "Richmond, VA",
-        "Chicago, IL",
-        "Mason, OH",
-        "Atlanta, GA"
-      ],
-      "posted_at": "2026-12-04",
-      "priority": 11,
-      "priority_program": false,
-      "source": "simplify",
-      "title": "Engineering Intern",
-      "url": "https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Engineering-Undergraduate-Intern---Summer-2027_JR209081-2"
-    },
-    {
       "company": "CareSource",
       "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
       "graduation_status": "unknown",
@@ -7263,6 +7259,21 @@
       "source": "simplify",
       "title": "Embedded Software Engineer Intern",
       "url": "https://jobs.lever.co/CesiumAstro/e3abc815-107d-4206-8a83-dd02932e2361/apply"
+    },
+    {
+      "company": "Charles Schwab",
+      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
+      "graduation_status": "unknown",
+      "id": "980a5ddedfab579585fc36d4b78b120e56ddb2f01d57aa675f7ecb06944bedef",
+      "locations": [
+        "Southlake, TX"
+      ],
+      "posted_at": "2026-12-04",
+      "priority": 11,
+      "priority_program": false,
+      "source": "speedyapply",
+      "title": "2027 Model Risk Software Engineering Intern - Southlake Only",
+      "url": "https://career-schwab.icims.com/jobs/126262/2027-model-risk-software-engineering-intern-%28southlake-only%29/job"
     },
     {
       "company": "Charta Health",
@@ -7825,21 +7836,6 @@
       "source": "greenhouse",
       "title": "Software Engineer Intern (2027) - Austin, TX",
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8199958?gh_jid=8199958"
-    },
-    {
-      "company": "CME Group",
-      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
-      "graduation_status": "unknown",
-      "id": "e1d4312a80387a7302cd98a17f408b0b86456893e4c1ce0f67302846b93bdf09",
-      "locations": [
-        "Chicago, IL"
-      ],
-      "posted_at": "2026-12-03",
-      "priority": 11,
-      "priority_program": false,
-      "source": "simplify",
-      "title": "Data & Analytics Intern",
-      "url": "https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Chicago---20-S-Wacker/Data---Analytics-Intern---Summer-2027_35094"
     },
     {
       "company": "CNA Insurance",
@@ -9731,6 +9727,21 @@
       "company": "Emerson Electric",
       "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
       "graduation_status": "unknown",
+      "id": "ea3609aecd8644630dd49c18fd2c22c494f74daa374e3a89271b608d89cd00c2",
+      "locations": [
+        "Austin, TX"
+      ],
+      "posted_at": "2026-12-09",
+      "priority": 11,
+      "priority_program": false,
+      "source": "simplify",
+      "title": "Cloud Software Engineer Intern",
+      "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008995"
+    },
+    {
+      "company": "Emerson Electric",
+      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
+      "graduation_status": "unknown",
       "id": "80b7b584d2a67194f5ac3333bc80fc10e1891b10db7c80eb890d636767eb8a8f",
       "locations": [
         "Austin, TX"
@@ -10120,6 +10131,22 @@
       "source": "greenhouse",
       "title": "AI Programmer Intern",
       "url": "https://epicgames.com/careers/jobs/6251540004?gh_jid=6251540004"
+    },
+    {
+      "company": "EPRI",
+      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
+      "graduation_status": "unknown",
+      "id": "b355db818fb9b66c0f909f359b90a2139ede58790219fc532877dc059647d247",
+      "locations": [
+        "Remote in USA",
+        "Charlotte, NC"
+      ],
+      "posted_at": "2026-12-09",
+      "priority": 11,
+      "priority_program": false,
+      "source": "simplify",
+      "title": "Energy Supply Student Internship: Data Analytics and Data Science Intern",
+      "url": "https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209"
     },
     {
       "company": "EQT Corporation",
@@ -13686,21 +13713,6 @@
       "url": "https://careers-i3-corps.icims.com/jobs/5819/software-engineering-internship/job"
     },
     {
-      "company": "iA",
-      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
-      "graduation_status": "unknown",
-      "id": "bf9e5bae842d4e5d95c794e702aa06d046bc65eafdb52816544cd3ddf451b56b",
-      "locations": [
-        "Indianapolis, IN"
-      ],
-      "posted_at": "2026-11-20",
-      "priority": 11,
-      "priority_program": false,
-      "source": "simplify",
-      "title": "Software Data Engineer Intern",
-      "url": "https://workforcenow.adp.com/job?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936413732_1"
-    },
-    {
       "company": "IAT Insurance Group",
       "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
       "graduation_status": "unknown",
@@ -16154,7 +16166,7 @@
       "posted_at": "2026-10-12",
       "priority": 11,
       "priority_program": false,
-      "source": "simplify",
+      "source": "vanshb03",
       "title": "Embedded Software Engineer Intern",
       "url": "https://lifefitness.wd1.myworkdayjobs.com/searchLFN/job/Schaumburg-IL-60173/Embedded-Software-Intern_JR-025276"
     },
@@ -19781,32 +19793,31 @@
       "company": "Patreon",
       "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
       "graduation_status": "unknown",
-      "id": "f0add18ab72de215877e65640a987e1489bc6088d30e4e2783ba89f8b0fd93e5",
+      "id": "b9ac00e27c49b89bd2eb05e4d1d3173808ab5fc059c95e61ff3e978b2bc1d08e",
       "locations": [
-        "SF",
-        "NYC"
+        "San Francisco, CA"
       ],
-      "posted_at": "2026-10-19",
+      "posted_at": "2026-10-20",
       "priority": 11,
       "priority_program": false,
-      "source": "simplify",
-      "title": "Software Engineer Intern",
-      "url": "https://jobs.ashbyhq.com/patreon/71f644bc-0873-4d62-a599-bd64405d6587/application?embed=true"
+      "source": "speedyapply",
+      "title": "Software Engineering Intern - Summer 2027",
+      "url": "https://jobs.ashbyhq.com/patreon/cefe07ab-ba4f-48cc-86b9-a88b1859a95c"
     },
     {
       "company": "Patreon",
       "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
       "graduation_status": "unknown",
-      "id": "b9ac00e27c49b89bd2eb05e4d1d3173808ab5fc059c95e61ff3e978b2bc1d08e",
+      "id": "f0add18ab72de215877e65640a987e1489bc6088d30e4e2783ba89f8b0fd93e5",
       "locations": [
-        "NYC"
+        "San Francisco, CA"
       ],
-      "posted_at": "2026-10-19",
+      "posted_at": "2026-10-20",
       "priority": 11,
       "priority_program": false,
-      "source": "simplify",
-      "title": "Software Engineer Intern",
-      "url": "https://jobs.ashbyhq.com/patreon/cefe07ab-ba4f-48cc-86b9-a88b1859a95c/application?embed=true"
+      "source": "speedyapply",
+      "title": "Software Engineering Intern - Summer 2027",
+      "url": "https://jobs.ashbyhq.com/patreon/71f644bc-0873-4d62-a599-bd64405d6587"
     },
     {
       "company": "PayPal",
@@ -21514,6 +21525,21 @@
       "url": "https://apply.workable.com/raveaerospace/j/CB75F1E391"
     },
     {
+      "company": "Raytheon",
+      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
+      "graduation_status": "unknown",
+      "id": "f93a74923f74c11f1a05df40d3f682f94a7c564b3340ab49444eccf282b4a82a",
+      "locations": [
+        "East Hartford, CT"
+      ],
+      "posted_at": "2026-12-04",
+      "priority": 11,
+      "priority_program": false,
+      "source": "speedyapply",
+      "title": "Intern Summer 2027 - Engineering - Agile Software Development - Onsite",
+      "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Intern-Summer-2027----Engineering---Agile-Software-Development---Onsite_01884052"
+    },
+    {
       "company": "Realm",
       "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
       "graduation_status": "unknown",
@@ -21888,6 +21914,21 @@
       "source": "vanshb03",
       "title": "Software Engineer Intern, Microservice Developer",
       "url": "https://cbha.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8580"
+    },
+    {
+      "company": "Riot Games",
+      "graduation_detail": "\u2796 No grad year found in the available description",
+      "graduation_status": "not_found",
+      "id": "4c4a74f1335e3064e8c0d234aec8f8c166fdb9d325ccb894b9838e3402ae9aa5",
+      "locations": [
+        "Los Angeles, USA"
+      ],
+      "posted_at": "2026-11-10",
+      "priority": 11,
+      "priority_program": false,
+      "source": "greenhouse",
+      "title": "Motion Graphics Art Intern - Summer 2027",
+      "url": "https://www.riotgames.com/en/work-with-us/job/8356815?gh_jid=8356815"
     },
     {
       "company": "Rivian",
@@ -24769,21 +24810,6 @@
       "url": "https://recruiting2.ultipro.com/sta1003stark/jobboard/aa9d7813-93e5-4731-9f45-8ccb56bea5fd/opportunitydetail?opportunityid=dffb5d69-1f21-45e3-8929-c8a4746e349a"
     },
     {
-      "company": "State of North Carolina",
-      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
-      "graduation_status": "unknown",
-      "id": "1e70e16ab2433bf9cdb974fa9e5125337f6c7350cafc577c5fcf692010997289",
-      "locations": [
-        "Raleigh, NC"
-      ],
-      "posted_at": "2026-12-07",
-      "priority": 11,
-      "priority_program": false,
-      "source": "simplify",
-      "title": "Groundwater Quality Data & Visualization Intern",
-      "url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Groundwater-Quality-Data---Visualization-Intern_JR-129687"
-    },
-    {
       "company": "State of Wisconsin Investment Board",
       "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
       "graduation_status": "unknown",
@@ -25256,21 +25282,6 @@
       "company": "T-Mobile",
       "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
       "graduation_status": "unknown",
-      "id": "39ee7ab963dd471e7474b9b032ff37dd4decf860e34123769eff21d75d8a057d",
-      "locations": [
-        "Overland Park, KS"
-      ],
-      "posted_at": "2026-12-02",
-      "priority": 11,
-      "priority_program": false,
-      "source": "simplify",
-      "title": "Software Engineer Intern",
-      "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ383981"
-    },
-    {
-      "company": "T-Mobile",
-      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
-      "graduation_status": "unknown",
       "id": "b553087b5af7efb355fc3dee69ebe339cd957d916782a11fc14d76c7ee1298b5",
       "locations": [
         "Atlanta, GA"
@@ -25311,21 +25322,6 @@
       "source": "simplify",
       "title": "Software Engineering AI & Data Intelligence Intern",
       "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364"
-    },
-    {
-      "company": "T-Mobile",
-      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
-      "graduation_status": "unknown",
-      "id": "9f5f97b93426fafd4f1268fcf3f964df13fc8ca6c04ba0efdb91b0a0ae57f26b",
-      "locations": [
-        "Atlanta, GA"
-      ],
-      "posted_at": "2026-12-02",
-      "priority": 11,
-      "priority_program": false,
-      "source": "simplify",
-      "title": "Software Engineering Intern",
-      "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383974"
     },
     {
       "company": "T-Mobile",
@@ -25402,21 +25398,6 @@
       "source": "simplify",
       "title": "Digital Firmware Engineer Intern",
       "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009"
-    },
-    {
-      "company": "Tactile Medical",
-      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
-      "graduation_status": "unknown",
-      "id": "7f7841d388a946b3dfb9f0c3c26c5ad188db5514bc35246cba82f547e823ccae",
-      "locations": [
-        "Minneapolis, MN"
-      ],
-      "posted_at": "2026-12-03",
-      "priority": 11,
-      "priority_program": false,
-      "source": "simplify",
-      "title": "Payer Relations Intern",
-      "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4533061009"
     },
     {
       "company": "Takeda",
@@ -26819,6 +26800,21 @@
       "company": "TikTok",
       "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
       "graduation_status": "unknown",
+      "id": "03c2994d0305527efa4a3fedadc4ba552344bdc275fbca9df0f6870add99c1c1",
+      "locations": [
+        "San Jose, CA"
+      ],
+      "posted_at": "2026-11-07",
+      "priority": 11,
+      "priority_program": false,
+      "source": "speedyapply",
+      "title": "Client Security & Data Foundation Software Engineer - Intern - TikTok BRIC - 2027 Start",
+      "url": "https://lifeattiktok.com/search/7705023349533346101"
+    },
+    {
+      "company": "TikTok",
+      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
+      "graduation_status": "unknown",
       "id": "990307c88346e0a5cf62285e18812b0a9afe1f7d4e9ee51049df1f6af1aa76ab",
       "locations": [
         "San Jose, CA"
@@ -26829,6 +26825,21 @@
       "source": "simplify",
       "title": "Client Solutions Intern",
       "url": "https://lifeattiktok.com/search/7677467052537776437"
+    },
+    {
+      "company": "TikTok",
+      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
+      "graduation_status": "unknown",
+      "id": "c31d015041a1cf47ceba6c163838eaafa0cf2cd66902c14f1cc96907d5564934",
+      "locations": [
+        "Miami, FL"
+      ],
+      "posted_at": "2026-09-14",
+      "priority": 11,
+      "priority_program": false,
+      "source": "simplify",
+      "title": "Client Solutions Manager Intern - GBS-LATAM",
+      "url": "https://lifeattiktok.com/search/7684612598114240821"
     },
     {
       "company": "TikTok",
@@ -28772,6 +28783,23 @@
       "source": "simplify",
       "title": "Software Development Intern - Summer 2027",
       "url": "https://jobs.jobvite.com/tylertech/job/oMAPAfwv?nl=1&nl=1&fr=false"
+    },
+    {
+      "company": "Tyler Technologies",
+      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
+      "graduation_status": "unknown",
+      "id": "16dc7eb93500aa9ee329c737c74f4d38d27446e7f659c60289b0fca943b5f5ad",
+      "locations": [
+        "Yarmouth, ME",
+        "Orono, ME",
+        "Falmouth, ME"
+      ],
+      "posted_at": "2026-09-21",
+      "priority": 11,
+      "priority_program": false,
+      "source": "simplify",
+      "title": "Software Development Intern - Summer 2027",
+      "url": "https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false"
     },
     {
       "company": "Uber",
@@ -30895,9 +30923,9 @@
       "url": "https://elkay.wd1.myworkdayjobs.com/Elkay_External/job/Milwaukee-WI/Sales-Analytics-Intern--Summer-2027-_REQ-020015-1"
     }
   ],
-  "last_checked": "2026-12-09T00:47:34.402796+00:00",
+  "last_checked": "2026-12-09T12:52:11.616171+00:00",
   "profile": "UCSD freshman \u00b7 CS \u00b7 Summer 2027 \u00b7 US",
-  "source_failures": 8,
+  "source_failures": 6,
   "sources_checked": 104,
   "version": 1
 }
