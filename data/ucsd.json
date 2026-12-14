@@ -6000,6 +6000,7 @@
           "master's"
         ],
         "locations": [
+          "boston",
           "boston, ma"
         ],
         "requirements": [],
@@ -6008,8 +6009,8 @@
         ],
         "title": "quantitative developer intern"
       },
-      "fingerprint": "4a461a67a42322d86a0205da4efd76377722a95dd7a1a050128cf94b2ed46c81",
-      "revision": 17
+      "fingerprint": "9e0ccc2dd27465744b12c763db00ae456d5e24ebf3462ddd0ff6a90f163fbaa1",
+      "revision": 18
     },
     "url:https://arrowstreetcapital.wd5.myworkdayjobs.com/campus_careers/job/boston/software-engineer-intern--summer-2027_r1561": {
       "eligible": true,
@@ -6020,6 +6021,7 @@
           "bachelor's"
         ],
         "locations": [
+          "boston",
           "boston, ma"
         ],
         "requirements": [],
@@ -6028,8 +6030,8 @@
         ],
         "title": "software engineer intern"
       },
-      "fingerprint": "537bf968139523d33edbdc4b577a2f36bd6a47cbcf2ac3e67ccb785ba0fb7627",
-      "revision": 18
+      "fingerprint": "b7ccaaa7202416c3b7b4a5c6a04960c979e259b669b8e0521dd85396ebf7bbf5",
+      "revision": 19
     },
     "url:https://artofproblemsolving.com/careers/job/8199296003?gh_jid=8199296003": {
       "eligible": true,
@@ -12946,6 +12948,24 @@
       "fingerprint": "44b2b3c6b7d9b3c36ae00fd70341a8e4686b0a3ca232a963bf0849f3bef1170a",
       "revision": 1
     },
+    "url:https://career5.successfactors.eu/career?career_ns=job_listing&company=bbraunprd&rcm_site_locale=en_US&career_job_req_id=15360": {
+      "eligible": true,
+      "evidence": {
+        "category": "",
+        "company": "b. braun group",
+        "degrees": [],
+        "locations": [
+          "allentown, pa"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "software engineering intern"
+      },
+      "fingerprint": "8a64e9d21a80ae28fd9592cf8b540301e2617a3c7e634031c21c02f413728c6d",
+      "revision": 1
+    },
     "url:https://career5.successfactors.eu/career?career_ns=job_listing&company=paccarinc&career_job_req_id=73733": {
       "eligible": true,
       "evidence": {
@@ -13106,6 +13126,24 @@
         "title": "ibm i developer intern"
       },
       "fingerprint": "6f830924618146b58f10f6a77aee957e98e181d0b69a26c7555225b018718292",
+      "revision": 1
+    },
+    "url:https://career8.successfactors.com/career?career_ns=job_listing&company=hmc1&rcm_site_locale=en_US&career_job_req_id=4651": {
+      "eligible": true,
+      "evidence": {
+        "category": "",
+        "company": "hyundai motor company",
+        "degrees": [],
+        "locations": [
+          "superior charter township, mi"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "adas perception & ml engineering intern"
+      },
+      "fingerprint": "3595535a39037251a428f1daa423e58abc22391e9fa9fa15347a941902765bd4",
       "revision": 1
     },
     "url:https://careers-alliedconsultants.icims.com/jobs/8815/job": {
@@ -22707,6 +22745,11 @@
       "fingerprint": "5874da62cf31a966a027d03b39064d193c96030ea7d08acdd4d507f9b46b39d7",
       "revision": 3
     },
+    "url:https://connellypartners.bamboohr.com/careers/223": {
+      "eligible": false,
+      "fingerprint": "534544ceb2a287ed3932dc6300c4c700567f7bbeb0c9e0bdd853e2379e88d3dd",
+      "revision": 1
+    },
     "url:https://conning.wd503.myworkdayjobs.com/conningcareers/job/hartford-ct/investment-data-analyst-intern--summer-2027-_jr1136": {
       "eligible": true,
       "evidence": {
@@ -30686,16 +30729,17 @@
           "master's"
         ],
         "locations": [
-          "sunnyvale, ca +1"
+          "sunnyvale, ca",
+          "warren, mi"
         ],
         "requirements": [],
         "terms": [
           "summer 2027"
         ],
-        "title": "2027 summer intern - software engineer - av/ai platform"
+        "title": "software engineer intern - av/ai platform"
       },
-      "fingerprint": "1aca05aee3642b67217f8ad35e798ef089dd9fe9599d1110a4080a3d473c0437",
-      "revision": 10
+      "fingerprint": "94bc3a2a03e48ca86377a0116b24f906f1b2ca0da01453a78036546cdd49df64",
+      "revision": 11
     },
     "url:https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/milford-michigan-united-states-of-america/xmlname-2027-summer-intern--systems-engineer--asd_jr-202621989": {
       "eligible": true,
@@ -34786,6 +34830,11 @@
     "url:https://go.vansh.nyc/1yo": {
       "eligible": false,
       "fingerprint": "467dc8cab015e359a4edce64e039c6c6b37a1a0008e2fbae4b6d61e4308f2aa6",
+      "revision": 1
+    },
+    "url:https://go.vansh.nyc/1zb": {
+      "eligible": false,
+      "fingerprint": "5064fe448e655afe4300e45129b5c498e12733966f6a5e680851619991c99314",
       "revision": 1
     },
     "url:https://go.vansh.nyc/1zj": {
@@ -62880,12 +62929,13 @@
         ],
         "requirements": [],
         "terms": [
+          "n/a",
           "summer 2027"
         ],
-        "title": "it intern, ai & transformation"
+        "title": "it intern: ai & transformation"
       },
-      "fingerprint": "34791e38959dab816a15ee9632ec811812d98c9012f56bfa9cd1ecbf97749e9b",
-      "revision": 2
+      "fingerprint": "f880c935b598b7dc2be41abbc398f0ba2dd6f9c244e77fe2035d951a42abc447",
+      "revision": 3
     },
     "url:https://jobs.lever.co/wepclinical/8d3a77c2-5606-4d32-8532-7dbb1abde1d2": {
       "eligible": false,
@@ -63931,6 +63981,24 @@
         "title": "business intelligence analytics intern"
       },
       "fingerprint": "0a669be307d79155d6f2832466c9947c2dfb6362cc5958b666c37845310150eb",
+      "revision": 1
+    },
+    "url:https://jobs.siemens.com/en_us/externaljobs/jobdetail/531805": {
+      "eligible": true,
+      "evidence": {
+        "category": "",
+        "company": "siemens",
+        "degrees": [],
+        "locations": [
+          "huntsville, al"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "software & quality assurance intern, ebs"
+      },
+      "fingerprint": "47601f39ae5e2209d58aa4e4c79e80628e8112bfd48c370f06d40504c75d4ea2",
       "revision": 1
     },
     "url:https://jobs.smartrecruiters.com/abbvie/3743990014697918": {
@@ -66492,6 +66560,42 @@
       "fingerprint": "ca5a26238df87f5816b24d9fbedc445ee448f5fd55da628a7a3eeea9c2567557",
       "revision": 1
     },
+    "url:https://jobs.sw.siemens.com/burlington-ma/strategic-student-program-software-development-intern-summer-2027-eda-hav/07fd71156c38495db429d63087885dd2/job": {
+      "eligible": true,
+      "evidence": {
+        "category": "",
+        "company": "siemens digital industries software",
+        "degrees": [],
+        "locations": [
+          "burlington, ma"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "strategic student program software development intern, eda hav"
+      },
+      "fingerprint": "a46d9621e8414dfaec9faf03de116eefd57ca1b698b5ac03042d06c5ef67dfab",
+      "revision": 1
+    },
+    "url:https://jobs.sw.siemens.com/burlington-ma/strategic-student-program-software-development-intern-summer-2027-eda/600d40ae68e34de4859be459c8a2cd0f/job": {
+      "eligible": true,
+      "evidence": {
+        "category": "",
+        "company": "siemens digital industries software",
+        "degrees": [],
+        "locations": [
+          "burlington, ma"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "strategic student program software development intern, eda"
+      },
+      "fingerprint": "5eae184e93fd867c3fcb0e80eeabf0f235b31c238d62091edb3eb2fc17557689",
+      "revision": 1
+    },
     "url:https://jobs.sw.siemens.com/charlotte-mi/strategic-student-program-digital-enterprise-software-applications-internship-summer-2027-gscs/8d89e3d2343a4e86bc85950cd3257b3b/job": {
       "eligible": true,
       "evidence": {
@@ -66546,6 +66650,24 @@
       "fingerprint": "441a6e2a3a498cf5c2a99524cf37d03d582cbf840c0aa12ed7d1b0791e0e4165",
       "revision": 1
     },
+    "url:https://jobs.sw.siemens.com/livonia-mi/strategic-student-program-software-development-intern-lcs-summer-2027/54a9ef5c3cf549b6a306594311d9f988/job": {
+      "eligible": true,
+      "evidence": {
+        "category": "",
+        "company": "siemens digital industries software",
+        "degrees": [],
+        "locations": [
+          "livonia, mi"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "strategic student program software development intern, lcs"
+      },
+      "fingerprint": "4e08ed0965dc56130ff6e96ae0977f94c8b9f3687328ee9898e6742a4a27a47b",
+      "revision": 1
+    },
     "url:https://jobs.sw.siemens.com/santa-clara-ca/strategic-student-program-digital-enterprise-software-applications-internship-summer-2027-gscs/fceb0583ce384c588a8ef85ee092b6fa/job": {
       "eligible": true,
       "evidence": {
@@ -66562,6 +66684,24 @@
         "title": "strategic student program digital enterprise software applications intern"
       },
       "fingerprint": "50c4f895d3d7e3142f995eed0329391853b3e3025dd9f6594e45eefc0a47717b",
+      "revision": 1
+    },
+    "url:https://jobs.sw.siemens.com/troy-mi/strategic-student-program-software-development-intern-lcs-summer-2027/3d30b96280204973afe2ee4ebabe3f28/job": {
+      "eligible": true,
+      "evidence": {
+        "category": "",
+        "company": "siemens digital industries software",
+        "degrees": [],
+        "locations": [
+          "troy, mi"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "strategic student program software development intern, lcs"
+      },
+      "fingerprint": "1b8141ea804c411ea57b79d2ba0cde537542df90235dd0f1c98c783d4d87af01",
       "revision": 1
     },
     "url:https://jobs.trilogyhs.com/jobs/213634?icims=1&lang=en-us": {
@@ -81433,6 +81573,24 @@
         "title": "ai application developer intern"
       },
       "fingerprint": "c49f5a7667881581e407dccac6383b7956b85ceee1b77a1ab1a12c085a2ab8f2",
+      "revision": 1
+    },
+    "url:https://recruiting.paylocity.com/recruiting/jobs/details/4730450?listingId=d527ad39-680d-45fa-9178-38a81898aec2": {
+      "eligible": true,
+      "evidence": {
+        "category": "",
+        "company": "united imaging",
+        "degrees": [],
+        "locations": [
+          "bellevue, wa"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "ai engineer intern"
+      },
+      "fingerprint": "9c5cde59dfffed22e1b0c654d50106eab336b75b06e303f2c8c76cacdfc9e614",
       "revision": 1
     },
     "url:https://recruiting.ultipro.ca/ham5000hamm/jobboard/d886e470-2a21-498f-9532-54d7b09cb302/opportunitydetail?opportunityId=2c69a2b5-1c1a-42cf-8ade-e9c1e0822ab6": {
@@ -98698,6 +98856,14 @@
     "https://go.vansh.nyc/1Yy": 485,
     "https://go.vansh.nyc/1Yz": 485,
     "https://go.vansh.nyc/1Z3": 487,
+    "https://go.vansh.nyc/1Z4": 488,
+    "https://go.vansh.nyc/1Z5": 488,
+    "https://go.vansh.nyc/1Z7": 488,
+    "https://go.vansh.nyc/1Zg": 488,
+    "https://go.vansh.nyc/1Zh": 488,
+    "https://go.vansh.nyc/1Zi": 488,
+    "https://go.vansh.nyc/1Zj": 488,
+    "https://go.vansh.nyc/1Zk": 488,
     "https://go.vansh.nyc/1as": 94,
     "https://go.vansh.nyc/1b9": 94,
     "https://go.vansh.nyc/1bA": 95,
@@ -100752,6 +100918,14 @@
     "https://go.vansh.nyc/1Yy": "https://amazon.jobs/en/jobs/10621267/software-engineering-intern",
     "https://go.vansh.nyc/1Yz": "https://job-boards.greenhouse.io/spacekinetic/jobs/5482826008",
     "https://go.vansh.nyc/1Z3": "https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Vehicle-Software-and-Diagnostics-Engineer-WA-98273-9671/1465258333",
+    "https://go.vansh.nyc/1Z4": "https://career8.successfactors.com/career?career_ns=job_listing&company=hmc1&rcm_site_locale=en_US&career_job_req_id=4651",
+    "https://go.vansh.nyc/1Z5": "https://career5.successfactors.eu/career?career_ns=job_listing&company=bbraunprd&rcm_site_locale=en_US&career_job_req_id=15360",
+    "https://go.vansh.nyc/1Z7": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531805",
+    "https://go.vansh.nyc/1Zg": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730450?listingId=d527ad39-680d-45fa-9178-38a81898aec2",
+    "https://go.vansh.nyc/1Zh": "https://jobs.sw.siemens.com/burlington-ma/strategic-student-program-software-development-intern-summer-2027-eda-hav/07FD71156C38495DB429D63087885DD2/job",
+    "https://go.vansh.nyc/1Zi": "https://jobs.sw.siemens.com/troy-mi/strategic-student-program-software-development-intern-lcs-summer-2027/3D30B96280204973AFE2EE4EBABE3F28/job",
+    "https://go.vansh.nyc/1Zj": "https://jobs.sw.siemens.com/livonia-mi/strategic-student-program-software-development-intern-lcs-summer-2027/54A9EF5C3CF549B6A306594311D9F988/job",
+    "https://go.vansh.nyc/1Zk": "https://jobs.sw.siemens.com/burlington-ma/strategic-student-program-software-development-intern-summer-2027-eda/600D40AE68E34DE4859BE459C8A2CD0F/job",
     "https://go.vansh.nyc/1as": "https://www.tesla.com/careers/search/job/284004",
     "https://go.vansh.nyc/1b9": "https://kla.wd1.myworkdayjobs.com/search/job/Austin-TX/Software-Engineering-Intern_2642004-1",
     "https://go.vansh.nyc/1bA": "https://phf.tbe.taleo.net/phf02/ats/careers/v2/viewRequisition?org=COSTCO&cws=41&rid=10994",
@@ -101998,7 +102172,7 @@
     "https://go.vansh.nyc/hp": "https://jobs.ashbyhq.com/tracelabs/dec74a24-a2d5-46d2-b5b9-e7a4e3f29525/application?embed=true"
   },
   "pending": [],
-  "scan_sequence": 487,
+  "scan_sequence": 488,
   "short_baseline": [
     "https://go.vansh.nyc/8j"
   ],
