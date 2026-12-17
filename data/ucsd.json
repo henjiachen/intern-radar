@@ -890,6 +890,11 @@
       "fingerprint": "13517f032b2e7a41a101d101c222e74e00f282f46fae836dd444775bf544ec55",
       "revision": 0
     },
+    "url:https://ag.wd3.myworkdayjobs.com/airbus/job/grand-prairie-tx/short-term-internship---support---services-data-analyst_jr10465376": {
+      "eligible": false,
+      "fingerprint": "113695a98d3bdcd06f74177b05b3b0749ae4a11997c9fb6667801b097346cccd",
+      "revision": 1
+    },
     "url:https://ag.wd3.myworkdayjobs.com/airbus/job/wichita-ks/long-term-internship---engineering-applications-developer_jr10458337": {
       "eligible": false,
       "fingerprint": "58dbf9d8955e4831921d1d49c67882b4f78a6f8104b74b22cfd7444bc2f89c94",
@@ -2733,6 +2738,11 @@
       "fingerprint": "533ce865aec1d546402ec691a92148a7ff04ebbeedcbddbc485405277a67e371",
       "revision": 1
     },
+    "url:https://amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence": {
+      "eligible": false,
+      "fingerprint": "b0ecc44bb61333ec38e0e1868c91bed5db6b9f116b58d749eba77bb6f3caa9a2",
+      "revision": 1
+    },
     "url:https://ambarella.wd108.myworkdayjobs.com/ambarella/job/us-headquarters/algorithm-engineer-intern_jr100359": {
       "eligible": false,
       "fingerprint": "67ad6650c02fd6e9cdbf66baa98c182194c515db4ea0c1bcd4ea877876d6c15b",
@@ -4353,9 +4363,24 @@
       "fingerprint": "90e445124b8c9712929a7fe2ffb34f7e1fcb8c50bb6f486ac15dafa2fdccac99",
       "revision": 1
     },
+    "url:https://apply.careers.microsoft.com/careers/job/1970393557138802": {
+      "eligible": false,
+      "fingerprint": "1a75a27afa12c1acc50fdf98651d97fd370d93741afadea5080b607d3ffcb11b",
+      "revision": 1
+    },
+    "url:https://apply.careers.microsoft.com/careers/job/1970393557138809": {
+      "eligible": false,
+      "fingerprint": "456e4100e36121f0b507de993d27cbb0a0a479933daef76e0abb4ca1aee2ff4c",
+      "revision": 1
+    },
     "url:https://apply.careers.microsoft.com/careers/job/1970393557138831": {
       "eligible": false,
       "fingerprint": "b42aadb7209e26c0273eed67dc8a3171c98a7f5dd4e7fa3cc281487be72cdf7a",
+      "revision": 1
+    },
+    "url:https://apply.careers.microsoft.com/careers/job/1970393557139312": {
+      "eligible": false,
+      "fingerprint": "0a8d3d1ef105ef97452dec8931f4eea09c5c68130f0cac94b0011d30282887c2",
       "revision": 1
     },
     "url:https://apply.careers.microsoft.com/careers?query=intern&start=0&location=untied+states&sort_by=relevance&filter_include_remote=1&filter_include_relocation=0": {
@@ -6196,6 +6221,7 @@
           "bachelor's"
         ],
         "locations": [
+          "boston",
           "boston, ma"
         ],
         "requirements": [],
@@ -6204,8 +6230,8 @@
         ],
         "title": "software engineer intern"
       },
-      "fingerprint": "537bf968139523d33edbdc4b577a2f36bd6a47cbcf2ac3e67ccb785ba0fb7627",
-      "revision": 22
+      "fingerprint": "b7ccaaa7202416c3b7b4a5c6a04960c979e259b669b8e0521dd85396ebf7bbf5",
+      "revision": 23
     },
     "url:https://artofproblemsolving.com/careers/job/8199296003?gh_jid=8199296003": {
       "eligible": true,
@@ -6329,6 +6355,11 @@
       },
       "fingerprint": "c7f7ab28d42bc3f78e48499a748381aaae4a3fe90718c0c4d290047efaeeb92d",
       "revision": 3
+    },
+    "url:https://asml.wd3.myworkdayjobs.com/asmlext1/job/san-diego-ca-usa/internship---data-science---computer-vision_j-00361796": {
+      "eligible": false,
+      "fingerprint": "2149145f26cd6c667cac9c4a680fbc5e917e32c7d3321e7784fbbe9d9ebc1cfd",
+      "revision": 1
     },
     "url:https://asml.wd3.myworkdayjobs.com/asmlext1/job/san-diego-ca-usa/internship---software-engineer_j-00357859": {
       "eligible": true,
@@ -6527,6 +6558,11 @@
         "title": "data analyst intern"
       },
       "fingerprint": "e552df1deee35100f3178b9085fd0220366b973dd61478aaa884626a84fca4f3",
+      "revision": 1
+    },
+    "url:https://asml.wd3.myworkdayjobs.com/asmlext1/job/san-jose-ca-usa/internship---e-beam-inspection-algorithm_j-00360937": {
+      "eligible": false,
+      "fingerprint": "ee2eff75c089ac420c719235273344883a361c928da6bc090d00fd95f7a80530",
       "revision": 1
     },
     "url:https://asml.wd3.myworkdayjobs.com/asmlext1/job/san-jose-ca-usa/internship---frontend-developer_j-00354852": {
@@ -6820,6 +6856,28 @@
         "title": "business partner intern - business partner"
       },
       "fingerprint": "5a64cd55941156c282bdd211fd94c6ecf70ab7b36271ab6c0bef05253c558974",
+      "revision": 1
+    },
+    "url:https://astrazeneca.wd3.myworkdayjobs.com/alexion/job/us---boston---ma/summer-2027-statistical-programming-intern_r-266761": {
+      "eligible": true,
+      "evidence": {
+        "category": "software",
+        "company": "alexion",
+        "degrees": [
+          "bachelor's",
+          "master's",
+          "phd"
+        ],
+        "locations": [
+          "boston, ma"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "statistical programming intern"
+      },
+      "fingerprint": "fff64c8c2547fa90fe65cc40638df0937ff1974dd6385d4acb16ea556b8d04eb",
       "revision": 1
     },
     "url:https://astrazeneca.wd3.myworkdayjobs.com/careers/job/us---cambridge-kendall-sq---ma/summer-2027-research-assistant---ai-drug-discovery-in-preclinical-hematology_r-266232": {
@@ -10282,6 +10340,27 @@
       "fingerprint": "a2cfb8efd59386c416bcb87ddce6d649e1d54076130fc87bced365fba13c99db",
       "revision": 1
     },
+    "url:https://boards.greenhouse.io/andurilindustries/jobs/5275839007": {
+      "eligible": true,
+      "evidence": {
+        "category": "software",
+        "company": "anduril",
+        "degrees": [
+          "bachelor's",
+          "master's"
+        ],
+        "locations": [
+          "washington, dc"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "software engineer intern - connected warfare"
+      },
+      "fingerprint": "519b95a103da059fa9e917b823cb882f9893b6944c020c5d73320252539f7a1d",
+      "revision": 1
+    },
     "url:https://boards.greenhouse.io/andurilindustries/jobs/5275848007": {
       "eligible": true,
       "evidence": {
@@ -10785,6 +10864,11 @@
     "url:https://boards.greenhouse.io/embed/job_app?token=8386648": {
       "eligible": false,
       "fingerprint": "4c7582ab770adfc7eae70e6e3ebf87e1958cdccb39c099b5201c7189e472d417",
+      "revision": 1
+    },
+    "url:https://boards.greenhouse.io/embed/job_app?token=8496320": {
+      "eligible": false,
+      "fingerprint": "4bce778bb22c5635f69916df31db171cbedb676bcf19e4dc74131ac6aeabe516",
       "revision": 1
     },
     "url:https://boards.greenhouse.io/embed/job_app?token=8847738002": {
@@ -13211,20 +13295,9 @@
       "revision": 1
     },
     "url:https://career-schwab.icims.com/jobs/126262/job": {
-      "eligible": true,
-      "evidence": {
-        "category": "",
-        "company": "charles schwab",
-        "degrees": [],
-        "locations": [
-          "southlake, tx"
-        ],
-        "requirements": [],
-        "terms": [],
-        "title": "2027 model risk software engineering intern - southlake only"
-      },
-      "fingerprint": "f93230bd47bca29679a7df0fa4b18c263de5afc410369a752dc7fb520776e190",
-      "revision": 1
+      "eligible": false,
+      "fingerprint": "eba07c6720df953ab5eb45cf49357aab8cbf7423c58653600ffb6db727d13188",
+      "revision": 2
     },
     "url:https://career.innovativesystems.com/apply/npmqensqoo/interncoop-summer-2027-software-engineering": {
       "eligible": true,
@@ -14621,7 +14694,8 @@
         "company": "gd ais",
         "degrees": [],
         "locations": [
-          "scottsdale, az"
+          "scottsdale, az",
+          "scottsdale, az +2"
         ],
         "requirements": [],
         "terms": [
@@ -14629,8 +14703,8 @@
         ],
         "title": "network developer intern"
       },
-      "fingerprint": "2068dba67979c1dbb63161b633cf60b76634410e1856444d84916ed1223e9750",
-      "revision": 2
+      "fingerprint": "30c9d7371a240d55ea33cfb21f77db88cd450583eb10304732cfb4d19cadc776",
+      "revision": 3
     },
     "url:https://careers-gdms.icims.com/jobs/79755/job": {
       "eligible": true,
@@ -14822,6 +14896,24 @@
         "title": "software engineering intern"
       },
       "fingerprint": "b266192ee83de32812490139900a8da003e39bba8e00fc7eaaf495af5a31148e",
+      "revision": 1
+    },
+    "url:https://careers-ibts.icims.com/jobs/2951/job": {
+      "eligible": true,
+      "evidence": {
+        "category": "",
+        "company": "institute for building technology and safety",
+        "degrees": [],
+        "locations": [
+          "ashburn, va"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "ai customer contact testing intern"
+      },
+      "fingerprint": "4235661790e7875a82712586511d60d8ce3b791b4eff7eaae4f0a08ec2335894",
       "revision": 1
     },
     "url:https://careers-ice.icims.com/jobs/14066/job": {
@@ -16515,6 +16607,27 @@
       "eligible": false,
       "fingerprint": "07065976a32292aefb891ddc3adeb34edec0d79e790fd9a8ce5cc4128ef4a818",
       "revision": 0
+    },
+    "url:https://careers.amtrak.com/job/wilmington-summer-2027-system-engineer-intern-90413059-wilmington-de-19801/1444775700?ats=successfactors": {
+      "eligible": true,
+      "evidence": {
+        "category": "software",
+        "company": "amtrak",
+        "degrees": [
+          "bachelor's",
+          "master's"
+        ],
+        "locations": [
+          "wilmington, de"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "system engineer intern"
+      },
+      "fingerprint": "ce9b367c805a678bd4bd3e222e4657b002858a2cec486e71817ec9d263602ac1",
+      "revision": 1
     },
     "url:https://careers.anglogoldashanti.com/job/greenwood-village-full-asset-potential-diagnostic-intern-co-80111/1444873133?ats=successfactors": {
       "eligible": false,
@@ -19171,6 +19284,11 @@
       "fingerprint": "cfd3ebc7cb3d55865f5463f4e8b384c08b239f17629d526fd73bbab2b8afe542",
       "revision": 1
     },
+    "url:https://careers.na.panasonic.com/jobs/56831?icims=1&lang=en-us": {
+      "eligible": false,
+      "fingerprint": "3d92f8cf70f2c9ca318121baebbb0d965fc9a05815870e02f7a852bc6f6a6de7",
+      "revision": 1
+    },
     "url:https://careers.nebius.com?gh_jid=4883829101": {
       "eligible": false,
       "fingerprint": "89fac483b0e31f376090682966cd1e33f32cde7c738ff39a2fec382f85939efe",
@@ -19596,6 +19714,11 @@
     "url:https://careers.pnnl.gov/jobs/15398?icims=1&lang=en-us": {
       "eligible": false,
       "fingerprint": "836713d5f4045b80eae412d70643bde5bd689f9e81cba53e03d2dcb180d8022e",
+      "revision": 1
+    },
+    "url:https://careers.pnnl.gov/jobs/16190?icims=1&lang=en-us": {
+      "eligible": false,
+      "fingerprint": "ad063891c42827f002740c01f52cd5b21114c285df12f9f8ef36dcb6cd814366",
       "revision": 1
     },
     "url:https://careers.pplweb.com/jobs/15403?icims=1&lang=en-us": {
@@ -22338,6 +22461,7 @@
           "bachelor's"
         ],
         "locations": [
+          "atlanta",
           "atlanta, ga"
         ],
         "requirements": [],
@@ -22346,8 +22470,8 @@
         ],
         "title": "software intern"
       },
-      "fingerprint": "9f5ebafc52d79cb5fcab953748aa33fae83aa53b6425a9b5c0a13fbf21f70f35",
-      "revision": 13
+      "fingerprint": "cfc9177c64634c08d666b8baf9896286dc9be0de455f3223d61430610e8d4e0f",
+      "revision": 14
     },
     "url:https://ciena.wd5.myworkdayjobs.com/careers/job/atlanta/wavelogic-software-intern-spring-2027_r031692": {
       "eligible": false,
@@ -22366,8 +22490,8 @@
     },
     "url:https://ciena.wd5.myworkdayjobs.com/careers/job/ottawa/ai-ml-layout-engineering-intern--winter-2027-_r032102": {
       "eligible": false,
-      "fingerprint": "0243d2fdb8e41c1e92aa7f9ca5c782ad1b4efa3604777323abf1766ca03113d5",
-      "revision": 11
+      "fingerprint": "aaf09f4bc55f771c3e83144fc141a192cf1b3bb8ff68f5be82d62d618fe33246",
+      "revision": 12
     },
     "url:https://ciena.wd5.myworkdayjobs.com/careers/job/ottawa/automation-engineer---global-technical-support-intern_r032186": {
       "eligible": false,
@@ -22411,8 +22535,8 @@
     },
     "url:https://ciena.wd5.myworkdayjobs.com/careers/job/uk--edinburgh---19a-canning-st/software-engineering-internship--summer-2027-_r032286": {
       "eligible": false,
-      "fingerprint": "0087083c7e6fed59a41896cc645606ea35dd7062671148b743b35f6f64205827",
-      "revision": 3
+      "fingerprint": "4b89a6dca279c1b5e5ece06189db6fd57a029111ee417d38cafe899340a24e71",
+      "revision": 4
     },
     "url:https://cigna.wd5.myworkdayjobs.com/cignacareers/job/bloomfield-ct/business-analytics-intern_26012472": {
       "eligible": true,
@@ -23102,8 +23226,8 @@
     },
     "url:https://clearwateranalytics.wd1.myworkdayjobs.com/clearwater_analytics_careers/job/office---new-york/quant-developer-intern_r12185": {
       "eligible": false,
-      "fingerprint": "d11a2e5708e525310470424a1cd0daf2b4e7a1df6bd44daba29eeb3f1a9d9f1d",
-      "revision": 20
+      "fingerprint": "8e002e0a9fe39888585ebe233bd278080955dab5fd3d2d4279532433cfb3bee8",
+      "revision": 21
     },
     "url:https://clearwateranalytics.wd1.myworkdayjobs.com/clearwater_analytics_careers/job/office---seattle/gen-ai-intern_r12193": {
       "eligible": true,
@@ -23130,6 +23254,11 @@
       "eligible": false,
       "fingerprint": "9c7e752ba64f5c17aa87d75b548ed3450484ec4a8bece0c47f3d7aab079baf3b",
       "revision": 0
+    },
+    "url:https://clorox.wd1.myworkdayjobs.com/inviteclorox/job/spring-hill-ks---usa/data-analytics-intern--part-time-days-_jr24283": {
+      "eligible": false,
+      "fingerprint": "2eb99a2dccce6b3e64402182ba8b4a6bbff03075560a918849872ed716a8c3d0",
+      "revision": 1
     },
     "url:https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/chicago---20-s-wacker/applied-ai-research-internship---year-round_35121": {
       "eligible": false,
@@ -23579,6 +23708,24 @@
         "title": "ai & digital tools intern - fluids product development"
       },
       "fingerprint": "f3a6028efd6abcc93d3a25c158f174a41258d478a5a5a0bb25f42f819e8d38ec",
+      "revision": 1
+    },
+    "url:https://copart.wd12.myworkdayjobs.com/copart/job/dallas-tx---headquarters/ai-engineer-intern_jr113247": {
+      "eligible": true,
+      "evidence": {
+        "category": "",
+        "company": "copart",
+        "degrees": [],
+        "locations": [
+          "dallas, tx"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "ai engineer intern"
+      },
+      "fingerprint": "3841725caeffa5f6b83e24e840f08f4c2ece1f21c92879d92097ac8a75bf8dbc",
       "revision": 1
     },
     "url:https://copart.wd12.myworkdayjobs.com/copart/job/dallas-tx---headquarters/data---ai-intern_jr111596": {
@@ -24156,6 +24303,27 @@
       "fingerprint": "fa6be1101c17c780d1ff171a66eeaacbf3f54ff503b49eea394ff8011d270dd8",
       "revision": 2
     },
+    "url:https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/usa---sunnyvale-ca/marketing-and-analytics-launch-intern_r30600": {
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "crowdstrike",
+        "degrees": [
+          "bachelor's"
+        ],
+        "locations": [
+          "redmond, wa",
+          "sunnyvale, ca"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "marketing and analytics launch intern"
+      },
+      "fingerprint": "0657977d42df9c6ac3a4366218b554c3bbac5ad928891e1e5b376fbed3dd43c7",
+      "revision": 1
+    },
     "url:https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/usa---sunnyvale-ca/rev-ops-launch-intern--summer-2027-_r30625": {
       "eligible": true,
       "evidence": {
@@ -24382,6 +24550,11 @@
       },
       "fingerprint": "4c9266b9dd313f6b14fbec622116d9e54d68896f3a0f68379ba652c22baf85a5",
       "revision": 3
+    },
+    "url:https://cvshealth.wd1.myworkdayjobs.com/private_postings_intern_conversion_only/job/ny---new-york/data-engineer---ug-intern-conversion_r1055224": {
+      "eligible": false,
+      "fingerprint": "a64b1a3cc6f78cfaab771e92d9c3d4e4b7684a5b222dc5f6c4d9f86aff5206b7",
+      "revision": 1
     },
     "url:https://dairynet.wd1.myworkdayjobs.com/dpccareers/job/la-crosse-wisconsin/business-analyst-intern_jr101065": {
       "eligible": false,
@@ -25430,10 +25603,10 @@
         "terms": [
           "summer 2027"
         ],
-        "title": "software engineer intern - summer 2027"
+        "title": "software engineering intern"
       },
-      "fingerprint": "bab0b2da008adfded48455074107b1796448db72d4da7dedcf0113d8f3a90403",
-      "revision": 0
+      "fingerprint": "4c22501e1ade5b738cefd775448d9708b399fcc934b392d70521fbef40aed993",
+      "revision": 1
     },
     "url:https://dtna.wd5.myworkdayjobs.com/dtna_affiliate/job/mount-holly-nc-us/it-developer-analyst-intern_dt-20681-1": {
       "eligible": false,
@@ -28302,6 +28475,11 @@
       "fingerprint": "10bf6c5377023b4ebe3dbca6552c98f498db89ea63ed7c16431a7a8b22caced9",
       "revision": 0
     },
+    "url:https://equinix.wd1.myworkdayjobs.com/external/job/redwood-city/forward-deployment-engineering-intern_jr-165052-1": {
+      "eligible": false,
+      "fingerprint": "6bc773073f5a69f3fb142dc10c7121e186e00d4e137c04f832c26ad6d347956b",
+      "revision": 1
+    },
     "url:https://erqh.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1001/job/34551": {
       "eligible": false,
       "fingerprint": "a8775ed9d5e9bad33e622cebbae296e563b2d3f99316d9e06ed2bdf8a28d74dc",
@@ -29644,6 +29822,11 @@
         "title": "quantum information research intern"
       },
       "fingerprint": "502b49081d60e14df8775b5560d942ade61102886f1f66aa1f8a6bed98bfa883",
+      "revision": 1
+    },
+    "url:https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1/job/42732": {
+      "eligible": false,
+      "fingerprint": "566a1e76a1eedcac6cfe7c4515888f99521384b96ab6a2d9c2add49f5fc43c0c",
       "revision": 1
     },
     "url:https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1/job/42875": {
@@ -31401,7 +31584,7 @@
       "eligible": true,
       "evidence": {
         "category": "software",
-        "company": "general dynamics information technology",
+        "company": "gdit",
         "degrees": [
           "associate's",
           "bachelor's",
@@ -31414,10 +31597,10 @@
         "terms": [
           "summer 2027"
         ],
-        "title": "software development intern"
+        "title": "gdit summer internship program - summer 2027 software development internship"
       },
-      "fingerprint": "6eb5a9300bf803b5663f92da0178c91c0878f31866222b363c01efe28a21918f",
-      "revision": 1
+      "fingerprint": "e8266b04266884bd7b62cb658e43b003a6efaf72cf9f6ea1052e7c2b6c58e3f9",
+      "revision": 2
     },
     "url:https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/usa-va-chantilly/summer-2027-artificial-intelligence-machine-learning-associate-internship_rq233852": {
       "eligible": true,
@@ -35894,24 +36077,9 @@
       "revision": 1
     },
     "url:https://go.vansh.nyc/1xq": {
-      "eligible": true,
-      "evidence": {
-        "category": "",
-        "company": "mackenzie investments",
-        "degrees": [],
-        "locations": [
-          "alexandria, va",
-          "canada",
-          "vancouver, canada"
-        ],
-        "requirements": [],
-        "terms": [
-          "summer 2027"
-        ],
-        "title": "quantitative developer intern, investment management fixed income platform engineering"
-      },
-      "fingerprint": "fab3efd311a28a5412c0a68ef821270a17c57181f3609c5b2aaf0517de6b2fc5",
-      "revision": 1
+      "eligible": false,
+      "fingerprint": "4415f28a197cbca4b82d4b6c489148f2f12531ca22e199b9661a810a767ae654",
+      "revision": 2
     },
     "url:https://go.vansh.nyc/1xx": {
       "eligible": true,
@@ -36520,23 +36688,9 @@
       "revision": 1
     },
     "url:https://go.vansh.nyc/dz": {
-      "eligible": true,
-      "evidence": {
-        "category": "",
-        "company": "walrus",
-        "degrees": [],
-        "locations": [
-          "miami, fl",
-          "nyc"
-        ],
-        "requirements": [],
-        "terms": [
-          "summer 2027"
-        ],
-        "title": "full stack developer intern"
-      },
-      "fingerprint": "58964591dab758ecb9fbfe0bf549101e02fa4de50920b18797cdbb005482d09d",
-      "revision": 1
+      "eligible": false,
+      "fingerprint": "e95e23b0f2c43aa979ab5fd71e053d1f40fc17d83f74398a190a316d99ee4b0e",
+      "revision": 2
     },
     "url:https://go.vansh.nyc/e4": {
       "eligible": false,
@@ -40376,6 +40530,11 @@
       "fingerprint": "30fafc1bd5bd28c1848cae7e60d8004482aaf62bf8e3946339457f7c81c90927",
       "revision": 1
     },
+    "url:https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/milpitas-california-united-states-of-america/hpe-labs---quantum-computing-research-associate-intern_1218730": {
+      "eligible": false,
+      "fingerprint": "5712cf34e2bd669cf881c17690115de1656509b15353ba2f39281c52b89abbc3",
+      "revision": 1
+    },
     "url:https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/milpitas-california-united-states-of-america/hpe-labs---systems-architecture-lab-research-associate-intern_1218728": {
       "eligible": false,
       "fingerprint": "48e359cd3ea95e037781267d632fff643d72c1d444facfde9c00515540090456",
@@ -42719,6 +42878,11 @@
       "fingerprint": "63eabf560c8f6fa44ee3e7748ccb956e6153c8ad8216a015bb26177450d2eeaa",
       "revision": 1
     },
+    "url:https://instacart.careers/job?gh_jid=8488275": {
+      "eligible": false,
+      "fingerprint": "df7d08368c8a291da814edc21212936a9c28a4ca79f1ec7050d09652258bb333",
+      "revision": 1
+    },
     "url:https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/acton-massachusetts/co-op--embedded-software-engineering--january-june-2027--onsite-_req-2026-17966": {
       "eligible": false,
       "fingerprint": "2a80f0e5af1858ca56ae4d578ef00a64abfac025667e9241a4c6c5c90e024b4d",
@@ -44879,6 +45043,24 @@
       },
       "fingerprint": "078a0f2a4970c87da569609e903dc13ff8f5cc7ece16dc4664684191bca1c057",
       "revision": 0
+    },
+    "url:https://job-boards.greenhouse.io/andurilindustries/jobs/5275839007": {
+      "eligible": true,
+      "evidence": {
+        "category": "",
+        "company": "anduril",
+        "degrees": [],
+        "locations": [
+          "washington, dc"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "software engineer intern, connected warfare"
+      },
+      "fingerprint": "d532d1438083725abfb6ddc043dc7a35a4985418e3855008223e7184edc0278f",
+      "revision": 1
     },
     "url:https://job-boards.greenhouse.io/andurilindustries/jobs/5275848007": {
       "eligible": true,
@@ -47066,14 +47248,40 @@
       "revision": 0
     },
     "url:https://job-boards.greenhouse.io/figureai/jobs/4722086006": {
-      "eligible": false,
-      "fingerprint": "dff469cb5c775309998d0b779876ae73327aabb2dbfd376e60b2edd06cbd779f",
-      "revision": 1
+      "eligible": true,
+      "evidence": {
+        "category": "hardware",
+        "company": "figure",
+        "degrees": [
+          "bachelor's"
+        ],
+        "locations": [
+          "san jose, ca"
+        ],
+        "requirements": [],
+        "terms": [
+          "n/a",
+          "summer 2027"
+        ],
+        "title": "embedded software engineer intern - platform"
+      },
+      "fingerprint": "f701d9c5a93ba2c4cbc5cb0fec33900ae6e31d215cc8340719291391bab55a92",
+      "revision": 2
     },
     "url:https://job-boards.greenhouse.io/figureai/jobs/4724521006": {
       "eligible": false,
       "fingerprint": "2fccbd599f5b72f6bb8725aca53c24b80d024545c4493634af33c5e6db5dd2f4",
       "revision": 0
+    },
+    "url:https://job-boards.greenhouse.io/figureai/jobs/4736955006": {
+      "eligible": false,
+      "fingerprint": "c0532ea43ac7e7e01ccabb2241607a6c05cba6e445694b311782850897c18ebe",
+      "revision": 1
+    },
+    "url:https://job-boards.greenhouse.io/figureai/jobs/4736969006": {
+      "eligible": false,
+      "fingerprint": "28773bbd5b49875088202e1b7a7f231c5960e5f3cc9cc632fe51d2ead180ff8d",
+      "revision": 1
     },
     "url:https://job-boards.greenhouse.io/fiveringsllc/jobs/5349707008": {
       "eligible": true,
@@ -49470,6 +49678,11 @@
       "fingerprint": "35159a71a7102bce25466019be359a3357b90cbffaa6f4273b987b754b2d565b",
       "revision": 1
     },
+    "url:https://job-boards.greenhouse.io/planetlabs/jobs/8458657": {
+      "eligible": false,
+      "fingerprint": "09317a0558a4074ef871f1912a280a07c20c7915a68d88764b9cc62c12a0f7a1",
+      "revision": 1
+    },
     "url:https://job-boards.greenhouse.io/podium81/jobs/8396524": {
       "eligible": true,
       "evidence": {
@@ -49970,6 +50183,16 @@
     "url:https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8976875002": {
       "eligible": false,
       "fingerprint": "08d505736c09cbca99472d895f3fb6fc35bbeff10896abfd53c705e0d8f0ed31",
+      "revision": 1
+    },
+    "url:https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8983715002": {
+      "eligible": false,
+      "fingerprint": "8969c9fad43f9fe3d314712d6940874ca29963f85c6f841178357e3f1f20107a",
+      "revision": 1
+    },
+    "url:https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8983802002": {
+      "eligible": false,
+      "fingerprint": "ceee79cddd3c85ea1008b6df801bccea255bd775eae447ddfeab9a48e33d3ead",
       "revision": 1
     },
     "url:https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8046795003": {
@@ -51310,6 +51533,27 @@
         "title": "operations technical data intern"
       },
       "fingerprint": "b26b747e32573620e7eb0b08041608e86dec7812cc6403c663bdfd3ad07c89fd",
+      "revision": 1
+    },
+    "url:https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009": {
+      "eligible": true,
+      "evidence": {
+        "category": "software",
+        "company": "terrapower",
+        "degrees": [
+          "bachelor's",
+          "master's"
+        ],
+        "locations": [
+          "bellevue, wa"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "ai developer intern"
+      },
+      "fingerprint": "3cf4208a3c2e9e55a3ae7576d57ff5826af1c6846c8738fdfa51f2a5e5b26afd",
       "revision": 1
     },
     "url:https://job-boards.greenhouse.io/testnisc/jobs/8174088": {
@@ -56429,9 +56673,7 @@
           "bachelor's"
         ],
         "locations": [
-          "new york city, ny",
-          "new york, ny",
-          "nyc"
+          "new york city, ny"
         ],
         "requirements": [],
         "terms": [
@@ -56439,8 +56681,8 @@
         ],
         "title": "software engineer intern - summer 2027"
       },
-      "fingerprint": "69044c22da79f769d747a52a3f992c1fe1d3fd50912ef3a354402699b88bdb70",
-      "revision": 2
+      "fingerprint": "7425a761afb85d493d54ba7ac5e83da18f63cf3eaad7017157f9e65657d54458",
+      "revision": 3
     },
     "url:https://jobs.ashbyhq.com/powertown/642bc3ac-1d1f-400a-975e-a80e745f277b": {
       "eligible": false,
@@ -56567,8 +56809,8 @@
     },
     "url:https://jobs.ashbyhq.com/ramp/b66be397-240b-41a6-9b05-493299b270a9": {
       "eligible": false,
-      "fingerprint": "731fca38f196fe006d00415a1790e43756abedde974775c876ad592e7c40407f",
-      "revision": 3
+      "fingerprint": "53325896ac17f3313947b726214cedb43fcbff3f86ccd76ac29e60f92d976fc3",
+      "revision": 4
     },
     "url:https://jobs.ashbyhq.com/ramp/fcf118cc-521a-4a62-9d13-945e5b6e3cb8": {
       "eligible": false,
@@ -56969,6 +57211,11 @@
       "fingerprint": "387d62a05d1aca0f7d191d3bcee7397ceec067c0c0b685e1885b13c65f140bff",
       "revision": 1
     },
+    "url:https://jobs.ashbyhq.com/rivianvw.tech/1f92ceaf-9471-4089-b52a-1e0abba4054c": {
+      "eligible": false,
+      "fingerprint": "1257fcfebb00b414cd55cecfe56cba2a6af623ba704be47c63b138c44791a5db",
+      "revision": 1
+    },
     "url:https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6": {
       "eligible": true,
       "evidence": {
@@ -57130,6 +57377,11 @@
       "fingerprint": "ef542eb701d2001452baed1904c09226204e8a34164905c6af377dd6a004ea32",
       "revision": 2
     },
+    "url:https://jobs.ashbyhq.com/rivianvw.tech/83dd563e-2fc2-433d-9c17-addfd23b57b3": {
+      "eligible": false,
+      "fingerprint": "41329a1099b69d64df0739a5ff8da0fd70d5df8e27aab75f738498a5ef4588fd",
+      "revision": 1
+    },
     "url:https://jobs.ashbyhq.com/rivianvw.tech/89feb2fe-c28c-4dad-846f-09594632ba55": {
       "eligible": false,
       "fingerprint": "14399c58c44d2b23a969be47f0b9464d377ec117c2642d4a35569c378a626d25",
@@ -57188,6 +57440,11 @@
       "fingerprint": "822fe6f1550808f3cd67d8945f8e18fe2af8850fbecc5de316a8cdfccef920ce",
       "revision": 1
     },
+    "url:https://jobs.ashbyhq.com/rivianvw.tech/c8cc0294-fc17-425a-895e-230f74a7880c": {
+      "eligible": false,
+      "fingerprint": "67ed2d9e0a2bbcfa84c906c318cc8cf2b6626092663c6c216f1e84d9de0c0218",
+      "revision": 1
+    },
     "url:https://jobs.ashbyhq.com/rivianvw.tech/cb3559f0-2514-45f1-8d36-a11fa1dded0c": {
       "eligible": true,
       "evidence": {
@@ -57208,6 +57465,11 @@
         "title": "software engineering intern - vehicle controls (summer 2027)"
       },
       "fingerprint": "2ff6c3b82f2fd1e10af990ed7ebc3108517b9c97ec52b6505b92f61b5cf4cc80",
+      "revision": 1
+    },
+    "url:https://jobs.ashbyhq.com/rivianvw.tech/d825e285-9a30-45f3-bd33-92658d8565d3": {
+      "eligible": false,
+      "fingerprint": "d5e478e49b1d7934315fd7868f829785f26ffecb9f28108faf0c7bfae33c61d9",
       "revision": 1
     },
     "url:https://jobs.ashbyhq.com/rivianvw.tech/e00c49b7-44c1-4f0c-af3c-2c7a7402185b": {
@@ -57239,6 +57501,11 @@
         "title": "software engineering intern - vehicle controls - january - august 2027"
       },
       "fingerprint": "2040e4c3965d4148c5f4caa9b05b9c2344c91a01c62fe0348f8d0b1e6422d157",
+      "revision": 1
+    },
+    "url:https://jobs.ashbyhq.com/rivianvw.tech/f77dc3af-ef44-4e98-bdfe-3b93cfdd2f8c": {
+      "eligible": false,
+      "fingerprint": "24aaef040304f2517022e666ecee09c490281bd16236bc5f2b99d3824cae712e",
       "revision": 1
     },
     "url:https://jobs.ashbyhq.com/rundoo/72f01e6a-dcd1-4620-a915-374890bcacf7": {
@@ -58145,6 +58412,32 @@
     "url:https://jobs.ashbyhq.com/super.com/5251792e-093d-42c6-ae9e-08c656e90807": {
       "eligible": false,
       "fingerprint": "ce2a09a322364b3a6d1da4666959d866c2229c1260e3ec67fff58bbafbc5c8b9",
+      "revision": 1
+    },
+    "url:https://jobs.ashbyhq.com/superhuman%20platform%20inc/51d219e3-94fa-469e-a47a-5b5e485b9f81": {
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "superhuman",
+        "degrees": [
+          "bachelor's",
+          "master's",
+          "phd"
+        ],
+        "locations": [
+          "new york, ny",
+          "nyc",
+          "toronto, canada",
+          "toronto, on, canada"
+        ],
+        "requirements": [],
+        "terms": [
+          "n/a",
+          "summer 2027"
+        ],
+        "title": "machine learning research intern"
+      },
+      "fingerprint": "be7daa0bcecf31a18564ff908c5cc372551c3a6e47bfdff3ae96d3392b3b5556",
       "revision": 1
     },
     "url:https://jobs.ashbyhq.com/sycamore/20c06fdf-9aa4-44b0-9cd1-4e21707a16f3": {
@@ -61439,6 +61732,45 @@
       "fingerprint": "bfc4b9449067280d036bfc994fea9348e16356e647c25f0eb9de22ae83bdaa8e",
       "revision": 0
     },
+    "url:https://jobs.jobvite.com/barracuda-networks-inc/job/otqcbfwq": {
+      "eligible": true,
+      "evidence": {
+        "category": "",
+        "company": "barracuda networks",
+        "degrees": [],
+        "locations": [
+          "campbell, ca"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "data engineer intern"
+      },
+      "fingerprint": "80c452b00c7fd8ab9f0454d39ce10b2b0cd74c8ca347198d2c389a1f3ced448c",
+      "revision": 1
+    },
+    "url:https://jobs.jobvite.com/barracuda-networks-inc/job/otqcbfwq?nl=1&fr=false": {
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "barracuda networks",
+        "degrees": [
+          "bachelor's",
+          "master's"
+        ],
+        "locations": [
+          "campbell, ca"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "data engineer intern"
+      },
+      "fingerprint": "989a7fc5d24679e07f2d5b465fca4751efcd6ffc4c0997efd80876905f2ecf63",
+      "revision": 1
+    },
     "url:https://jobs.jobvite.com/biofiredx/job/ol94afws?nl=1&fr=false": {
       "eligible": false,
       "fingerprint": "7898adce47ca533b86e0ed8499314f334664d331e988aaa058869b9b253b400b",
@@ -61757,6 +62089,21 @@
     "url:https://jobs.jobvite.com/panynj/job/o34cbfwe?nl=1&fr=false": {
       "eligible": false,
       "fingerprint": "5ad2814cb0a47d75aeb5a92227582c4985d3c87b598d9b7408c25779ec0db3a4",
+      "revision": 1
+    },
+    "url:https://jobs.jobvite.com/panynj/job/o5gdbfwt?nl=1&fr=false": {
+      "eligible": false,
+      "fingerprint": "417e04e199bbc0f795838db1918a70e7ccc4f2d55ee97977d13eab11d81efb91",
+      "revision": 1
+    },
+    "url:https://jobs.jobvite.com/panynj/job/o8gdbfww?nl=1&fr=false": {
+      "eligible": false,
+      "fingerprint": "a2098917d66a9e6e7b724f794502c522cdce220a5d2023e1d5bbb9dd779f8a86",
+      "revision": 1
+    },
+    "url:https://jobs.jobvite.com/panynj/job/ok3dbfwv?nl=1&fr=false": {
+      "eligible": false,
+      "fingerprint": "8404372b6d51b0d9031840282bc36c8bc424383620dedd413ddaa922eb31b5f7",
       "revision": 1
     },
     "url:https://jobs.jobvite.com/panynj/job/onwdbfwh?nl=1&fr=false": {
@@ -62433,6 +62780,11 @@
         "title": "software verification engineering intern"
       },
       "fingerprint": "996f89f8fe283a657cafa2bc90013e5da92411ce93329ea7012f0612e4c03e2b",
+      "revision": 1
+    },
+    "url:https://jobs.keysight.com/jobs/63801?icims=1&lang=en-us": {
+      "eligible": false,
+      "fingerprint": "10616e8ddc9e82cb2d1860cd227c560867dadd051e87cfb5ce9b927d0662632f",
       "revision": 1
     },
     "url:https://jobs.l3harris.com/job/bristol-software-engineering-intern-pa-19007/1428452600?ats=successfactors": {
@@ -64710,6 +65062,11 @@
       "eligible": false,
       "fingerprint": "6370d1d40bc761cc7ab3450e1de15bf5ced7ad497be92001d040eaea4c289e8a",
       "revision": 4
+    },
+    "url:https://jobs.lever.co/tri/4a6abfed-56c9-49ea-9e06-27b0bdddd0ab": {
+      "eligible": false,
+      "fingerprint": "129accc32aebed927a5ed3a8815e3a40227b9f8ad894a4df0314176e57d5a600",
+      "revision": 1
     },
     "url:https://jobs.lever.co/tri/4cac9569-cc90-4dcd-96b8-d9777c35c943": {
       "eligible": false,
@@ -67910,6 +68267,42 @@
       "fingerprint": "a4366e611e9be24bc5c38ab95ee83b69a89075e61471a767d62034f7f38f00c9",
       "revision": 1
     },
+    "url:https://jobs.smartrecruiters.com/redbull/744000167520410": {
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "red bull",
+        "degrees": [],
+        "locations": [
+          "morristown, nj"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "rbii team analysis intern"
+      },
+      "fingerprint": "7cc91bac2351f20b06c500547db2bc84f9a7f1d808dd2ea1637d3396090677e9",
+      "revision": 1
+    },
+    "url:https://jobs.smartrecruiters.com/redbull/744000167524309": {
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "red bull",
+        "degrees": [],
+        "locations": [
+          "harrison, nj"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "data analytics & crm intern - data analytics & crm"
+      },
+      "fingerprint": "39812220ff348e26c22d7a0c4ea4a3bb20cf1d2b55ad932d44dfbe3a7b50347a",
+      "revision": 1
+    },
     "url:https://jobs.smartrecruiters.com/redwingshoecompany/744000159979648": {
       "eligible": true,
       "evidence": {
@@ -68236,6 +68629,25 @@
       "eligible": false,
       "fingerprint": "e347f86c8dbf64582ed1ce99467127b11c73ba83384d884418da9c665ae45c82",
       "revision": 3
+    },
+    "url:https://jobs.smartrecruiters.com/thewonderfulcompany/744000167501518": {
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "the wonderful company",
+        "degrees": [],
+        "locations": [
+          "la",
+          "shafter, ca"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "corporate social responsibility intern - health and wellness data and analytics"
+      },
+      "fingerprint": "d7b374b769a8aff27200c1a5448130ebe0f5d7d39c4b4596a889a6fdef939cd7",
+      "revision": 1
     },
     "url:https://jobs.smartrecruiters.com/ttp1/744000149038758": {
       "eligible": false,
@@ -70646,8 +71058,8 @@
     },
     "url:https://kla.wd1.myworkdayjobs.com/ur/job/ann-arbor-mi/software-engineering-intern---tooling-analytics---automation_2643517": {
       "eligible": false,
-      "fingerprint": "f786bca3ed97fbaf425a38bd581b629d9cfda64c8316a5c74528fac596a01575",
-      "revision": 1
+      "fingerprint": "70674d81f29aee776ced236e14aa1ed228f07f8ac90605be368c6df35f95476b",
+      "revision": 2
     },
     "url:https://kla.wd1.myworkdayjobs.com/ur/job/ann-arbor-mi/software-engineering-intern_2641821-2": {
       "eligible": false,
@@ -73102,9 +73514,12 @@
     "url:https://lifeattiktok.com/search/7670281449669790005": {
       "eligible": true,
       "evidence": {
-        "category": "",
+        "category": "software",
         "company": "tiktok",
-        "degrees": [],
+        "degrees": [
+          "bachelor's",
+          "master's"
+        ],
         "locations": [
           "san jose, ca"
         ],
@@ -73112,10 +73527,10 @@
         "terms": [
           "summer 2027"
         ],
-        "title": "software engineer intern, video-on-demand algorithm"
+        "title": "software engineer intern - video-on-demand algorithm"
       },
-      "fingerprint": "193077942cc1149db9608e8d0df7beb7367f7c5756d874c91826c545895f03e7",
-      "revision": 1
+      "fingerprint": "37e59eebbc64a13a4ed04e362b0846f897f89dc1eac23c0d8ca98fae80d71632",
+      "revision": 2
     },
     "url:https://lifeattiktok.com/search/7670285031018432773": {
       "eligible": true,
@@ -74771,6 +75186,25 @@
         "title": "data engineer intern"
       },
       "fingerprint": "5a2181e722ea4d8b33582f863f1e04ec66f506c81f19ffa875fd0b10b5b0eff0",
+      "revision": 1
+    },
+    "url:https://lockheedmartin.eightfold.ai/careers/job/996478360352": {
+      "eligible": true,
+      "evidence": {
+        "category": "",
+        "company": "lockheed martin",
+        "degrees": [],
+        "locations": [
+          "remote",
+          "united states"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "data engineer intern"
+      },
+      "fingerprint": "7f931e208590855335be0e0cc55cb496e61339f3d17fc8dfb3eedabe1a29f84c",
       "revision": 1
     },
     "url:https://lowes.wd5.myworkdayjobs.com/lws_external_cs/job/lowes-charlotte-technology-hub-3505/exploratory-software-engineering---undergrad-internship---summer-2027_jr-02623542": {
@@ -78089,13 +78523,12 @@
         ],
         "requirements": [],
         "terms": [
-          "n/a",
           "summer 2027"
         ],
         "title": "embedded systems engineer intern"
       },
-      "fingerprint": "5f8b71ed2b1c8c4e2cc995a13e8f9abb1834a84348e13dbf3e7d9a1468a33628",
-      "revision": 4
+      "fingerprint": "c64df5abc63ad38f54500c4bc6be0e7450d906e9fcf87c4ea907f65baeff9c54",
+      "revision": 5
     },
     "url:https://netapp.eightfold.ai/careers/job/45497201": {
       "eligible": true,
@@ -79951,9 +80384,12 @@
     "url:https://nwis.wd12.myworkdayjobs.com/nw/job/al600-600-boulevard-south-huntsville-al/software-developer-intern-coop_jr102348": {
       "eligible": true,
       "evidence": {
-        "category": "",
-        "company": "nightwing",
-        "degrees": [],
+        "category": "software",
+        "company": "nightwing intelligence solutions",
+        "degrees": [
+          "bachelor's",
+          "master's"
+        ],
         "locations": [
           "huntsville, al"
         ],
@@ -79961,10 +80397,10 @@
         "terms": [
           "summer 2027"
         ],
-        "title": "software developer co-op"
+        "title": "software developer intern/co-op"
       },
-      "fingerprint": "712a8203b32eea5f2426307abc0796f54a9633c0f0a9a8ea2fefe2ec46eb24c0",
-      "revision": 1
+      "fingerprint": "bb0bed710d354cec46b4e4d0bc8c5189bbad04f609ac3fe4086042b6e0c58d77",
+      "revision": 2
     },
     "url:https://nwis.wd12.myworkdayjobs.com/nw/job/sc102-10-patewood-drive-suite-200-greenville-sc/cyber-engineering-intern_jr102293": {
       "eligible": true,
@@ -81499,6 +81935,11 @@
         "title": "costco digital services intern - payment services"
       },
       "fingerprint": "63c509c8884bdb937d1a92ee88f9731677c9bc5f968c12c2d7935dfc562f47b0",
+      "revision": 1
+    },
+    "url:https://phigroup.wd12.myworkdayjobs.com/phihealthcareers/job/tempe-az/safety-intern_req002619": {
+      "eligible": false,
+      "fingerprint": "6c0a399f8b3187fd7137edc1b6d179c10e5012b60753098ca3e0f91c46c572f9",
       "revision": 1
     },
     "url:https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/bedford-massachusetts-united-states/intern---service-operations---bedford--ma---summer-2027_596710": {
@@ -83520,6 +83961,16 @@
       "fingerprint": "48179cfea105552287a10fdab5d265f0f0a9173e2d9d594f57dc86ba75c9a5c5",
       "revision": 1
     },
+    "url:https://rbc.wd3.myworkdayjobs.com/externalprivatepostingstudents/job/toronto-ontario-canada/xmlname-2027--ph-n--summer-data-analyst--8-months-_r-0000195115": {
+      "eligible": false,
+      "fingerprint": "ecdd05a670a0f444e763184fbe2d3fc7375f31cb62e1d008d275ed470da03b00",
+      "revision": 1
+    },
+    "url:https://rbc.wd3.myworkdayjobs.com/externalprivatepostingstudents/job/toronto-ontario-canada/xmlname-2027-insurance--summer-data-analyst--4-months-_r-0000195187": {
+      "eligible": false,
+      "fingerprint": "2ce8ee49b64690fefec3171111898fda2ab54380e0c14f7c4a6a3f540f37d26d",
+      "revision": 1
+    },
     "url:https://rbc.wd3.myworkdayjobs.com/externalprivatepostingstudents/job/toronto-ontario-canada/xmlname-2027-summer-student-opportunities-rbc-borealis---machine-learning-software-engineer--4-8-months_r-0000194837": {
       "eligible": false,
       "fingerprint": "5c424ed5ad2a66475b830b8c7466634cdf2999db0093a32118490724eef5dc78",
@@ -83646,6 +84097,11 @@
       "fingerprint": "8c1b002c907170635fb2b46bc31f6d4b10e6799535b66bde863965616ebae78a",
       "revision": 1
     },
+    "url:https://rbc.wd3.myworkdayjobs.com/rbcearlytalent1/job/toronto-ontario-canada/xmlname-2027-capital-markets--coo-group--data-analyst--8-months-_r-0000195403-1": {
+      "eligible": false,
+      "fingerprint": "2bf5507485852b8ca8f227550bcd6cb51d1ded54a4c9014a8a388c7ef6245361",
+      "revision": 1
+    },
     "url:https://rbc.wd3.myworkdayjobs.com/rbcearlytalent1/job/toronto-ontario-canada/xmlname-2027-capital-markets--global-equities--ai-engineer--16-months--co-op-_r-0000187401-1": {
       "eligible": false,
       "fingerprint": "e9cf825bf5506f09208efde1a7e82c6a74f9dfde3d787f9221b2d76e08d70caa",
@@ -83699,6 +84155,11 @@
     "url:https://rbc.wd3.myworkdayjobs.com/rbcearlytalent1/job/toronto-ontario-canada/xmlname-2027-summer-student-opportunities-technology---operations---software-developer--8-months_r-0000194627-2": {
       "eligible": false,
       "fingerprint": "0e46f1abf5e562bafe1afb603525b03f072c0fb0da3a41038d1cb0bb39032974",
+      "revision": 1
+    },
+    "url:https://rbc.wd3.myworkdayjobs.com/rbcearlytalent1/job/toronto-ontario-canada/xmlname-2027-summer-student-opportunities-technology---operations---technical-systems-analyst--8-12-months_r-0000194814-1": {
+      "eligible": false,
+      "fingerprint": "40ac590a93019153d49587ee9f518458ce705770c30b8f50e4969e5e4a3c75e8",
       "revision": 1
     },
     "url:https://rbc.wd3.myworkdayjobs.com/rbcearlytalent1/job/toronto-ontario-canada/xmlname-2027-wealth-management--summer-technology-developer--4-16-months-_r-0000194752-2": {
@@ -83761,6 +84222,11 @@
       "fingerprint": "5bbe686e136c41cd4f1a32a7992f3224341c80fab7651e1eab7e903a2e29a6b1",
       "revision": 0
     },
+    "url:https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/toronto-ontario-canada/xmlname-2027-capital-markets--coo-group--data-analyst--8-months-_r-0000195403": {
+      "eligible": false,
+      "fingerprint": "21bb47607eea97d6d97f2f2b8f035a65b6d8d14ad3b8300e40af6265039c80d6",
+      "revision": 1
+    },
     "url:https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/toronto-ontario-canada/xmlname-2027-capital-markets--global-equities--ai-engineer--16-months--co-op-_r-0000187401-2": {
       "eligible": false,
       "fingerprint": "e9cf825bf5506f09208efde1a7e82c6a74f9dfde3d787f9221b2d76e08d70caa",
@@ -83814,6 +84280,11 @@
     "url:https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/toronto-ontario-canada/xmlname-2027-summer-student-opportunities-technology---operations---software-developer--8-months_r-0000194627-1": {
       "eligible": false,
       "fingerprint": "0e46f1abf5e562bafe1afb603525b03f072c0fb0da3a41038d1cb0bb39032974",
+      "revision": 1
+    },
+    "url:https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/toronto-ontario-canada/xmlname-2027-summer-student-opportunities-technology---operations---technical-systems-analyst--8-12-months_r-0000194814-3": {
+      "eligible": false,
+      "fingerprint": "6dd43168a13a7e77bfb87e8fc55afa2e9e59702b6337b2d2f5d81743d6278e33",
       "revision": 1
     },
     "url:https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/toronto-ontario-canada/xmlname-2027-summer_r-0000194533-1": {
@@ -85274,6 +85745,27 @@
       "fingerprint": "6469e99cedd131fc21fecbad7c67a14756b1a2b0eecb80a3d9f24c436ba5f191",
       "revision": 1
     },
+    "url:https://recruiting2.ultipro.com/den1011dcec/jobboard/2615a3dd-3aa5-47ba-9a80-f7725d698200/opportunitydetail?opportunityId=05a8a005-97ff-4cff-90f6-91941ecb6bdd": {
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "coserv",
+        "degrees": [
+          "associate's",
+          "bachelor's"
+        ],
+        "locations": [
+          "corinth, tx"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "gis real estate intern"
+      },
+      "fingerprint": "ed8426f355d41472991be377a00841555cb48ffac465886b301768a7ba1e6b93",
+      "revision": 1
+    },
     "url:https://recruiting2.ultipro.com/den1011dcec/jobboard/2615a3dd-3aa5-47ba-9a80-f7725d698200/opportunitydetail?opportunityId=31b9ba4d-8cea-43a7-b825-09cc347d1d2b": {
       "eligible": true,
       "evidence": {
@@ -86305,6 +86797,11 @@
       "fingerprint": "fadf88196ed0dba48998ee9e82e2579758596609a9dcd27f6bf7c3343f9f8ac9",
       "revision": 1
     },
+    "url:https://rideuta.wd12.myworkdayjobs.com/uta/job/salt-lake-city-ut/data-reporting-and-analytics-intern_26-820": {
+      "eligible": false,
+      "fingerprint": "6b6e9eb8eb2a4f402c58908ae6fa04536099e0b52ee2c6319be9dffd1632f61d",
+      "revision": 1
+    },
     "url:https://risepoint.wd503.myworkdayjobs.com/risepoint/job/us---remote/analytics-engineering-co-op_jr101355": {
       "eligible": false,
       "fingerprint": "2477f89b0d400d389f2c3ecb713fd4ab1deae40817822796c778e357adc09d62",
@@ -86433,6 +86930,11 @@
       "fingerprint": "9526aac8aba46d2e34c4d0530b539cccd3b0ec06d551b846f5e0e2aa05583310",
       "revision": 1
     },
+    "url:https://roche.wd3.myworkdayjobs.com/roche-ext/job/santa-clara/xmlname-2027-summer-intern--digital-pathology_202611-130718": {
+      "eligible": false,
+      "fingerprint": "14fcc2d0be17a6b5604a170fd7e1da50c5ce2b613959abe9379ebb9096b92155",
+      "revision": 1
+    },
     "url:https://roche.wd3.myworkdayjobs.com/roche-ext/job/welwyn/ai---digitalisation-intern-graduate-psd_202610-127162": {
       "eligible": false,
       "fingerprint": "591074a0f9db814f73ac77b3d3ca5a1786dcf78710f0e501579f373add5142a5",
@@ -86493,6 +86995,11 @@
       "fingerprint": "0f41970d63d9ccbc94ce2b07b326a2842fc2970683d0c532a213a1b155670fa0",
       "revision": 1
     },
+    "url:https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/south-san-francisco/xmlname-2027-summer-intern---ai-biology---translation--aibt-_202612-130999": {
+      "eligible": false,
+      "fingerprint": "25f048e026b502eca96266f3c20c353e1c7bb487b1a0b6d9ed1428c2dd3441ed",
+      "revision": 1
+    },
     "url:https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/south-san-francisco/xmlname-2027-summer-intern---ai-for-drug-discovery_202611-129909": {
       "eligible": false,
       "fingerprint": "e3a44cb1e51be9f797ab9f773bc541279e2d94093683f8df19fa991b058244bc",
@@ -86516,6 +87023,11 @@
     "url:https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/south-san-francisco/xmlname-2027-summer-intern---clinical-pharmacology_202611-129678": {
       "eligible": false,
       "fingerprint": "846e52d4b1060f610b3dde438237f81f005be39ae6179b8774685609f024584a",
+      "revision": 1
+    },
+    "url:https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/south-san-francisco/xmlname-2027-summer-intern---computational-sciences-center-of-excellence--cscoe----analytics-and-workflows--a-w-_202612-132040": {
+      "eligible": false,
+      "fingerprint": "02d0daad0d0bfd1f3c787a17c9b1d3ac6f208d67d8f90adefb3d8d59d110be85",
       "revision": 1
     },
     "url:https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/south-san-francisco/xmlname-2027-summer-intern---digital--ai--and-clinical-outcome-assessments_202611-128790": {
@@ -86981,6 +87493,11 @@
       "fingerprint": "1b9d37e9f2bf65f0ce7e791a772df8eb498200cd4daed459ec5dab2a2e9021b4",
       "revision": 1
     },
+    "url:https://rsli.wd503.myworkdayjobs.com/rsli-confidential/job/philadelphia-pa/software-engineering-co-op_r6932": {
+      "eligible": false,
+      "fingerprint": "43088a719b83eb6463d8c12a0bbef384731aad45f910d77b1b06e51fc18d1536",
+      "revision": 1
+    },
     "url:https://rsm.wd1.myworkdayjobs.com/rsmcareers/job/edmonton/business-intelligence-consulting-intern---summer-2027_jr122066-1": {
       "eligible": false,
       "fingerprint": "7ab691145f12b32e55c53fd74944986f4c21fe0557b33283defebae73b4030fd",
@@ -87396,6 +87913,28 @@
       "fingerprint": "5e800d2b9fcb1f7bbd556da22c340aede70b4919e3ac7d41b26a448f3466b6bd",
       "revision": 1
     },
+    "url:https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/indiana---indianapolis/summer-2027-intern---finance-operations-associate_jr359638-2": {
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "salesforce",
+        "degrees": [
+          "bachelor's"
+        ],
+        "locations": [
+          "2 locations",
+          "atlanta, ga",
+          "indianapolis, in"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "finance intern - finance operations associate"
+      },
+      "fingerprint": "1df4ae6b85269c1af99ba8b46c1c0f5a36b3c85a99595dc6bd31788bf75d05ed",
+      "revision": 1
+    },
     "url:https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/new-york---new-york/summer-2027-intern---ai-builder_jr372300-1": {
       "eligible": false,
       "fingerprint": "f4197dd00ffbc7d842b5ff5eac2a9e060659d48f11c6c59a7013a67644a02d76",
@@ -87472,6 +88011,27 @@
       },
       "fingerprint": "2ba258ad2f9bbd6a5fe20d64c1005bbb20912c4ac82499a0e9dbcbd0b7477c32",
       "revision": 0
+    },
+    "url:https://salesforce.wd12.myworkdayjobs.com/futureforce_internships/job/indiana---indianapolis/summer-2027-intern---finance-operations-associate_jr359638-1": {
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "salesforce",
+        "degrees": [
+          "bachelor's"
+        ],
+        "locations": [
+          "atlanta, ga",
+          "indianapolis, in"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "finance intern - finance operations associate"
+      },
+      "fingerprint": "d3b1b933761d6e4ec142082525b13add788aae235d2a23daaefe6b24001274e2",
+      "revision": 1
     },
     "url:https://salesforce.wd12.myworkdayjobs.com/futureforce_internships/job/new-york---new-york/summer-2027-intern---ai-builder_jr372300": {
       "eligible": true,
@@ -87918,6 +88478,31 @@
         "title": "firmware/software engineer intern"
       },
       "fingerprint": "0a82e80786db24166dee177eb247f0c0f2ee4fed74f9e479463f021571fb3c2c",
+      "revision": 1
+    },
+    "url:https://se.jibeapply.com/jobs/149665?icims=1&lang=en-us": {
+      "eligible": true,
+      "evidence": {
+        "category": "software",
+        "company": "schneider electric",
+        "degrees": [
+          "bachelor's"
+        ],
+        "locations": [
+          "irvine, ca"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "software engineer intern"
+      },
+      "fingerprint": "3f5f4ccece5591e9aa56c7b7d30625cab402955576c75f2bdfb29646f59c5239",
+      "revision": 1
+    },
+    "url:https://se.jibeapply.com/jobs/159201?icims=1&lang=en-us": {
+      "eligible": false,
+      "fingerprint": "923bd1ce9a06a574940288de59dc1d6faad974e936ca375650635e01d6942695",
       "revision": 1
     },
     "url:https://seagatecareers.com/job/bloomington-summer-intern-afm-software-and-data-analytics-development-mn/1438719100": {
@@ -88492,8 +89077,7 @@
           "bachelor's"
         ],
         "locations": [
-          "akron, oh",
-          "dallas, tx"
+          "akron, oh"
         ],
         "requirements": [],
         "terms": [
@@ -88501,8 +89085,8 @@
         ],
         "title": "developer intern"
       },
-      "fingerprint": "742d661f5d13831567ba1626b51cb1c0adec24a6e31876f844f1ac4e5d7d3f87",
-      "revision": 1
+      "fingerprint": "0b6264942724c04915ff3ef4567c8715c235e70c7813abb42bdd264aa365f068",
+      "revision": 2
     },
     "url:https://signetjewelers.wd1.myworkdayjobs.com/signetcorporatecareers/job/support-center---irving-tx/software-engineering-intern--digital-commerce_req_84703": {
       "eligible": true,
@@ -89528,10 +90112,10 @@
           "summer 2027",
           "winter 2027"
         ],
-        "title": "software engineering intern - full-time internship - jan - june 2027"
+        "title": "software engineer intern"
       },
-      "fingerprint": "947963934111abf82420745ac4144b8bfac4e0d96fbff33906742ee177be3467",
-      "revision": 3
+      "fingerprint": "53b24c7905e4c854eb9f391790c78511778f0517f1306ae8ab4323ae1e4f6985",
+      "revision": 4
     },
     "url:https://statestreet.wd1.myworkdayjobs.com/global/job/boston-massachusetts/software-engineering-intern---full-time-internship--jan---june-2027-_r-801272": {
       "eligible": true,
@@ -89549,10 +90133,10 @@
           "summer 2027",
           "winter 2027"
         ],
-        "title": "software engineering intern - full-time internship - jan - june 2027"
+        "title": "software engineer intern"
       },
-      "fingerprint": "947963934111abf82420745ac4144b8bfac4e0d96fbff33906742ee177be3467",
-      "revision": 3
+      "fingerprint": "53b24c7905e4c854eb9f391790c78511778f0517f1306ae8ab4323ae1e4f6985",
+      "revision": 4
     },
     "url:https://statestreet.wd1.myworkdayjobs.com/global/job/boston-massachusetts/software-engineering-intern---full-time-internship--jan---june-2027-_r-801504": {
       "eligible": true,
@@ -89781,10 +90365,10 @@
           "summer 2027",
           "winter 2027"
         ],
-        "title": "software engineering intern - full-time internship - jan - june 2027"
+        "title": "software engineer intern"
       },
-      "fingerprint": "112ede44c0eab8402e9bbb2169d5e74363a78402bdcc5a6865b89a50057e09fd",
-      "revision": 3
+      "fingerprint": "e8dd70eb40e2d730d5ba46db7ffe4ee53434d31745eb90f227b32b4e1897d1be",
+      "revision": 4
     },
     "url:https://statestreet.wd1.myworkdayjobs.com/global/job/quincy-massachusetts/software-engineering-intern---full-time-internship--jan---june-2027-_r-801237": {
       "eligible": false,
@@ -90711,10 +91295,10 @@
         "terms": [
           "summer 2027"
         ],
-        "title": "software engineer intern - front-end"
+        "title": "software engineer intern, front-end"
       },
-      "fingerprint": "c0c762c91dc7a1c0664a9a01156763b8013c029ab19412ce78de7e73155bae92",
-      "revision": 4
+      "fingerprint": "c0ce6f075f3281d613b450432a2c0ee0d03a1eae4bd5a799da2ff0724ebb5e58",
+      "revision": 5
     },
     "url:https://symbotic.wd504.myworkdayjobs.com/symbotic/job/usa-wilmington--ma---hq/bot-controls_r7965": {
       "eligible": false,
@@ -90804,7 +91388,6 @@
         "company": "synchrony financial",
         "degrees": [],
         "locations": [
-          "stamford hub",
           "stamford, ct"
         ],
         "requirements": [],
@@ -90813,8 +91396,8 @@
         ],
         "title": "digital technology center intern"
       },
-      "fingerprint": "85f14041819ca0046206273cf3c854da7a31be5df3a8f5726ab52139b0c923a2",
-      "revision": 12
+      "fingerprint": "e143bd7af4cbdd72a65e28d25048daea4ee900df1e286e5a591118b8e2679626",
+      "revision": 13
     },
     "url:https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/greenville-sc/summer-2027-internship-program---technical--applied-innovation-track----information-technology---supply-chain---systems-and-cloud---artificial-intelligence_r56571": {
       "eligible": true,
@@ -90932,6 +91515,11 @@
       "fingerprint": "a8408f87c984ec1cbc9e26aa0b94890f935214bf53b516c4d8aebc936a1fe8a4",
       "revision": 1
     },
+    "url:https://synopsys.avature.net/careers/jobdetail/20028": {
+      "eligible": false,
+      "fingerprint": "598bfdd9dd3154fca2bf39d3ad8b9f4530f8d5b98927b6a5b16fc3054e2aaf02",
+      "revision": 1
+    },
     "url:https://synopsys.avature.net/careers/jobdetail/20029": {
       "eligible": true,
       "evidence": {
@@ -90982,6 +91570,26 @@
     "url:https://synopsys.avature.net/careers/jobdetail/20082": {
       "eligible": false,
       "fingerprint": "a2346ef9c683254f382e0f52a2120e226dcbd9286a349073708be806a5286d29",
+      "revision": 1
+    },
+    "url:https://synopsys.avature.net/careers/jobdetail/20125": {
+      "eligible": true,
+      "evidence": {
+        "category": "software",
+        "company": "synopsys",
+        "degrees": [
+          "bachelor's"
+        ],
+        "locations": [
+          "boulder, co"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "s&d design intern - computational geometry"
+      },
+      "fingerprint": "d73caabf82c7701e97c6bf870b8e8e068f0bb1f665c587065b7d2aaf7ab3d335",
       "revision": 1
     },
     "url:https://taec.applytojob.com/apply/bq2tfkz4n4/5058-firmware-engineer-intern": {
@@ -93410,6 +94018,26 @@
       "fingerprint": "4cae19700d352c2806d9462824bb3fd6ef39aefc62439a4af8481ef3e9ca09c5",
       "revision": 6
     },
+    "url:https://trimble.wd1.myworkdayjobs.com/trimblecareers/job/us---co-westminster/software-product-manager--summer-2027-_r58286": {
+      "eligible": true,
+      "evidence": {
+        "category": "product",
+        "company": "trimble",
+        "degrees": [
+          "bachelor's"
+        ],
+        "locations": [
+          "westminster, co"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "software product manager intern"
+      },
+      "fingerprint": "b87b6d36b74183a8efe528adaa7d8868f6409cc0ddc310c3ffcb674c5805da4e",
+      "revision": 1
+    },
     "url:https://trimble.wd1.myworkdayjobs.com/trimblecareers/job/us---co-westminster/software-testing-engineer-intern_r58077": {
       "eligible": false,
       "fingerprint": "3911dc2a73ff168e818558bfefee9bc24f95d2e758d0155f9a25995143f3eaf1",
@@ -94955,8 +95583,8 @@
     },
     "url:https://uscareers-lennox.icims.com/jobs/54888/job": {
       "eligible": false,
-      "fingerprint": "189f4c69486f5a512d3b5b545748d4426409d40092291909eb252164b791aafc",
-      "revision": 1
+      "fingerprint": "958ddce50a35bbb6eb2f0bcf1c98ebfcd14522d12e1f41844a78af2acc64bdfa",
+      "revision": 2
     },
     "url:https://uscareers-lennox.icims.com/jobs/54891/job": {
       "eligible": false,
@@ -95469,7 +96097,6 @@
         "company": "veterans united home loans",
         "degrees": [],
         "locations": [
-          "missouri",
           "remote",
           "united states"
         ],
@@ -95479,8 +96106,8 @@
         ],
         "title": "software engineer intern"
       },
-      "fingerprint": "f8708bc49103bdf761b9b233c311661cba064f6504634878d3ca3dc4bf07ece6",
-      "revision": 2
+      "fingerprint": "7b92d2ae68dbc4c5827514dbb50b41e034ce0fa52b493f81c3f243370817ff2a",
+      "revision": 3
     },
     "url:https://vetsez.breezy.hr/p/a4010fdb3a7001-full-stack-developer-intern-remote-opportunity": {
       "eligible": false,
@@ -96661,6 +97288,27 @@
     "url:https://wd1.myworkdaysite.com/recruiting/octa/octa_careers/job/orange-ca/intern--bus-operations---scheduling_jr309-1": {
       "eligible": false,
       "fingerprint": "43a61d70c17ca72a81773d1109d9c51be792e83c9515074320bc02cf07910e90",
+      "revision": 1
+    },
+    "url:https://wd1.myworkdaysite.com/recruiting/rlicorp/rli_corp_careers/job/peoria-il/data-scientist-intern---peoria--il--summer-2027-_r1935": {
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "rli",
+        "degrees": [
+          "bachelor's",
+          "master's"
+        ],
+        "locations": [
+          "peoria, il"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "data scientist intern"
+      },
+      "fingerprint": "dc13f78c98318a1973a647ca468edd791ff20cd229b552bde4b05d4bf3ba3a57",
       "revision": 1
     },
     "url:https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/bellevue-washington/research-intern---umap-2027_r0047689": {
@@ -97867,20 +98515,17 @@
         "company": "businessolver",
         "degrees": [],
         "locations": [
-          "remote",
-          "remote - usa",
-          "remote in usa",
-          "united states"
+          "remote - usa"
         ],
         "requirements": [],
         "terms": [
           "n/a",
           "summer 2027"
         ],
-        "title": "software engineer intern"
+        "title": "software engineering internship - java - work-from-home"
       },
-      "fingerprint": "fd2e684fd74638cad271460b90e9cc012c7bb0de0ce54e1d66234a06c5ad629e",
-      "revision": 1
+      "fingerprint": "df07f5d3ad05e0d46ea0081afc937cd04d19be66a39cc31cc054cd2e365c3d9c",
+      "revision": 2
     },
     "url:https://www.calicolabs.com/careers?gh_jid=8967953002": {
       "eligible": false,
@@ -98786,6 +99431,11 @@
       "fingerprint": "38403084072b412e9ea1a094068a3f45841d2c689c3b1860a211e328a398ed31",
       "revision": 0
     },
+    "url:https://www.metacareers.com/jobs/1019098644606906": {
+      "eligible": false,
+      "fingerprint": "94a0c642c8d9ba813a82144463b8c2c71d352caa3e95e653c4dfe8ebf9494676",
+      "revision": 1
+    },
     "url:https://www.metacareers.com/jobs/1023154190171838": {
       "eligible": false,
       "fingerprint": "84ffbd2b94168720920a392498e16113036f84573e5ad017f86a872a6d806322",
@@ -99493,12 +100143,7 @@
           "master's"
         ],
         "locations": [
-          "austin, tx",
-          "austin, tx +2",
-          "nyc",
-          "palo alto, ca",
-          "seattle, wa",
-          "sf"
+          "austin, tx +2"
         ],
         "requirements": [
           "- have a minimum of one quarter/semester remaining in university studies after the internship concludes. graduation date in fall 2027, spring 2028, summer 2028, fall 2028, spring 2029 or summer 2029.",
@@ -99509,10 +100154,10 @@
         "terms": [
           "summer 2027"
         ],
-        "title": "software engineer intern"
+        "title": "2027 - software engineering intern - amer"
       },
-      "fingerprint": "f3d64d5b32bb497d620ad5092da7fe18dc0883f25ecbb40171ffbe6c4652b8c0",
-      "revision": 1
+      "fingerprint": "b14eccb5898aa130803731f994df9d6e36b8065723b86c7680ebec89029a0d39",
+      "revision": 2
     },
     "url:https://www.mongodb.com/careers/job?gh_jid=8258279": {
       "eligible": false,
@@ -99543,6 +100188,11 @@
       "eligible": false,
       "fingerprint": "403a4c1cfeeb8d0c49c1fde183918505eb21937e6db178277a081d158ca8ebf9",
       "revision": 0
+    },
+    "url:https://www.netradyne.com/company/careers?gh_jid=4763270005": {
+      "eligible": false,
+      "fingerprint": "611abd5b482d97f547f4e401e1890bfcf59bdd52c92f4dbde94bf1eda511d1f6",
+      "revision": 1
     },
     "url:https://www.octant.bio/jobs?gh_jid=6260895004": {
       "eligible": true,
@@ -100863,13 +101513,12 @@
         ],
         "requirements": [],
         "terms": [
-          "n/a",
           "summer 2027"
         ],
         "title": "firmware development intern"
       },
-      "fingerprint": "c4a84a31df4fe18813969d262744e097c54b670160556411816e4db3be7a526f",
-      "revision": 1
+      "fingerprint": "15fa27ad4d3afb04716dd09adfc5a8e3bf745f5daf4aa89b77730a1a628588a1",
+      "revision": 2
     },
     "url:https://www.zipline.com/open-roles/7893955003?gh_jid=7893955003": {
       "eligible": false,
@@ -103092,6 +103741,12 @@
     "https://go.vansh.nyc/22F": 492,
     "https://go.vansh.nyc/22G": 492,
     "https://go.vansh.nyc/22H": 492,
+    "https://go.vansh.nyc/22J": 493,
+    "https://go.vansh.nyc/22L": 493,
+    "https://go.vansh.nyc/22P": 493,
+    "https://go.vansh.nyc/22X": 493,
+    "https://go.vansh.nyc/22Y": 493,
+    "https://go.vansh.nyc/22Z": 493,
     "https://go.vansh.nyc/22c": 491,
     "https://go.vansh.nyc/22d": 491,
     "https://go.vansh.nyc/22e": 491,
@@ -103099,6 +103754,10 @@
     "https://go.vansh.nyc/22o": 491,
     "https://go.vansh.nyc/22p": 491,
     "https://go.vansh.nyc/22u": 492,
+    "https://go.vansh.nyc/231": 493,
+    "https://go.vansh.nyc/234": 493,
+    "https://go.vansh.nyc/235": 493,
+    "https://go.vansh.nyc/237": 493,
     "https://go.vansh.nyc/38": 7,
     "https://go.vansh.nyc/3A": 2,
     "https://go.vansh.nyc/3F": 5,
@@ -105236,6 +105895,12 @@
     "https://go.vansh.nyc/22F": "https://lifeattiktok.com/search/7670281449669790005",
     "https://go.vansh.nyc/22G": "https://careers-gdms.icims.com/jobs/76212/job?mobile=true&needsRedirect=false",
     "https://go.vansh.nyc/22H": "https://nwis.wd12.myworkdayjobs.com/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348",
+    "https://go.vansh.nyc/22J": "https://lockheedmartin.eightfold.ai/careers/job/996478360352",
+    "https://go.vansh.nyc/22L": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/51d219e3-94fa-469e-a47a-5b5e485b9f81",
+    "https://go.vansh.nyc/22P": "https://jobs.jobvite.com/barracuda-networks-inc/job/otqcBfwq",
+    "https://go.vansh.nyc/22X": "https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-AI-Engineering-Intern_REQ385419",
+    "https://go.vansh.nyc/22Y": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009",
+    "https://go.vansh.nyc/22Z": "https://job-boards.greenhouse.io/andurilindustries/jobs/5275839007",
     "https://go.vansh.nyc/22c": "https://eabw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/31517",
     "https://go.vansh.nyc/22d": "https://eabw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/31539",
     "https://go.vansh.nyc/22e": "https://eabw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/31568",
@@ -105243,6 +105908,10 @@
     "https://go.vansh.nyc/22o": "https://cohnreznick.tal.net/vx/candidate/so/pm/1/pl/2/opp/10393-Back-End-Developer-Summer-2027-Internship-Boca-Raton-Jupiter-Miami-or-Sunrise-FL",
     "https://go.vansh.nyc/22p": "https://cohnreznick.tal.net/vx/candidate/so/pm/1/pl/2/opp/10394-front-end-developer-summer-2027-internship-austin-or-dallas-tx",
     "https://go.vansh.nyc/22u": "https://sephora.eightfold.ai/careers/job/790319018476",
+    "https://go.vansh.nyc/231": "https://careers-ibts.icims.com/jobs/2951/intern---ai-customer-contact-testing/job",
+    "https://go.vansh.nyc/234": "https://se.jibeapply.com/jobs/149665?icims=1&lang=en-us",
+    "https://go.vansh.nyc/235": "https://job-boards.greenhouse.io/figureai/jobs/4736955006",
+    "https://go.vansh.nyc/237": "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/AI-Engineer-Intern_JR113247",
     "https://go.vansh.nyc/38": "https://tower-research.com/open-positions/?gh_jid=8044334",
     "https://go.vansh.nyc/3A": "https://akunacapital.com/careers/job/8018856/?gh_jid=8018856",
     "https://go.vansh.nyc/3F": "https://www.hudsonrivertrading.com/hrt-job/software-engineering-internship-c-or-python-summer-2027/?gh_src=",
@@ -105899,7 +106568,7 @@
     "https://go.vansh.nyc/hp": "https://jobs.ashbyhq.com/tracelabs/dec74a24-a2d5-46d2-b5b9-e7a4e3f29525/application?embed=true"
   },
   "pending": [],
-  "scan_sequence": 492,
+  "scan_sequence": 493,
   "short_baseline": [
     "https://go.vansh.nyc/8j"
   ],
