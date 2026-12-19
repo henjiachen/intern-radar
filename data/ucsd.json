@@ -6622,7 +6622,6 @@
           "bachelor's"
         ],
         "locations": [
-          "boston",
           "boston, ma"
         ],
         "requirements": [],
@@ -6631,8 +6630,8 @@
         ],
         "title": "software engineer intern"
       },
-      "fingerprint": "b7ccaaa7202416c3b7b4a5c6a04960c979e259b669b8e0521dd85396ebf7bbf5",
-      "revision": 29
+      "fingerprint": "537bf968139523d33edbdc4b577a2f36bd6a47cbcf2ac3e67ccb785ba0fb7627",
+      "revision": 30
     },
     "url:https://artofproblemsolving.com/careers/job/8199296003?gh_jid=8199296003": {
       "eligible": true,
@@ -12289,6 +12288,7 @@
         "company": "boston dynamics",
         "degrees": [],
         "locations": [
+          "post, tx",
           "waltham, ma"
         ],
         "requirements": [],
@@ -12297,8 +12297,8 @@
         ],
         "title": "software intern, multiple teams"
       },
-      "fingerprint": "bf83d54b08ac3e17dc26d0d0edcb0137428a44b49cbe3890fce645a8b5e447d5",
-      "revision": 1
+      "fingerprint": "456a250d76dc49fc70e7ed5bc2f061a702a57a16ef29b84a37db1f51d04287b6",
+      "revision": 2
     },
     "url:https://bostondynamics.wd1.myworkdayjobs.com/boston_dynamics/job/waltham-office-post/software-intern--ai-ml---logistics-robotics--stretch-team_r3547": {
       "eligible": true,
@@ -12307,6 +12307,7 @@
         "company": "boston dynamics",
         "degrees": [],
         "locations": [
+          "post, tx",
           "waltham, ma"
         ],
         "requirements": [],
@@ -12315,8 +12316,8 @@
         ],
         "title": "software engineer intern - multiple teams"
       },
-      "fingerprint": "1972b990ce5d5c985f012d2400d559fd44dd222c010d89c89bc3b28524c53569",
-      "revision": 1
+      "fingerprint": "bd254c13a9706f84610169a2d19a8673bb50561a6307bc251647a37f7c5d2834",
+      "revision": 2
     },
     "url:https://bostondynamics.wd1.myworkdayjobs.com/boston_dynamics/job/waltham-office-post/software-intern--controls---logistics-robotics--stretch-team_r3549": {
       "eligible": true,
@@ -12325,6 +12326,7 @@
         "company": "boston dynamics",
         "degrees": [],
         "locations": [
+          "post, tx",
           "waltham, ma"
         ],
         "requirements": [],
@@ -12333,13 +12335,13 @@
         ],
         "title": "software engineer intern - multiple teams"
       },
-      "fingerprint": "71b815c502039bef84202c3849fa0b580abc2d5bd62cef25eda9afcc2b1150f9",
-      "revision": 1
+      "fingerprint": "c66423a1a095ae2a40005891512358e738531b3763b6a735ebaeee0ec9d37709",
+      "revision": 2
     },
     "url:https://bostondynamics.wd1.myworkdayjobs.com/boston_dynamics/job/waltham-office-post/software-intern--general-software---logistics-robotics--stretch-team_r3548": {
       "eligible": false,
-      "fingerprint": "8c0fae8e3ddea29683fdbb61fbf11ae9d4c67d6808bfa5072483634a0e0ccf13",
-      "revision": 1
+      "fingerprint": "8adf37df97097916aaf5921e794bc1925e547fb89a78fe7039bcf9a7ace398bf",
+      "revision": 2
     },
     "url:https://bostonscientific.eightfold.ai/careers/job/563602813519129": {
       "eligible": true,
@@ -14252,6 +14254,24 @@
       "fingerprint": "3595535a39037251a428f1daa423e58abc22391e9fa9fa15347a941902765bd4",
       "revision": 1
     },
+    "url:https://career8.successfactors.com/career?career_ns=job_listing&company=teleflex&career_job_req_id=14912": {
+      "eligible": true,
+      "evidence": {
+        "category": "",
+        "company": "teleflex",
+        "degrees": [],
+        "locations": [
+          "morrisville, nc"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "software engineering intern"
+      },
+      "fingerprint": "a7f4a8e5c506d03f2da8ca90e2a74293a705e69da24a14c772cee2b1f2752fe1",
+      "revision": 1
+    },
     "url:https://careers-alliedconsultants.icims.com/jobs/8815/job": {
       "eligible": false,
       "fingerprint": "90fe1e7aebad241386a7211d7e30114e8719d16d4a33a2afd3d4c60e9b77bd9e",
@@ -15289,7 +15309,8 @@
         "company": "gd ais",
         "degrees": [],
         "locations": [
-          "scottsdale, az"
+          "scottsdale, az",
+          "scottsdale, az +2"
         ],
         "requirements": [],
         "terms": [
@@ -15297,8 +15318,8 @@
         ],
         "title": "network developer intern"
       },
-      "fingerprint": "2068dba67979c1dbb63161b633cf60b76634410e1856444d84916ed1223e9750",
-      "revision": 4
+      "fingerprint": "30c9d7371a240d55ea33cfb21f77db88cd450583eb10304732cfb4d19cadc776",
+      "revision": 5
     },
     "url:https://careers-gdms.icims.com/jobs/79755/job": {
       "eligible": true,
@@ -23581,6 +23602,7 @@
           "milpitas, ca",
           "research triangle park, durham, nc",
           "san jose, ca",
+          "san jose, ca +3",
           "sf"
         ],
         "requirements": [],
@@ -23589,8 +23611,8 @@
         ],
         "title": "software engineer full stack / backend 1 intern"
       },
-      "fingerprint": "c2153b13991d85a19e45eeed3af97de0372f1ff0ce01f78bba439d67694e03d6",
-      "revision": 1
+      "fingerprint": "3414ee1985be6f2e5f5684cf3f272ecfb245592bd1468723e6cc26217e76d259",
+      "revision": 2
     },
     "url:https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/usa-research-triangle-park/software-consulting-engineer-i--intern--united-states_2025180": {
       "eligible": true,
@@ -23909,8 +23931,8 @@
     },
     "url:https://clearwateranalytics.wd1.myworkdayjobs.com/clearwater_analytics_careers/job/office---new-york/quant-developer-intern_r12183": {
       "eligible": false,
-      "fingerprint": "8e002e0a9fe39888585ebe233bd278080955dab5fd3d2d4279532433cfb3bee8",
-      "revision": 25
+      "fingerprint": "d11a2e5708e525310470424a1cd0daf2b4e7a1df6bd44daba29eeb3f1a9d9f1d",
+      "revision": 26
     },
     "url:https://clearwateranalytics.wd1.myworkdayjobs.com/clearwater_analytics_careers/job/office---new-york/quant-developer-intern_r12184": {
       "eligible": false,
@@ -37633,9 +37655,23 @@
       "revision": 1
     },
     "url:https://go.vansh.nyc/25w": {
-      "eligible": false,
-      "fingerprint": "30e18c3dd1368a208c71f073add7dc29a0776926be1a85743348f715b7881210",
-      "revision": 1
+      "eligible": true,
+      "evidence": {
+        "category": "",
+        "company": "amazon",
+        "degrees": [],
+        "locations": [
+          "new york, ny",
+          "vancouver, canada"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "junior software development engineer intern, junior developer program"
+      },
+      "fingerprint": "62a6086202cf7c08ba179f9727229f33b957cf38e76bcbb682986e3c044662d8",
+      "revision": 2
     },
     "url:https://go.vansh.nyc/2k": {
       "eligible": false,
@@ -41911,9 +41947,23 @@
       "revision": 6
     },
     "url:https://hp.wd5.myworkdayjobs.com/exteu-ac-careersite/job/san-francisco-california-united-states-of-america/software-engineering-intern--connectivity---hp-iq_uni4812": {
-      "eligible": false,
-      "fingerprint": "1c35a1cfa8bd6ac6806c58239b2c71360bea599f2ea90fccb80fc0e6e728642f",
-      "revision": 3
+      "eligible": true,
+      "evidence": {
+        "category": "hardware",
+        "company": "hp inc.",
+        "degrees": [],
+        "locations": [
+          "san francisco, ca",
+          "sf"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "software engineer intern - connectivity"
+      },
+      "fingerprint": "bfeeecac61f886883b1c39d19ae9a82675f78500b5668865db940680feffd286",
+      "revision": 4
     },
     "url:https://hp.wd5.myworkdayjobs.com/exteu-ac-careersite/job/san-francisco-california-united-states-of-america/software-product-security-intern---hp-iq_uni4810-1": {
       "eligible": true,
@@ -45018,6 +45068,27 @@
       "fingerprint": "a1f51063f4c817ac39f3f27a39905a81291d27abf6265e38af628641c33b8bf5",
       "revision": 3
     },
+    "url:https://invesco.wd1.myworkdayjobs.com/ivz/job/atlanta-georgia/early-career-intern---engineering_r-16341-1": {
+      "eligible": true,
+      "evidence": {
+        "category": "software",
+        "company": "invesco",
+        "degrees": [
+          "bachelor's",
+          "master's"
+        ],
+        "locations": [
+          "atlanta, ga"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "early career engineering intern"
+      },
+      "fingerprint": "400c3a86bd47f33a2d30c23dc94e573b6171ad1479099a541ef26a532ff5c8b5",
+      "revision": 1
+    },
     "url:https://invesco.wd1.myworkdayjobs.com/ivz/job/dallas-texas/early-career-intern---real-estate--data-science-_r-15091-1": {
       "eligible": true,
       "evidence": {
@@ -45037,6 +45108,27 @@
       },
       "fingerprint": "02c15d09e77a6e0570e00c91c7b9e6e33935da2af7f0de749a0605daf3738191",
       "revision": 2
+    },
+    "url:https://invesco.wd1.myworkdayjobs.com/ivzearlycareers/job/atlanta-georgia/early-career-intern---engineering_r-16341": {
+      "eligible": true,
+      "evidence": {
+        "category": "software",
+        "company": "invesco",
+        "degrees": [
+          "bachelor's",
+          "master's"
+        ],
+        "locations": [
+          "atlanta, ga"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "early career intern - engineering"
+      },
+      "fingerprint": "357b956d2296ed66422591e561f2c1aa9be7f5d643d65b9eed28e5829ece025d",
+      "revision": 1
     },
     "url:https://invesco.wd1.myworkdayjobs.com/ivzearlycareers/job/dallas-texas/early-career-intern---real-estate--data-science-_r-15091": {
       "eligible": true,
@@ -55563,27 +55655,9 @@
       "revision": 2
     },
     "url:https://jobs.ashbyhq.com/apex-technology-inc/4203604c-2330-4c89-8432-37af718a6bda": {
-      "eligible": true,
-      "evidence": {
-        "category": "hardware",
-        "company": "apex",
-        "degrees": [
-          "bachelor's",
-          "master's"
-        ],
-        "locations": [
-          "la",
-          "los angeles, ca"
-        ],
-        "requirements": [],
-        "terms": [
-          "spring 2027",
-          "summer 2027"
-        ],
-        "title": "software engineer intern - embedded systems"
-      },
-      "fingerprint": "e1819550394b50f2054a6c5342ea1eb5f5c3e683c67c8345d0a13ca3b1e1275d",
-      "revision": 4
+      "eligible": false,
+      "fingerprint": "600ecc029f0e3c9ea640eadb13911c84d152fe78789e5ae13046c4a6b4c9fabc",
+      "revision": 5
     },
     "url:https://jobs.ashbyhq.com/apex-technology-inc/67d59485-3586-43cf-9889-65e0b7615064": {
       "eligible": true,
@@ -65792,6 +65866,11 @@
       "fingerprint": "3c9c4c0518cee2800cc2a68219870a83653ea77859b2ac20bd8ffc8e187e33f7",
       "revision": 1
     },
+    "url:https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e": {
+      "eligible": false,
+      "fingerprint": "84468fcaa1db74ad8f88c204641c522e713cc49e92188947353258b3a1f46f09",
+      "revision": 1
+    },
     "url:https://jobs.lever.co/exowatt/ec23e694-6716-450d-bfbb-276ca8da3d1c": {
       "eligible": false,
       "fingerprint": "146ee0cd3bb50dd6e8ebd28051ebaf67a27b9e257bf5da2e6e6d3e6e723c556f",
@@ -73191,7 +73270,6 @@
         ],
         "locations": [
           "ann arbor, mi",
-          "ann arbor, mi +1",
           "phoenix, az"
         ],
         "requirements": [],
@@ -73201,8 +73279,8 @@
         ],
         "title": "software engineer intern - tooling analytics & automation"
       },
-      "fingerprint": "568d240dd20831871a2435badd59332bf94b0a1da674f8a4dcb84dc8850704d1",
-      "revision": 1
+      "fingerprint": "ef48da807af03a1383f0125290c1fa07f368bd4fbb2cd93b67546be9dc5a44a5",
+      "revision": 2
     },
     "url:https://kla.wd1.myworkdayjobs.com/search/job/ann-arbor-mi/software-engineering-intern_2641821": {
       "eligible": false,
@@ -73522,8 +73600,8 @@
     },
     "url:https://kla.wd1.myworkdayjobs.com/ur/job/ann-arbor-mi/software-engineering-intern---tooling-analytics---automation_2643517": {
       "eligible": false,
-      "fingerprint": "70674d81f29aee776ced236e14aa1ed228f07f8ac90605be368c6df35f95476b",
-      "revision": 2
+      "fingerprint": "f786bca3ed97fbaf425a38bd581b629d9cfda64c8316a5c74528fac596a01575",
+      "revision": 3
     },
     "url:https://kla.wd1.myworkdayjobs.com/ur/job/ann-arbor-mi/software-engineering-intern_2641821-2": {
       "eligible": false,
@@ -89417,6 +89495,24 @@
       "fingerprint": "a5fee1c72e6109e8356e1aca3ef5eceeb03914dea66e9743764e5aa33a3c4aac",
       "revision": 1
     },
+    "url:https://recruitingbypaycor.com/career/jobintroduction.action?clientId=8a7883d095e5298a0195e9c0bc660000&id=8a78859ea2397f1201a289c610f81934": {
+      "eligible": true,
+      "evidence": {
+        "category": "",
+        "company": "atlas oil",
+        "degrees": [],
+        "locations": [
+          "houston, tx"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "ai projects intern"
+      },
+      "fingerprint": "905dc373374e630de9a143e3e1520e8156bdec4b25495d9902e181d4bada7249",
+      "revision": 1
+    },
     "url:https://recruitingbypaycor.com/career/jobintroduction.action?clientId=8a7883d09e6b0b48019ea87932341fc1&id=8a78839ea0f4259801a11d4c815a34f2": {
       "eligible": true,
       "evidence": {
@@ -101233,6 +101329,11 @@
       "fingerprint": "0c991347996a09031d8c3fff7e34b49c119a339559a538617eaa6d3b6e3c3ed7",
       "revision": 1
     },
+    "url:https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=575730": {
+      "eligible": false,
+      "fingerprint": "e30828e02252b499052c807513aa4afd6ab0dc5b5f8d2d8638a8fe033933b925",
+      "revision": 1
+    },
     "url:https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1c6d33f4-8e70-4489-b6b7-2f1d9ca08e81&jobId=605209": {
       "eligible": false,
       "fingerprint": "8e2a2051fbbd325d51e211e6726e9a2374176efa6686ac1dc63e99501b049ba1",
@@ -101242,6 +101343,11 @@
       "eligible": false,
       "fingerprint": "1fac1fbdead6740a8dfa2dc0db7d387eccd9a5672ddfb6a4620fb9e0bd6824da",
       "revision": 0
+    },
+    "url:https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=77d4d61b-4b95-4899-a88f-59c566712325&jobId=575730": {
+      "eligible": false,
+      "fingerprint": "e30828e02252b499052c807513aa4afd6ab0dc5b5f8d2d8638a8fe033933b925",
+      "revision": 1
     },
     "url:https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b156e713-5801-4c36-bb62-a62f3bc9844f&jobId=548468": {
       "eligible": false,
@@ -102031,6 +102137,11 @@
       "revision": 1
     },
     "url:https://www.comeet.com/jobs/penlink/e5.002/software-support-intern/97.675": {
+      "eligible": false,
+      "fingerprint": "c13a43a67af6b084092b193f36e37df990320d1c7590c02611d15195f9cdbfc4",
+      "revision": 1
+    },
+    "url:https://www.comeet.com/jobs/penlink/e5.002/software-support-intern/97.675?jr_id=6b1a112d75b6738bbb62d3b9": {
       "eligible": false,
       "fingerprint": "c13a43a67af6b084092b193f36e37df990320d1c7590c02611d15195f9cdbfc4",
       "revision": 1
@@ -105042,6 +105153,11 @@
       "fingerprint": "44aaf853d142f177f667dc3236cb3cd9b0290d550bedf86f0ed038739cfc4526",
       "revision": 0
     },
+    "url:https://www.uber.com/global/en/careers/list/306243": {
+      "eligible": false,
+      "fingerprint": "5a3cb89dc7fc6b17312acdef02db9d281aa53a728aceef4cbd8dc86caa98488c",
+      "revision": 1
+    },
     "url:https://www.weareroku.com/jobs/8258241?gh_jid=8258241": {
       "eligible": true,
       "evidence": {
@@ -107431,6 +107547,8 @@
     "https://go.vansh.nyc/25G": 502,
     "https://go.vansh.nyc/25H": 502,
     "https://go.vansh.nyc/25N": 503,
+    "https://go.vansh.nyc/25V": 505,
+    "https://go.vansh.nyc/25X": 505,
     "https://go.vansh.nyc/25b": 502,
     "https://go.vansh.nyc/25c": 502,
     "https://go.vansh.nyc/25i": 502,
@@ -109649,6 +109767,8 @@
     "https://go.vansh.nyc/25G": "https://amazon.jobs/en/jobs/10628342/jr-software-development-engineer-santa-cruz-ca-jr-developer-program",
     "https://go.vansh.nyc/25H": "https://amazon.jobs/en/jobs/10621264/software-engineering-intern",
     "https://go.vansh.nyc/25N": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1",
+    "https://go.vansh.nyc/25V": "https://career8.successfactors.com/career?career_ns=job_listing&company=teleflex&career_job_req_id=14912",
+    "https://go.vansh.nyc/25X": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d095e5298a0195e9c0bc660000&id=8a78859ea2397f1201a289c610f81934",
     "https://go.vansh.nyc/25b": "https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009",
     "https://go.vansh.nyc/25c": "https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334",
     "https://go.vansh.nyc/25i": "https://tmnas.wd5.myworkdayjobs.com/externalcareerstmnas/job/Bala-Cynwyd-PA/SW_10001236",
@@ -110316,7 +110436,7 @@
     "https://go.vansh.nyc/hp": "https://jobs.ashbyhq.com/tracelabs/dec74a24-a2d5-46d2-b5b9-e7a4e3f29525/application?embed=true"
   },
   "pending": [],
-  "scan_sequence": 504,
+  "scan_sequence": 505,
   "short_baseline": [
     "https://go.vansh.nyc/8j"
   ],
