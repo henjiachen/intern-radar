@@ -6622,6 +6622,7 @@
           "bachelor's"
         ],
         "locations": [
+          "boston",
           "boston, ma"
         ],
         "requirements": [],
@@ -6630,8 +6631,8 @@
         ],
         "title": "software engineer intern"
       },
-      "fingerprint": "537bf968139523d33edbdc4b577a2f36bd6a47cbcf2ac3e67ccb785ba0fb7627",
-      "revision": 28
+      "fingerprint": "b7ccaaa7202416c3b7b4a5c6a04960c979e259b669b8e0521dd85396ebf7bbf5",
+      "revision": 29
     },
     "url:https://artofproblemsolving.com/careers/job/8199296003?gh_jid=8199296003": {
       "eligible": true,
@@ -25692,6 +25693,26 @@
       "fingerprint": "9bd0d6d482ab42708e189b19d39b8f5086d55ae89e791fd851d64c6ba8b80872",
       "revision": 1
     },
+    "url:https://dickssportinggoods.wd1.myworkdayjobs.com/dsg/job/customer-support-center/retail-analytics---summer-2027-corporate-internship_202608785-1": {
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "dick's sporting goods",
+        "degrees": [
+          "bachelor's"
+        ],
+        "locations": [
+          "pittsburgh, pa"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "retail analytics intern - corporate internship"
+      },
+      "fingerprint": "2205a4a6119e972ab896f7b186a9b4cb0ab9f815c93c63c9d5100b12607ac460",
+      "revision": 1
+    },
     "url:https://dickssportinggoods.wd1.myworkdayjobs.com/dsg/job/customer-support-center/software-engineering---summer-2027-corporate-internship_202608792-1": {
       "eligible": true,
       "evidence": {
@@ -33883,6 +33904,11 @@
       "fingerprint": "436563b6a2ea1a1c188cccef5542e76c363b89f84d69c3eddb288ae60e352438",
       "revision": 1
     },
+    "url:https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/washington-dc/decarbonization-analyst-intern---scope-3-category-11---sbti_r5061206-1": {
+      "eligible": false,
+      "fingerprint": "912fa01028388878a64bd00680c3d041e37795b7984b13cc1bef4166ebf14a00",
+      "revision": 1
+    },
     "url:https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/atlanta/ge-vernova-gridos--software-test-engineer---intern---summer-2027_r5049907-2": {
       "eligible": true,
       "evidence": {
@@ -34011,6 +34037,11 @@
     "url:https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/software-engineering-intern_r5057006-2": {
       "eligible": false,
       "fingerprint": "436563b6a2ea1a1c188cccef5542e76c363b89f84d69c3eddb288ae60e352438",
+      "revision": 1
+    },
+    "url:https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/washington-dc/decarbonization-analyst-intern---scope-3-category-11---sbti_r5061206-2": {
+      "eligible": false,
+      "fingerprint": "912fa01028388878a64bd00680c3d041e37795b7984b13cc1bef4166ebf14a00",
       "revision": 1
     },
     "url:https://gfs.wd5.myworkdayjobs.com/usjobs-gen-gfs/job/atlanta-georgia/data-engineering-internship_r-57330": {
@@ -41848,10 +41879,10 @@
         "terms": [
           "summer 2027"
         ],
-        "title": "software and engineering intern - imaging and print"
+        "title": "software and engineering intern, imaging and print"
       },
-      "fingerprint": "d8924654f301185715850176243947de71fe0bc01ca5512a5981dfd7427f99e0",
-      "revision": 2
+      "fingerprint": "dbe2311e1ed21e6c9f4ce08819b2e3e64b0796f509217975ffadaeb057a58a1c",
+      "revision": 3
     },
     "url:https://hp.wd5.myworkdayjobs.com/exteu-ac-careersite/job/san-francisco-california-united-states-of-america/software-engineering-intern---hp-iq_uni4806": {
       "eligible": false,
@@ -104925,6 +104956,26 @@
       "fingerprint": "30eef8557465032a8b2e68bc5ddd3dfd20250880a36ec18b520b7318c90b8510",
       "revision": 1
     },
+    "url:https://www.tesla.com/careers/search/job/293527": {
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "tesla",
+        "degrees": [
+          "bachelor's"
+        ],
+        "locations": [
+          "palo alto, ca"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "data engineer intern - fleet data, self-driving"
+      },
+      "fingerprint": "475d8e2d802dc3215891a2ef067e6716fc2ba06f8db24c9dbd0f1c997a791b27",
+      "revision": 1
+    },
     "url:https://www.tower-research.ca/postes-vacants?gh_jid=8212194": {
       "eligible": false,
       "fingerprint": "621dee5058e5d1cc9aaefd86e69519ad003dfcb3750f5d75bc5cb573ac6500f8",
@@ -110265,7 +110316,7 @@
     "https://go.vansh.nyc/hp": "https://jobs.ashbyhq.com/tracelabs/dec74a24-a2d5-46d2-b5b9-e7a4e3f29525/application?embed=true"
   },
   "pending": [],
-  "scan_sequence": 503,
+  "scan_sequence": 504,
   "short_baseline": [
     "https://go.vansh.nyc/8j"
   ],
