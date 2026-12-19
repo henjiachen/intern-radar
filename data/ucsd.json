@@ -23153,6 +23153,7 @@
           "bachelor's"
         ],
         "locations": [
+          "atlanta",
           "atlanta, ga"
         ],
         "requirements": [],
@@ -23161,8 +23162,8 @@
         ],
         "title": "software intern"
       },
-      "fingerprint": "9f5ebafc52d79cb5fcab953748aa33fae83aa53b6425a9b5c0a13fbf21f70f35",
-      "revision": 19
+      "fingerprint": "cfc9177c64634c08d666b8baf9896286dc9be0de455f3223d61430610e8d4e0f",
+      "revision": 20
     },
     "url:https://ciena.wd5.myworkdayjobs.com/careers/job/atlanta/wavelogic-software-intern-spring-2027_r031692": {
       "eligible": false,
@@ -23226,8 +23227,8 @@
     },
     "url:https://ciena.wd5.myworkdayjobs.com/careers/job/uk--edinburgh---19a-canning-st/software-engineering-internship--summer-2027-_r032286": {
       "eligible": false,
-      "fingerprint": "0087083c7e6fed59a41896cc645606ea35dd7062671148b743b35f6f64205827",
-      "revision": 9
+      "fingerprint": "4b89a6dca279c1b5e5ece06189db6fd57a029111ee417d38cafe899340a24e71",
+      "revision": 10
     },
     "url:https://cigna.wd5.myworkdayjobs.com/cignacareers/job/bloomfield-ct/business-analytics-intern_26012472": {
       "eligible": true,
@@ -37672,6 +37673,11 @@
       },
       "fingerprint": "62a6086202cf7c08ba179f9727229f33b957cf38e76bcbb682986e3c044662d8",
       "revision": 2
+    },
+    "url:https://go.vansh.nyc/266": {
+      "eligible": false,
+      "fingerprint": "a1326db39626db743526925ebb63cc3646f6126af2b81e50d27da8a372255324",
+      "revision": 1
     },
     "url:https://go.vansh.nyc/2k": {
       "eligible": false,
@@ -88086,6 +88092,24 @@
       "fingerprint": "ac5a60dae16376109c1162d3e4d16146726a6ce99e7441ab3964145681e436a5",
       "revision": 1
     },
+    "url:https://recruiting.paylocity.com/recruiting/jobs/details/4746318": {
+      "eligible": true,
+      "evidence": {
+        "category": "",
+        "company": "setpoint medical corporation",
+        "degrees": [],
+        "locations": [
+          "valencia, ca"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "software/firmware engineering co-op"
+      },
+      "fingerprint": "4b3208a95e351768b2c787db5641489ee1206431d2252a8e4f91e483ff814412",
+      "revision": 1
+    },
     "url:https://recruiting.ultipro.ca/ham5000hamm/jobboard/d886e470-2a21-498f-9532-54d7b09cb302/opportunitydetail?opportunityId=2c69a2b5-1c1a-42cf-8ade-e9c1e0822ab6": {
       "eligible": false,
       "fingerprint": "476ee89ebb9b3e144ec82b18951fd08875a9e40c4cd643d280bee7dc05ee926a",
@@ -102505,6 +102529,7 @@
         "locations": [
           "austin, tx",
           "chicago, il",
+          "new york, ny",
           "nyc"
         ],
         "requirements": [],
@@ -102513,8 +102538,8 @@
         ],
         "title": "software engineer intern - c++ or python"
       },
-      "fingerprint": "5a0bf55a4e4dcc4d9163297c54bcca328f436be02950980e0e6089213b21d108",
-      "revision": 1
+      "fingerprint": "9390a3e15a02d241240b373b0fa92b52f3157e08a239cbc60c0c80e3d9e36370",
+      "revision": 2
     },
     "url:https://www.hudsonrivertrading.com/careers/job?gh_jid=8059845": {
       "eligible": false,
@@ -107549,6 +107574,7 @@
     "https://go.vansh.nyc/25N": 503,
     "https://go.vansh.nyc/25V": 505,
     "https://go.vansh.nyc/25X": 505,
+    "https://go.vansh.nyc/25Z": 506,
     "https://go.vansh.nyc/25b": 502,
     "https://go.vansh.nyc/25c": 502,
     "https://go.vansh.nyc/25i": 502,
@@ -107560,6 +107586,8 @@
     "https://go.vansh.nyc/25x": 502,
     "https://go.vansh.nyc/25y": 502,
     "https://go.vansh.nyc/25z": 502,
+    "https://go.vansh.nyc/268": 506,
+    "https://go.vansh.nyc/26b": 506,
     "https://go.vansh.nyc/38": 7,
     "https://go.vansh.nyc/3A": 2,
     "https://go.vansh.nyc/3F": 5,
@@ -109769,6 +109797,7 @@
     "https://go.vansh.nyc/25N": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1",
     "https://go.vansh.nyc/25V": "https://career8.successfactors.com/career?career_ns=job_listing&company=teleflex&career_job_req_id=14912",
     "https://go.vansh.nyc/25X": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d095e5298a0195e9c0bc660000&id=8a78859ea2397f1201a289c610f81934",
+    "https://go.vansh.nyc/25Z": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052083",
     "https://go.vansh.nyc/25b": "https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009",
     "https://go.vansh.nyc/25c": "https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334",
     "https://go.vansh.nyc/25i": "https://tmnas.wd5.myworkdayjobs.com/externalcareerstmnas/job/Bala-Cynwyd-PA/SW_10001236",
@@ -109780,6 +109809,8 @@
     "https://go.vansh.nyc/25x": "https://amazon.jobs/en/jobs/10633686/jr-software-development-engineer-detroit-mi-jr-developer-program",
     "https://go.vansh.nyc/25y": "https://amazon.jobs/en/jobs/10633691/jr-software-development-engineer-portland-or-jr-developer-program",
     "https://go.vansh.nyc/25z": "https://amazon.jobs/en/jobs/10629606/jr-software-development-engineer-arlington-herndon-va-jr-developer-program",
+    "https://go.vansh.nyc/268": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4587542",
+    "https://go.vansh.nyc/26b": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746318",
     "https://go.vansh.nyc/38": "https://tower-research.com/open-positions/?gh_jid=8044334",
     "https://go.vansh.nyc/3A": "https://akunacapital.com/careers/job/8018856/?gh_jid=8018856",
     "https://go.vansh.nyc/3F": "https://www.hudsonrivertrading.com/hrt-job/software-engineering-internship-c-or-python-summer-2027/?gh_src=",
@@ -110436,7 +110467,7 @@
     "https://go.vansh.nyc/hp": "https://jobs.ashbyhq.com/tracelabs/dec74a24-a2d5-46d2-b5b9-e7a4e3f29525/application?embed=true"
   },
   "pending": [],
-  "scan_sequence": 505,
+  "scan_sequence": 506,
   "short_baseline": [
     "https://go.vansh.nyc/8j"
   ],
