@@ -21617,10 +21617,10 @@
         "terms": [
           "summer 2027"
         ],
-        "title": "software engineer intern - multiple teams"
+        "title": "2027 summer intern - bs - infrastructure software engineer - simulation"
       },
-      "fingerprint": "86723d599c73718bba8264d4572a3021d56672c79a1616e5b558186428cce5d5",
-      "revision": 2
+      "fingerprint": "c22c79423624980fea6e5d44b8cc9f5f9e9be5bb4826661c6310252dc5820b21",
+      "revision": 3
     },
     "url:https://careers.zimmerbiomet.com/us/en/job/13309": {
       "eligible": false,
@@ -43003,6 +43003,11 @@
       "fingerprint": "1d373dfb3173e84df5a26163a3051e8843acfa5960b1093ec528fce3dcfe4a42",
       "revision": 0
     },
+    "url:https://iaziqy.fa.ocs.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1/job/306243": {
+      "eligible": false,
+      "fingerprint": "5be1c5521f94221bfcb810651a4b85e0bfe223681b3b269fd315ffcdae75158f",
+      "revision": 1
+    },
     "url:https://ibqbjb.fa.ocs.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1/job/155557": {
       "eligible": true,
       "evidence": {
@@ -46617,9 +46622,11 @@
     "url:https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009": {
       "eligible": true,
       "evidence": {
-        "category": "",
+        "category": "hardware",
         "company": "ambiq",
-        "degrees": [],
+        "degrees": [
+          "bachelor's"
+        ],
         "locations": [
           "austin, tx"
         ],
@@ -46629,8 +46636,8 @@
         ],
         "title": "mcu software security intern"
       },
-      "fingerprint": "4dcea05bea05d954c4dde9a5849a26e4f55ed54c41188c5c3ce8c36a42c3e657",
-      "revision": 1
+      "fingerprint": "98ff7e96fb65886ed7e1e769bbb1918df4c8fb5039964fc2c5b816dc598277a0",
+      "revision": 2
     },
     "url:https://job-boards.greenhouse.io/amca/jobs/4425120009": {
       "eligible": true,
@@ -49130,6 +49137,27 @@
         "title": "software engineer intern - java - apps team"
       },
       "fingerprint": "8765166c9b7abcd06054aa93a7beb5a2b38b21f05bf9578e0fd4582a6d6dba35",
+      "revision": 1
+    },
+    "url:https://job-boards.greenhouse.io/forwardnetworks/jobs/8228749003": {
+      "eligible": true,
+      "evidence": {
+        "category": "software",
+        "company": "forward networks",
+        "degrees": [
+          "bachelor's",
+          "master's"
+        ],
+        "locations": [
+          "santa clara, ca"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "ui engineer intern"
+      },
+      "fingerprint": "cace83357ee50c8062989593b3d47ffa9b3cb9fba5884b555f716a1e641072da",
       "revision": 1
     },
     "url:https://job-boards.greenhouse.io/foundenergy/jobs/4719227006": {
@@ -58868,6 +58896,11 @@
       "eligible": false,
       "fingerprint": "b3c6748593b57c93a852e317dba2c82d83f354c8a49ee2217b5e23d1c057fc2a",
       "revision": 0
+    },
+    "url:https://jobs.ashbyhq.com/redwoodresearch/15c935f7-bdd3-4a58-aa6d-3686e85f8b24": {
+      "eligible": false,
+      "fingerprint": "959915e06e6825be05b2607997498e893ef8bb3ec91475853f541e8372bf387a",
+      "revision": 1
     },
     "url:https://jobs.ashbyhq.com/reflect-orbital/c394615d-26c6-4435-ad84-3ca3269c2952": {
       "eligible": false,
@@ -85199,6 +85232,26 @@
       "fingerprint": "05b25c23e2b201fa642adf4af0316f427221ca9d10bbb719b42842155b4dfe95",
       "revision": 1
     },
+    "url:https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/sunnyvale-ca/software-engineer-intern_r15177-1": {
+      "eligible": true,
+      "evidence": {
+        "category": "software",
+        "company": "proofpoint",
+        "degrees": [
+          "bachelor's"
+        ],
+        "locations": [
+          "sunnyvale, ca"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "software engineer intern"
+      },
+      "fingerprint": "32d02a4dba1a5c21b529bb9301d028c9c0f913243d6242ad9dcb60d6f0bc2b61",
+      "revision": 1
+    },
     "url:https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/sunnyvale-ca/software-engineering-intern--agentic-security_r15072": {
       "eligible": true,
       "evidence": {
@@ -91390,6 +91443,26 @@
         "title": "smart factory intern"
       },
       "fingerprint": "82e2f83233aff25362e6d0d8b024abdef9975bb1844b32fcdd8766985b31fa3f",
+      "revision": 1
+    },
+    "url:https://santander.wd3.myworkdayjobs.com/santandercareers/job/boston/xmlname-2027-data---analytics-summer-intern_req1642833": {
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "santander",
+        "degrees": [
+          "bachelor's"
+        ],
+        "locations": [
+          "boston, ma"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "data & analytics intern"
+      },
+      "fingerprint": "53f50589feb0d427f44505479f9bd6fb0df1a93a76a2d6dac76a1f2fb9a9b885",
       "revision": 1
     },
     "url:https://saputo.wd5.myworkdayjobs.com/saputo_external_careers/job/montral-qc/intern--business-intelligence-analyst-finance---hr-solutions_jr68380": {
@@ -103644,6 +103717,24 @@
       "fingerprint": "3579cb0e318e1e5314fce29a7546093d86f095fc15cad96aa9c6fdb75c91b853",
       "revision": 0
     },
+    "url:https://www.revmed.com/careers-list?gh_jid=8238215003": {
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "revolution medicines",
+        "degrees": [],
+        "locations": [
+          "redwood city, ca"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "r&d information operations intern - research informatics"
+      },
+      "fingerprint": "3dc16ed1f827df62493f516a801272ce12829bcd61143ad29fa417fab704671b",
+      "revision": 1
+    },
     "url:https://www.riotgames.com/en/work-with-us/job/8222014?gh_jid=8222014": {
       "eligible": true,
       "evidence": {
@@ -103702,9 +103793,13 @@
     "url:https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334": {
       "eligible": true,
       "evidence": {
-        "category": "",
-        "company": "rubrik job board",
-        "degrees": [],
+        "category": "software",
+        "company": "rubrik",
+        "degrees": [
+          "bachelor's",
+          "master's",
+          "phd"
+        ],
         "locations": [
           "palo alto, ca"
         ],
@@ -103712,10 +103807,10 @@
         "terms": [
           "summer 2027"
         ],
-        "title": "software engineering intern"
+        "title": "software engineer intern - summer 2027"
       },
-      "fingerprint": "efc8fedfe3a909372d25dd447381b6c27cbb17570a940d7bd0e587a5c5b0e0a5",
-      "revision": 1
+      "fingerprint": "70c1de90c98fc12cf440f9337718d34912b93e00b695fc54cd3115a50b328431",
+      "revision": 2
     },
     "url:https://www.sagesure.com/careers/current-job-openings?gh_jid=4719503006": {
       "eligible": false,
@@ -107284,6 +107379,7 @@
     "https://go.vansh.nyc/25F": 502,
     "https://go.vansh.nyc/25G": 502,
     "https://go.vansh.nyc/25H": 502,
+    "https://go.vansh.nyc/25N": 503,
     "https://go.vansh.nyc/25b": 502,
     "https://go.vansh.nyc/25c": 502,
     "https://go.vansh.nyc/25i": 502,
@@ -109501,6 +109597,7 @@
     "https://go.vansh.nyc/25F": "https://amazon.jobs/en/jobs/10628296/jr-software-development-engineer-new-york-ny-jr-developer-program",
     "https://go.vansh.nyc/25G": "https://amazon.jobs/en/jobs/10628342/jr-software-development-engineer-santa-cruz-ca-jr-developer-program",
     "https://go.vansh.nyc/25H": "https://amazon.jobs/en/jobs/10621264/software-engineering-intern",
+    "https://go.vansh.nyc/25N": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1",
     "https://go.vansh.nyc/25b": "https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009",
     "https://go.vansh.nyc/25c": "https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334",
     "https://go.vansh.nyc/25i": "https://tmnas.wd5.myworkdayjobs.com/externalcareerstmnas/job/Bala-Cynwyd-PA/SW_10001236",
@@ -110168,7 +110265,7 @@
     "https://go.vansh.nyc/hp": "https://jobs.ashbyhq.com/tracelabs/dec74a24-a2d5-46d2-b5b9-e7a4e3f29525/application?embed=true"
   },
   "pending": [],
-  "scan_sequence": 502,
+  "scan_sequence": 503,
   "short_baseline": [
     "https://go.vansh.nyc/8j"
   ],
