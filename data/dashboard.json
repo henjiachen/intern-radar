@@ -3467,6 +3467,21 @@
       "company": "Applied Research Associates",
       "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
       "graduation_status": "unknown",
+      "id": "4095b7c1613a0c8dcf5210e932d5551fad5c42ba87e9cfddaf120c3c88e18500",
+      "locations": [
+        "Alexandria, VA"
+      ],
+      "posted_at": "2026-12-21",
+      "priority": 11,
+      "priority_program": false,
+      "source": "simplify",
+      "title": "Data Science Intern",
+      "url": "https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=6c00780a-8285-4087-b87d-e1dc233f1643"
+    },
+    {
+      "company": "Applied Research Associates",
+      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
+      "graduation_status": "unknown",
       "id": "213f903de23dd6b8bd001642ad892dd1c8b85a99c4ae2386a163268e15752e0a",
       "locations": [
         "Baton Rouge, LA"
@@ -4204,21 +4219,6 @@
       "company": "Astranis",
       "graduation_detail": "\u2796 No grad year found in the available description",
       "graduation_status": "not_found",
-      "id": "a6127825738158a00146393d2615637cdc801365ffd140503936ce52b606952c",
-      "locations": [
-        "San Francisco, CA"
-      ],
-      "posted_at": "2026-09-22",
-      "priority": 11,
-      "priority_program": false,
-      "source": "greenhouse",
-      "title": "Software Engineer - Enterprise Systems Intern (Summer 2027)",
-      "url": "https://job-boards.greenhouse.io/astranis/jobs/4705610006"
-    },
-    {
-      "company": "Astranis",
-      "graduation_detail": "\u2796 No grad year found in the available description",
-      "graduation_status": "not_found",
       "id": "89c751a52cc04dc87bfcba6f3bab4f1338440f5a759d4309440ea63c14ce643d",
       "locations": [
         "San Francisco, CA"
@@ -4229,6 +4229,21 @@
       "source": "greenhouse",
       "title": "Software Engineer Backend Intern (Summer 2027)",
       "url": "https://job-boards.greenhouse.io/astranis/jobs/4705214006"
+    },
+    {
+      "company": "Astranis Space Technologies",
+      "graduation_detail": "\u2796 No grad year found in the available description",
+      "graduation_status": "not_found",
+      "id": "a6127825738158a00146393d2615637cdc801365ffd140503936ce52b606952c",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "posted_at": "2026-09-24",
+      "priority": 11,
+      "priority_program": false,
+      "source": "speedyapply",
+      "title": "Software Engineer - Enterprise Systems Intern - Summer 2027",
+      "url": "https://job-boards.greenhouse.io/astranis/jobs/4705610006"
     },
     {
       "company": "AstraZeneca",
@@ -4399,21 +4414,6 @@
       "source": "simplify",
       "title": "Software Engineer Intern",
       "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8963704002"
-    },
-    {
-      "company": "Attain Partners",
-      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
-      "graduation_status": "unknown",
-      "id": "6c768321f069cf4317293b4360ab2a9ebb22560324e63a1c01ab3f3d999a1ada",
-      "locations": [
-        "McLean, VA"
-      ],
-      "posted_at": "2026-11-17",
-      "priority": 11,
-      "priority_program": false,
-      "source": "simplify",
-      "title": "Data Analytics Intern",
-      "url": "https://job-boards.greenhouse.io/attainpartners/jobs/5485427008"
     },
     {
       "company": "Austin Sensing Company",
@@ -5649,21 +5649,6 @@
       "source": "vanshb03",
       "title": "RMCC Data Science Intern",
       "url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/RMCC-Data-Science-Intern_JR-25362"
-    },
-    {
-      "company": "Blue Cross Blue Shield of Massachusetts",
-      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
-      "graduation_status": "unknown",
-      "id": "6171fdcfce7cc1211c89fb970813184abb4aca0648f8a425f4189c4bb0ae697f",
-      "locations": [
-        "Hingham, MA"
-      ],
-      "posted_at": "2026-12-03",
-      "priority": 11,
-      "priority_program": false,
-      "source": "simplify",
-      "title": "Healthcare Data Analytics & Cost Reporting Intern",
-      "url": "https://bcbsma.wd5.myworkdayjobs.com/bcbsma/job/Hingham/Student-Intern--Healthcare-Data-Analytics---Cost-Reporting_R09112"
     },
     {
       "company": "Blue Cross Blue Shield of Michigan",
@@ -7344,21 +7329,6 @@
       "url": "https://calpionplutus.bamboohr.com/careers/310/"
     },
     {
-      "company": "Cambridge Associates",
-      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
-      "graduation_status": "unknown",
-      "id": "7a2647a8881d256d0aeffda9b092ce96d1b1e4bb7d692db422c832691073f6b2",
-      "locations": [
-        "Boston, MA"
-      ],
-      "posted_at": "2026-12-03",
-      "priority": 11,
-      "priority_program": false,
-      "source": "simplify",
-      "title": "Data Science & AI Engineer Intern",
-      "url": "https://cambridgeassociates.wd5.myworkdayjobs.com/Handshake/job/Boston/Data-Science---AI-Engineer-Internship-Program_JR0000493"
-    },
-    {
       "company": "Cambridge Investment Research",
       "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
       "graduation_status": "unknown",
@@ -8039,12 +8009,12 @@
       "locations": [
         "Chicago, IL"
       ],
-      "posted_at": "2026-09-04",
+      "posted_at": "2026-12-19",
       "priority": 11,
       "priority_program": false,
-      "source": "simplify",
-      "title": "Software Engineer Intern",
-      "url": "https://cibc.wd3.myworkdayjobs.com/search/job/Chicago-IL/XMLNAME-2027-Summer-Intern---Software-Engineering_2618322-1"
+      "source": "speedyapply",
+      "title": "2027 Summer Intern - Software Engineering",
+      "url": "https://cibc.wd3.myworkdayjobs.com/en-US/search/job/Chicago-IL/XMLNAME-2027-Summer-Intern---Software-Engineering_2618322-1"
     },
     {
       "company": "Ciena",
@@ -10096,21 +10066,6 @@
       "url": "https://job-boards.greenhouse.io/divergent/jobs/5393519008"
     },
     {
-      "company": "Divergent Technologies",
-      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
-      "graduation_status": "unknown",
-      "id": "089b79e8913bb005c6128f1debca911ecae391605188e008ff54411421540ae4",
-      "locations": [
-        "Torrance, CA"
-      ],
-      "posted_at": "2026-11-02",
-      "priority": 11,
-      "priority_program": false,
-      "source": "simplify",
-      "title": "Production Business Intelligence Intern",
-      "url": "https://job-boards.greenhouse.io/divergent/jobs/5393537008"
-    },
-    {
       "company": "Diversified Energy",
       "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
       "graduation_status": "unknown",
@@ -11011,15 +10966,14 @@
       "graduation_status": "unknown",
       "id": "91de27e9a561f988cccfc64e492fcf08147873348a013418cbafd68a75f627b4",
       "locations": [
-        "Remote in Germany",
         "Shakopee, MN"
       ],
       "posted_at": "2026-11-02",
       "priority": 11,
       "priority_program": false,
-      "source": "simplify",
+      "source": "vanshb03",
       "title": "AI Developer Intern",
-      "url": "https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/AI-Developer-Intern_R004397"
+      "url": "https://entrust.wd1.myworkdayjobs.com/EntrustCareers/job/United-States---Shakopee-MN-GHQ/AI-Developer-Intern_R004397"
     },
     {
       "company": "Environmental Defense Fund",
@@ -12457,6 +12411,21 @@
       "source": "simplify",
       "title": "Cloud Developer Intern",
       "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-Cloud-Developer-Intern_RQ233797-3"
+    },
+    {
+      "company": "General Dynamics Information Technology",
+      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
+      "graduation_status": "unknown",
+      "id": "b71906e055f10c54fb9149fe16e9dbd2654931606a9bab91ea2241a1b8025182",
+      "locations": [
+        "Falls Church, VA"
+      ],
+      "posted_at": "2026-12-21",
+      "priority": 11,
+      "priority_program": false,
+      "source": "simplify",
+      "title": "Data Analytics Associate Intern",
+      "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233985-1"
     },
     {
       "company": "General Dynamics Information Technology",
@@ -17607,21 +17576,6 @@
       "url": "https://hq-lifeway.icims.com/jobs/27218/job?mobile=true&needsRedirect=false"
     },
     {
-      "company": "Live Oak Bank",
-      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
-      "graduation_status": "unknown",
-      "id": "c5719edc66afda4b7403887cbe98e9a18c7d3fec29e1c3efe5d468cb88953f54",
-      "locations": [
-        "Wilmington, NC"
-      ],
-      "posted_at": "2026-09-16",
-      "priority": 11,
-      "priority_program": false,
-      "source": "simplify",
-      "title": "Architecture/Engineering Intern",
-      "url": "https://liveoakbancshares.wd1.myworkdayjobs.com/en-US/Live_Oak/job/Wilmington-NC/Summer-2027-Intern--Architecture-Engineering_R-002630"
-    },
-    {
       "company": "LLNL",
       "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
       "graduation_status": "unknown",
@@ -18509,21 +18463,6 @@
       "company": "ManTech",
       "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
       "graduation_status": "unknown",
-      "id": "671f476554e06a1952c914da92b1c61e2efc0d3070e09ddfab5df121375762e2",
-      "locations": [
-        "Lexington Park, MD"
-      ],
-      "posted_at": "2026-11-25",
-      "priority": 11,
-      "priority_program": false,
-      "source": "simplify",
-      "title": "C++ Developer Intern",
-      "url": "https://mantech.avature.net/en_US/careers/JobDetail/67268"
-    },
-    {
-      "company": "ManTech",
-      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
-      "graduation_status": "unknown",
       "id": "609027505c5b15398620f20931753ec331af8b56ca0c3d850402bada6168cc36",
       "locations": [
         "Remote",
@@ -18535,6 +18474,24 @@
       "source": "vanshb03",
       "title": "CNO Developer Intern",
       "url": "https://careers.mantech.com/en_US/careers/JobDetail/CNO-Developer-Intern-Active-TS-SCI-Required/67182"
+    },
+    {
+      "company": "ManTech",
+      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
+      "graduation_status": "unknown",
+      "id": "1db7bbc12914c8a04c7368465ba8607955b9ad859f813fe9346b0b0f33634036",
+      "locations": [
+        "Aurora, CO",
+        "San Antonio, TX",
+        "Hanover, MD",
+        "Herndon, VA"
+      ],
+      "posted_at": "2026-09-16",
+      "priority": 11,
+      "priority_program": false,
+      "source": "simplify",
+      "title": "Computer Network Operations Developer Intern",
+      "url": "https://mantech.avature.net/en_US/careers/JobDetail/66031"
     },
     {
       "company": "ManTech",
@@ -18671,6 +18628,39 @@
       "source": "simplify",
       "title": "ERP Data Reporting Intern",
       "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Chicago-IL/ERP-Data-Reporting-Intern_JR0000047462"
+    },
+    {
+      "company": "Marsh",
+      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
+      "graduation_status": "unknown",
+      "id": "37be0a692fe10465308bebe94c1a67e7c1269927ba7eb026c5d3a880bcfa5166",
+      "locations": [
+        "Seattle, WA",
+        "Phoenix, AZ",
+        "Minneapolis, MN"
+      ],
+      "posted_at": "2026-12-21",
+      "priority": 11,
+      "priority_program": false,
+      "source": "simplify",
+      "title": "Government Health Consulting Financial Intern",
+      "url": "https://mmc.wd1.myworkdayjobs.com/mmc/job/Minneapolis---South-Seventh/Government-Health-Consulting-Financial-Summer-Intern---College-Program-2027_R_362071"
+    },
+    {
+      "company": "Marsh",
+      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
+      "graduation_status": "unknown",
+      "id": "205c7b98a0610eabd35c52841c555be44570d0f2782be2b5f558f043e1b7f68b",
+      "locations": [
+        "Phoenix, AZ",
+        "Minneapolis, MN"
+      ],
+      "posted_at": "2026-08-21",
+      "priority": 11,
+      "priority_program": false,
+      "source": "simplify",
+      "title": "Government Health Consulting Informatics Intern - College Program",
+      "url": "https://mmc.wd1.myworkdayjobs.com/en-US/MMC/job/Phoenix---E-Camelback/Government-Health-Consulting-Informatics-Summer-Intern---College-Program-2027_R_362073"
     },
     {
       "company": "MarshBerry",
@@ -19488,6 +19478,21 @@
       "source": "vanshb03",
       "title": "Applied AI & Analytics Intern",
       "url": "https://career8.successfactors.com/career?career_ns=job_listing&company=MoodysProd&career_job_req_id=14580"
+    },
+    {
+      "company": "Motional",
+      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
+      "graduation_status": "unknown",
+      "id": "99f1341d53e1b5df1b943d40d319972d7f5b467739c70302f4ad120061154e72",
+      "locations": [
+        "Pittsburgh, PA"
+      ],
+      "posted_at": "2026-12-21",
+      "priority": 11,
+      "priority_program": false,
+      "source": "simplify",
+      "title": "Engineer Intern - Infrastructure, Data Foundry",
+      "url": "https://motional.com/open-positions/?gh_jid=8238599003#/8238599003"
     },
     {
       "company": "Motorola",
@@ -21189,6 +21194,21 @@
       "company": "Paccar",
       "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
       "graduation_status": "unknown",
+      "id": "c5736dc636c0bb8dc1289f31bdddecd886c634212d9747acbae68eb138c48335",
+      "locations": [
+        "Bellevue, WA"
+      ],
+      "posted_at": "2026-12-21",
+      "priority": 11,
+      "priority_program": false,
+      "source": "simplify",
+      "title": "Pricing & Sales Analytics Intern",
+      "url": "https://jobs.paccar.com/job/Bellevue-Pricing-&-Sales-Analytics-Intern-Summer-2027-WA-98004/1468318033/?ats=successfactors"
+    },
+    {
+      "company": "Paccar",
+      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
+      "graduation_status": "unknown",
       "id": "6228a1dc847ea74b0afbd9c413278806b31ede9b73f3fe085f5a1f1e574b3998",
       "locations": [
         "Renton, WA"
@@ -21268,27 +21288,12 @@
       "locations": [
         "Mukilteo, WA"
       ],
-      "posted_at": "2026-12-03",
+      "posted_at": "2026-12-04",
       "priority": 11,
       "priority_program": false,
-      "source": "vanshb03",
-      "title": "Software Engineer Intern",
-      "url": "https://apply.workable.com/pacific-defense/j/C5EDC22A89"
-    },
-    {
-      "company": "Pacific Defense",
-      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
-      "graduation_status": "unknown",
-      "id": "013d8c7312191bf560e51d8500051688c21b57709b2e2fb19e9ec06e719cabef",
-      "locations": [
-        "Mukilteo, WA"
-      ],
-      "posted_at": "2026-12-03",
-      "priority": 11,
-      "priority_program": false,
-      "source": "vanshb03",
-      "title": "Software Engineering Intern",
-      "url": "https://jobs.workable.com/view/wLuzrh1KyPJ2DTPhcbeb8Y/software-engineering-intern--mukilteo%2C-wa-in-mukilteo-at-pacific-defense"
+      "source": "speedyapply",
+      "title": "Software Engineering Intern- Mukilteo - WA",
+      "url": "https://apply.workable.com/pacific-defense/j/C5EDC22A89/"
     },
     {
       "company": "Pacific Life",
@@ -22946,21 +22951,6 @@
       "company": "Quest Analytics",
       "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
       "graduation_status": "unknown",
-      "id": "7835a5bbbab00ac00c86822c3497f8fc7644da80f741fc355417ca533acb3550",
-      "locations": [
-        "Overland Park, KS"
-      ],
-      "posted_at": "2026-12-14",
-      "priority": 11,
-      "priority_program": false,
-      "source": "simplify",
-      "title": "Data Engineer Intern - Summer 2027",
-      "url": "https://jobs.lever.co/questanalytics/1ae59516-1e3c-4206-b9c5-9b6bf79b63c0/apply"
-    },
-    {
-      "company": "Quest Analytics",
-      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
-      "graduation_status": "unknown",
       "id": "7a8dd162adc1431a4e4afc9842fdb14c61cc9815b5f2736f1b1166e3944eb7d6",
       "locations": [
         "Overland Park, KS"
@@ -23396,6 +23386,21 @@
       "company": "RAVE Aerospace",
       "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
       "graduation_status": "unknown",
+      "id": "1e0a7adb3456dd0cb46fcfb9296add10a601c49573209a70f0b6759087c0c2ec",
+      "locations": [
+        "Brea, CA"
+      ],
+      "posted_at": "2026-12-08",
+      "priority": 11,
+      "priority_program": false,
+      "source": "speedyapply",
+      "title": "Intern - Software Engineering",
+      "url": "https://apply.workable.com/raveaerospace/j/0BCE5B00A6/"
+    },
+    {
+      "company": "RAVE Aerospace",
+      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
+      "graduation_status": "unknown",
       "id": "eb41c819299fcf2196ef3031fbd0dde3c991a24b557c63b5d2a5c1f6a5afbb27",
       "locations": [
         "Brea, CA"
@@ -23426,21 +23431,6 @@
       "company": "RAVE Aerospace",
       "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
       "graduation_status": "unknown",
-      "id": "1e0a7adb3456dd0cb46fcfb9296add10a601c49573209a70f0b6759087c0c2ec",
-      "locations": [
-        "Brea, CA"
-      ],
-      "posted_at": "2026-12-07",
-      "priority": 11,
-      "priority_program": false,
-      "source": "vanshb03",
-      "title": "Software Engineering Intern",
-      "url": "https://apply.workable.com/raveaerospace/j/0BCE5B00A6"
-    },
-    {
-      "company": "RAVE Aerospace",
-      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
-      "graduation_status": "unknown",
       "id": "5cdc4628414a8a13b7776712a7ec2a4d4683fc72a9ae367d59255479f516ce80",
       "locations": [
         "Laramie, WY"
@@ -23466,6 +23456,21 @@
       "source": "vanshb03",
       "title": "Software Engineering Intern, Test Automation",
       "url": "https://apply.workable.com/raveaerospace/j/CB75F1E391"
+    },
+    {
+      "company": "Raytheon",
+      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
+      "graduation_status": "unknown",
+      "id": "f8f05e34a24cb5a126866b0b216207820c2446af21d7e608324fb0c06231ce9d",
+      "locations": [
+        "Cedar Rapids, IA"
+      ],
+      "posted_at": "2026-12-18",
+      "priority": 11,
+      "priority_program": false,
+      "source": "speedyapply",
+      "title": "Software Engineering Intern - Summer 2027",
+      "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-121--350-Collins-Rd-NE--BLDG-121/Software-Engineering-Intern--Summer-2027-_01888146-1"
     },
     {
       "company": "Red Bull",
@@ -24508,21 +24513,6 @@
       "source": "vanshb03",
       "title": "Software Development Intern",
       "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Software-Development-Intern--Summer-2027-_01890492"
-    },
-    {
-      "company": "RTX",
-      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
-      "graduation_status": "unknown",
-      "id": "f8f05e34a24cb5a126866b0b216207820c2446af21d7e608324fb0c06231ce9d",
-      "locations": [
-        "Cedar Rapids, IA"
-      ],
-      "posted_at": "2026-12-17",
-      "priority": 11,
-      "priority_program": false,
-      "source": "simplify",
-      "title": "Software Engineer Intern",
-      "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-121--350-Collins-Rd-NE--BLDG-121/Software-Engineering-Intern--Summer-2027-_01888146-1"
     },
     {
       "company": "RTX",
@@ -26504,21 +26494,6 @@
       "company": "Smartsheet",
       "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
       "graduation_status": "unknown",
-      "id": "258b7ed9ad833b47d37e80f796ee266d96ffca134c57a4f6c79c6c844dd3f40a",
-      "locations": [
-        "Bellevue, WA"
-      ],
-      "posted_at": "2026-12-10",
-      "priority": 11,
-      "priority_program": false,
-      "source": "simplify",
-      "title": "Software Engineer Intern - Resource Management Team",
-      "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8473930"
-    },
-    {
-      "company": "Smartsheet",
-      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
-      "graduation_status": "unknown",
       "id": "9d45b379277d0df6b374a81873e52cfeaea3e2f1eb556a27a36d845b5b807859",
       "locations": [
         "Bellevue, WA"
@@ -26529,6 +26504,21 @@
       "source": "simplify",
       "title": "Software Engineering Intern - Knowledge Graph Team",
       "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329"
+    },
+    {
+      "company": "Smartsheet",
+      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
+      "graduation_status": "unknown",
+      "id": "258b7ed9ad833b47d37e80f796ee266d96ffca134c57a4f6c79c6c844dd3f40a",
+      "locations": [
+        "Bellevue, WA"
+      ],
+      "posted_at": "2026-12-12",
+      "priority": 11,
+      "priority_program": false,
+      "source": "speedyapply",
+      "title": "Software Engineering Internship - Resource Management Team",
+      "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8473930"
     },
     {
       "company": "Smule",
@@ -26891,21 +26881,6 @@
       "url": "https://careers-springswindowfashions.icims.com/jobs/12945/information-technology---ai-internship---summer-2027/job"
     },
     {
-      "company": "SPS Commerce",
-      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
-      "graduation_status": "unknown",
-      "id": "03b3501fa8c349458ad8b36e828e19de5cef48d64aafe5541711e7b2a7fe8325",
-      "locations": [
-        "Minneapolis, MN"
-      ],
-      "posted_at": "2026-12-17",
-      "priority": 11,
-      "priority_program": false,
-      "source": "simplify",
-      "title": "Software Engineer Intern",
-      "url": "https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621"
-    },
-    {
       "company": "Stand Insurance",
       "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
       "graduation_status": "unknown",
@@ -27009,21 +26984,6 @@
       "source": "vanshb03",
       "title": "From Pixels to Populations Intern, Computer Vision and Camera Traps for Mammal Reproduction",
       "url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Historical-Resources-Internship_JR-129736"
-    },
-    {
-      "company": "State of Wisconsin Investment Board",
-      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
-      "graduation_status": "unknown",
-      "id": "4ffea34b96bada750688a505274b7395aadeb0755a8f2782e2c44665091ef7c4",
-      "locations": [
-        "Madison, WI"
-      ],
-      "posted_at": "2026-12-01",
-      "priority": 11,
-      "priority_program": false,
-      "source": "simplify",
-      "title": "Data Scientist Intern",
-      "url": "https://swib.wd12.myworkdayjobs.com/en-US/ext/job/Madison-Wisconsin/Data-Scientist-Intern_R-001331"
     },
     {
       "company": "State Street",
@@ -31498,21 +31458,6 @@
       "company": "United Parcel Service",
       "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
       "graduation_status": "unknown",
-      "id": "961decf0f5c212ab5c1b4774658bebcc1a2562c06e1e1f94390bcefae786a48c",
-      "locations": [
-        "United States"
-      ],
-      "posted_at": "2026-09-18",
-      "priority": 11,
-      "priority_program": false,
-      "source": "simplify",
-      "title": "Industrial Engineering Intern - Americas Region",
-      "url": "https://hcmportal.wd5.myworkdayjobs.com/en-US/Search/job/US---UPS-CORPORATE-OFFICES-GACOR/XMLNAME-2027-Americas-Region-Industrial-Engineering-Summer-Intern_R26032989"
-    },
-    {
-      "company": "United Parcel Service",
-      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
-      "graduation_status": "unknown",
       "id": "877d25349291d2f7563242ab66b71604bc74b63b4a4472dc33192876794735b6",
       "locations": [
         "Middleburg Heights, OH"
@@ -32372,23 +32317,6 @@
       "url": "https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Irving-TX-75062-Vizient-Corporate-HQ/XMLNAME-2027-Summer-Internship---Spend-Management-Insights_36212R"
     },
     {
-      "company": "Vizo Financial Corporate Credit Union",
-      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
-      "graduation_status": "unknown",
-      "id": "ce1e756c9406f3aa3f3e30a43c4be1cf2a08c532da6a40d507c882d9525e56f1",
-      "locations": [
-        "Middletown, PA",
-        "Remote",
-        "United States"
-      ],
-      "posted_at": "2026-12-12",
-      "priority": 11,
-      "priority_program": false,
-      "source": "vanshb03",
-      "title": "Software Development Intern",
-      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4722080"
-    },
-    {
       "company": "Vooma",
       "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
       "graduation_status": "unknown",
@@ -32689,21 +32617,6 @@
       "source": "simplify",
       "title": "Strategic Marketing Intern - Analytics & Segmentation",
       "url": "https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/North-Andover-MA/Strategic-Marketing-Intern---Analytics---Segmentation--Summer-2027_10017533"
-    },
-    {
-      "company": "Waymo",
-      "graduation_detail": "\u2796 No grad year found in the available description",
-      "graduation_status": "not_found",
-      "id": "cdda86fef3f3ff4159d15c2bb0e648b74d5f66bee60ec1dac02350cc300e84c1",
-      "locations": [
-        "Mountain View, California"
-      ],
-      "posted_at": "2026-12-08",
-      "priority": 11,
-      "priority_program": false,
-      "source": "greenhouse",
-      "title": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8464008"
     },
     {
       "company": "Waymo",
@@ -33473,9 +33386,9 @@
       "url": "https://zotecpartners.applytojob.com/apply/kZD502wRCY"
     }
   ],
-  "last_checked": "2026-12-21T09:01:07.350761+00:00",
+  "last_checked": "2026-12-21T19:04:15.586319+00:00",
   "profile": "UCSD freshman \u00b7 CS \u00b7 Summer 2027 \u00b7 US",
-  "source_failures": 5,
+  "source_failures": 7,
   "sources_checked": 104,
   "version": 1
 }
