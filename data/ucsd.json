@@ -11933,9 +11933,20 @@
       "revision": 1
     },
     "url:https://boards.greenhouse.io/robinhood/jobs/8142961?t=gh_src%3D&gh_jid=8142961": {
-      "eligible": false,
-      "fingerprint": "f9ab2a99556a8ff3338de42d1ca17dca05b6fe908c337effa13881095ff116ea",
-      "revision": 1
+      "eligible": true,
+      "evidence": {
+        "category": "",
+        "company": "robinhood",
+        "degrees": [],
+        "locations": [
+          "menlo park, ca +1"
+        ],
+        "requirements": [],
+        "terms": [],
+        "title": "software engineering intern - android - summer 2027"
+      },
+      "fingerprint": "ee95b289d1b42cce55712a2ecec0e3a43da16725cf21efbcbaa2a6e9b8537fd0",
+      "revision": 2
     },
     "url:https://boards.greenhouse.io/robinhood/jobs/8417735": {
       "eligible": true,
@@ -23177,6 +23188,7 @@
           "bachelor's"
         ],
         "locations": [
+          "atlanta",
           "atlanta, ga"
         ],
         "requirements": [],
@@ -23185,8 +23197,8 @@
         ],
         "title": "software intern"
       },
-      "fingerprint": "9f5ebafc52d79cb5fcab953748aa33fae83aa53b6425a9b5c0a13fbf21f70f35",
-      "revision": 23
+      "fingerprint": "cfc9177c64634c08d666b8baf9896286dc9be0de455f3223d61430610e8d4e0f",
+      "revision": 24
     },
     "url:https://ciena.wd5.myworkdayjobs.com/careers/job/atlanta/wavelogic-software-intern-spring-2027_r031692": {
       "eligible": false,
@@ -23250,8 +23262,8 @@
     },
     "url:https://ciena.wd5.myworkdayjobs.com/careers/job/uk--edinburgh---19a-canning-st/software-engineering-internship--summer-2027-_r032286": {
       "eligible": false,
-      "fingerprint": "0087083c7e6fed59a41896cc645606ea35dd7062671148b743b35f6f64205827",
-      "revision": 13
+      "fingerprint": "4b89a6dca279c1b5e5ece06189db6fd57a029111ee417d38cafe899340a24e71",
+      "revision": 14
     },
     "url:https://cigna.wd5.myworkdayjobs.com/cignacareers/job/bloomfield-ct/business-analytics-intern_26012472": {
       "eligible": true,
@@ -49846,17 +49858,16 @@
           "master's"
         ],
         "locations": [
-          "san francisco, ca",
-          "sf"
+          "san francisco, ca"
         ],
         "requirements": [],
         "terms": [
           "summer 2027"
         ],
-        "title": "software engineer intern - product & developer productivity - summer 2027"
+        "title": "software engineering intern - product & developer productivity - summer 2027"
       },
-      "fingerprint": "b3d5530661a2377f8f32c32597e1d84762e5453786b1146d44a75258e5c3e93d",
-      "revision": 0
+      "fingerprint": "60e5dc7ee313de9d7c5cf04786db9f7e75bbd58f039499eb86fab1fb16a87bce",
+      "revision": 1
     },
     "url:https://job-boards.greenhouse.io/hpiq/jobs/6114912004": {
       "eligible": true,
@@ -91411,8 +91422,7 @@
           "bachelor's"
         ],
         "locations": [
-          "new york, ny",
-          "nyc"
+          "new york, ny"
         ],
         "requirements": [],
         "terms": [
@@ -91420,8 +91430,8 @@
         ],
         "title": "ai builder intern"
       },
-      "fingerprint": "ae28512e61645f11dbf59cb652c32e717bf28da6b928b9385217614d0efdc0a2",
-      "revision": 1
+      "fingerprint": "6d0eeba9b7580592d1e276b40b3dd8ef85ede1a72addbc674225fb541a3fd7fd",
+      "revision": 2
     },
     "url:https://sallie-mae.wd5.myworkdayjobs.com/careers/job/arlington-va/software-engineering-intern_r26_000688": {
       "eligible": false,
@@ -91687,6 +91697,24 @@
         "title": "machine learning engineer intern"
       },
       "fingerprint": "8f598afb1c466c377182082465e39b1d066feba6c5e44e14ccde6436cd1f1460",
+      "revision": 1
+    },
+    "url:https://sandia.jobs/albuquerque-nm/intern-rd-undergraduate-summer-computer-science-research-institute-csri-onsite/35de0fd85abd4027875125d7b5b43d79/job": {
+      "eligible": true,
+      "evidence": {
+        "category": "",
+        "company": "sandia national laboratories",
+        "degrees": [],
+        "locations": [
+          "albuquerque, nm"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "intern rd undergraduate summer computer science research institute csri onsite"
+      },
+      "fingerprint": "fcc2dc1d233f7ce9d2e81fae9a8fb9afce9d8b95b4d4427697b605c5ce6b1153",
       "revision": 1
     },
     "url:https://sanofi.wd3.myworkdayjobs.com/sanoficareers/job/cambridge-ma/xmlname-2027-summer-intern-nces-statistician-expert-in-ai-cambridge-ma_r2865668": {
@@ -94870,6 +94898,7 @@
         "company": "synchrony financial",
         "degrees": [],
         "locations": [
+          "stamford hub",
           "stamford, ct"
         ],
         "requirements": [],
@@ -94878,8 +94907,8 @@
         ],
         "title": "digital technology center intern"
       },
-      "fingerprint": "e143bd7af4cbdd72a65e28d25048daea4ee900df1e286e5a591118b8e2679626",
-      "revision": 17
+      "fingerprint": "85f14041819ca0046206273cf3c854da7a31be5df3a8f5726ab52139b0c923a2",
+      "revision": 18
     },
     "url:https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/greenville-sc/summer-2027-internship-program---technical--applied-innovation-track----information-technology---supply-chain---systems-and-cloud---artificial-intelligence_r56571": {
       "eligible": true,
@@ -107783,6 +107812,7 @@
     "https://go.vansh.nyc/25y": 502,
     "https://go.vansh.nyc/25z": 502,
     "https://go.vansh.nyc/268": 506,
+    "https://go.vansh.nyc/26B": 513,
     "https://go.vansh.nyc/26b": 506,
     "https://go.vansh.nyc/26g": 509,
     "https://go.vansh.nyc/26h": 509,
@@ -110016,6 +110046,7 @@
     "https://go.vansh.nyc/25y": "https://amazon.jobs/en/jobs/10633691/jr-software-development-engineer-portland-or-jr-developer-program",
     "https://go.vansh.nyc/25z": "https://amazon.jobs/en/jobs/10629606/jr-software-development-engineer-arlington-herndon-va-jr-developer-program",
     "https://go.vansh.nyc/268": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4587542",
+    "https://go.vansh.nyc/26B": "https://sandia.jobs/albuquerque-nm/intern-rd-undergraduate-summer-computer-science-research-institute-csri-onsite/35DE0FD85ABD4027875125D7B5B43D79/job",
     "https://go.vansh.nyc/26b": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746318",
     "https://go.vansh.nyc/26g": "https://job-boards.greenhouse.io/unanet/jobs/8236374003",
     "https://go.vansh.nyc/26h": "https://job-boards.greenhouse.io/unanet/jobs/8234884003",
@@ -110683,7 +110714,7 @@
     "https://go.vansh.nyc/hp": "https://jobs.ashbyhq.com/tracelabs/dec74a24-a2d5-46d2-b5b9-e7a4e3f29525/application?embed=true"
   },
   "pending": [],
-  "scan_sequence": 512,
+  "scan_sequence": 513,
   "short_baseline": [
     "https://go.vansh.nyc/8j"
   ],
