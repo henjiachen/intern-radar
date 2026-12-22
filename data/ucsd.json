@@ -6657,6 +6657,7 @@
           "bachelor's"
         ],
         "locations": [
+          "boston",
           "boston, ma"
         ],
         "requirements": [],
@@ -6665,8 +6666,8 @@
         ],
         "title": "software engineer intern"
       },
-      "fingerprint": "537bf968139523d33edbdc4b577a2f36bd6a47cbcf2ac3e67ccb785ba0fb7627",
-      "revision": 34
+      "fingerprint": "b7ccaaa7202416c3b7b4a5c6a04960c979e259b669b8e0521dd85396ebf7bbf5",
+      "revision": 35
     },
     "url:https://artofproblemsolving.com/careers/job/8199296003?gh_jid=8199296003": {
       "eligible": true,
@@ -9988,13 +9989,12 @@
         ],
         "requirements": [],
         "terms": [
-          "n/a",
           "summer 2027"
         ],
         "title": "software systems engineer intern"
       },
-      "fingerprint": "ae9f432ba42b0e226a70e42f485f8ee432a8241beda1a43e97c23927f29935b8",
-      "revision": 1
+      "fingerprint": "ceb7ad87b21567f6b908d599095c4c6326d93cee4253215139d55695effe219f",
+      "revision": 2
     },
     "url:https://baxter.wd1.myworkdayjobs.com/baxter/job/raleigh-north-carolina/intern--digital-applications-sw-systems_jr-214575-1": {
       "eligible": true,
@@ -10029,13 +10029,12 @@
         ],
         "requirements": [],
         "terms": [
-          "n/a",
           "summer 2027"
         ],
         "title": "r&d software intern"
       },
-      "fingerprint": "a17704f19131703d76d6becabf724d31386bda60afea698d774845570e68c485",
-      "revision": 2
+      "fingerprint": "3d12736952064a7a9856d3dea66cc49bc95b34c04ebc3991e6ea1b805e70a272",
+      "revision": 3
     },
     "url:https://baxter.wd1.myworkdayjobs.com/baxter/job/round-lake-illinois/intern---data-science_jr-214618-1": {
       "eligible": true,
@@ -21619,8 +21618,8 @@
     },
     "url:https://careers.withwaymo.com/jobs?gh_jid=8240198": {
       "eligible": false,
-      "fingerprint": "f25fc77965b1c086bc2c592f44cffb89b27aad58ed9546f0866d429ca2a38ed8",
-      "revision": 1
+      "fingerprint": "399d20eed504cb7e381e23ab553657df4a0d9c6c6e9a09f419faad7052c150a0",
+      "revision": 2
     },
     "url:https://careers.withwaymo.com/jobs?gh_jid=8243556": {
       "eligible": false,
@@ -23283,7 +23282,6 @@
           "bachelor's"
         ],
         "locations": [
-          "atlanta",
           "atlanta, ga"
         ],
         "requirements": [],
@@ -23292,8 +23290,8 @@
         ],
         "title": "software intern"
       },
-      "fingerprint": "cfc9177c64634c08d666b8baf9896286dc9be0de455f3223d61430610e8d4e0f",
-      "revision": 26
+      "fingerprint": "9f5ebafc52d79cb5fcab953748aa33fae83aa53b6425a9b5c0a13fbf21f70f35",
+      "revision": 27
     },
     "url:https://ciena.wd5.myworkdayjobs.com/careers/job/atlanta/wavelogic-software-intern-spring-2027_r031692": {
       "eligible": false,
@@ -23357,8 +23355,8 @@
     },
     "url:https://ciena.wd5.myworkdayjobs.com/careers/job/uk--edinburgh---19a-canning-st/software-engineering-internship--summer-2027-_r032286": {
       "eligible": false,
-      "fingerprint": "4b89a6dca279c1b5e5ece06189db6fd57a029111ee417d38cafe899340a24e71",
-      "revision": 16
+      "fingerprint": "0087083c7e6fed59a41896cc645606ea35dd7062671148b743b35f6f64205827",
+      "revision": 17
     },
     "url:https://cigna.wd5.myworkdayjobs.com/cignacareers/job/bloomfield-ct/business-analytics-intern_26012472": {
       "eligible": true,
@@ -37843,6 +37841,16 @@
     "url:https://go.vansh.nyc/272": {
       "eligible": false,
       "fingerprint": "a577ca72573a62b269c5280b366def7906be8634b6409e5fa33bde233e61b4e2",
+      "revision": 1
+    },
+    "url:https://go.vansh.nyc/27n": {
+      "eligible": false,
+      "fingerprint": "815b14f6092142cd3803efd9e47ad07dd0eb765439e5bdfd2c9576611d2d4204",
+      "revision": 1
+    },
+    "url:https://go.vansh.nyc/27o": {
+      "eligible": false,
+      "fingerprint": "b2e89ed3cceec7b1deafd5a66366449725d679c3890e8dafde9f0773cee80058",
       "revision": 1
     },
     "url:https://go.vansh.nyc/2k": {
@@ -61540,6 +61548,124 @@
       "fingerprint": "0597882da478c238857077d1fe8b3076a99041ac7981c920bbb5df545d2344d7",
       "revision": 1
     },
+    "url:https://jobs.bmwgroup.com/job/greenville-it-innovation-&-research-intern-(summer-2027)-sout/1463127333?ats=successfactors": {
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "rolls-royce motorcars",
+        "degrees": [
+          "bachelor's"
+        ],
+        "locations": [
+          "greenville, sc"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "it innovation & research intern - summer 2027"
+      },
+      "fingerprint": "7243979e0316cd5dedad89a893b967515e168207ba5429cf4144cb6e4ee9d0b2",
+      "revision": 1
+    },
+    "url:https://jobs.bmwgroup.com/job/greenville-it-software-engineer-(dataai)-co-op-(summer-2027)-sout/1463133533?ats=successfactors": {
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "rolls-royce motorcars",
+        "degrees": [],
+        "locations": [
+          "greenville, sc"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "software engineer co-op, data/ai"
+      },
+      "fingerprint": "a489e8fe6f99b4ac5bebf7bd83d5e7bc459c46ba60aa192ecace6557d7f060fe",
+      "revision": 1
+    },
+    "url:https://jobs.bmwgroup.com/job/spartanburg-quality-&-data-analytics-co-op-(summer-2027)-sout/1463511533?ats=successfactors": {
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "rolls-royce motorcars",
+        "degrees": [
+          "bachelor's"
+        ],
+        "locations": [
+          "spartanburg, sc"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "quality & data analytics co-op"
+      },
+      "fingerprint": "5f3ab4cd5b3f016a67a36f0fa3a424ab77e07f165632185654b5c70b35c86ed4",
+      "revision": 1
+    },
+    "url:https://jobs.bmwgroup.com/job/spartanburg-quality-systems-apex-co-op-(summer-2027)-sout/1464099533?ats=successfactors": {
+      "eligible": true,
+      "evidence": {
+        "category": "software",
+        "company": "rolls-royce motorcars",
+        "degrees": [
+          "bachelor's"
+        ],
+        "locations": [
+          "spartanburg, sc"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "quality systems apex co-op"
+      },
+      "fingerprint": "17cbd2b407e293fe0aec6ab3f268999515a5efa91d680d271435d626dc7f97aa",
+      "revision": 1
+    },
+    "url:https://jobs.bmwgroup.com/job/woodruff-digitalization-software-developer-intern-(summer-2027)-id-83252/1463551533?ats=successfactors": {
+      "eligible": true,
+      "evidence": {
+        "category": "software",
+        "company": "rolls-royce motorcars",
+        "degrees": [
+          "bachelor's"
+        ],
+        "locations": [
+          "woodruff, sc"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "digitalization software developer intern"
+      },
+      "fingerprint": "b62f35cf623d033d02d0a4cfbabd14589973f48c94879a9fc4a7b2b2ab09b61d",
+      "revision": 1
+    },
+    "url:https://jobs.bmwgroup.com/job/woodruff-production-digitalization-(data-computer-science)-intern-(summer-2027)-id-83252/1463531833?ats=successfactors": {
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "rolls-royce motorcars",
+        "degrees": [
+          "bachelor's"
+        ],
+        "locations": [
+          "woodruff, sc"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "production digitalization intern - data / computer science"
+      },
+      "fingerprint": "7d417988f1b7f78d53d89e63c974d0e9404ef5b46f26cef8fa3bcad2e5aa4d44",
+      "revision": 1
+    },
     "url:https://jobs.bombardier.com/job/wichita-software-engineering-intern-%28year-round%29-ks-67209/1459029933": {
       "eligible": true,
       "evidence": {
@@ -69916,9 +70042,26 @@
       "revision": 1
     },
     "url:https://jobs.smartrecruiters.com/boschgroup/744000168328399": {
-      "eligible": false,
-      "fingerprint": "5bc77649a7c4192823411d2368bf1abc6666c136834fb5d4cbd13137a146c813",
-      "revision": 1
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "bosch home comfort",
+        "degrees": [
+          "bachelor's"
+        ],
+        "locations": [
+          "sunnyvale, ca",
+          "sunnyvale, ca, united states"
+        ],
+        "requirements": [],
+        "terms": [
+          "n/a",
+          "summer 2027"
+        ],
+        "title": "ai/ml: foundation models intern"
+      },
+      "fingerprint": "ce868cbd5e687b84ad4656770eda8bace9f7cae710b851ba71af14ef4fb5bafa",
+      "revision": 2
     },
     "url:https://jobs.smartrecruiters.com/captechconsulting/744000155019115": {
       "eligible": true,
@@ -83604,8 +83747,7 @@
           "phd"
         ],
         "locations": [
-          "santa clara, ca",
-          "us, ca, santa clara"
+          "santa clara, ca"
         ],
         "requirements": [],
         "terms": [
@@ -83613,8 +83755,8 @@
         ],
         "title": "autonomous vehicles and robotics intern"
       },
-      "fingerprint": "8fccb17ffe22f237259c975c402c4821dfa718be54ee3916887cbd92710c8ea7",
-      "revision": 19
+      "fingerprint": "4a1e1e8798e53d30299ea90916d479b67b6beb24de7959307aea18b892011e16",
+      "revision": 20
     },
     "url:https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-santa-clara/nvidia-2027-internships--computer-architecture_jr2023489": {
       "eligible": true,
@@ -83649,8 +83791,7 @@
           "phd"
         ],
         "locations": [
-          "santa clara, ca",
-          "us, ca, santa clara"
+          "santa clara, ca"
         ],
         "requirements": [],
         "terms": [
@@ -83658,13 +83799,13 @@
         ],
         "title": "deep learning computer architecture intern"
       },
-      "fingerprint": "19ddc534ba6c591699e61c28e4ac0f36d56f30d8ba7c066679a703898edd0e23",
-      "revision": 27
+      "fingerprint": "8400d639ec1580c35c008e40f374818983a0d235147e4bc99f1cb9ebd4bb7d21",
+      "revision": 28
     },
     "url:https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-santa-clara/nvidia-2027-internships--deep-learning_jr2023497-1": {
       "eligible": false,
-      "fingerprint": "2e130a5f2868de76bac5cc0b2014e17423cca8877d592cd66ad19bbf812cddb2",
-      "revision": 25
+      "fingerprint": "9399de29e1069a4982e2865aecb980bfa8fe1de46195e24a13fa38cdfe4cf167",
+      "revision": 26
     },
     "url:https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-santa-clara/nvidia-2027-internships--software-engineering_jr2023495": {
       "eligible": true,
@@ -83678,8 +83819,7 @@
         ],
         "locations": [
           "canada",
-          "santa clara, ca",
-          "us, ca, santa clara"
+          "santa clara, ca"
         ],
         "requirements": [],
         "terms": [
@@ -83687,13 +83827,13 @@
         ],
         "title": "software engineering intern"
       },
-      "fingerprint": "11559cba0989c3fdad9fec0d533976dd1eb3774cded59f4a53023fc637303123",
-      "revision": 28
+      "fingerprint": "08b7f10b1959656b88bfc09ddd927266fc46735ec94e85f59870e0b66d9fe933",
+      "revision": 29
     },
     "url:https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-santa-clara/nvidia-2027-internships--systems-software-engineering_jr2023492": {
       "eligible": false,
-      "fingerprint": "3bf512e1a45b0e32930183181eeb6f72a2b5c2eb6c003867fa1dde5c13798744",
-      "revision": 30
+      "fingerprint": "841e11a31695de396332da0d8756a2d660b0a6387a30ee0feaee132d86923242",
+      "revision": 31
     },
     "url:https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-santa-clara/nvidia-spring-2027-internships--developer-and-performance-technology_jr2023499": {
       "eligible": false,
@@ -83747,8 +83887,8 @@
     },
     "url:https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-santa-clara/phd-research-intern--generative-ai---2026_jr2016035": {
       "eligible": false,
-      "fingerprint": "29bd436b1c572fd8c84d0a6bc0bc6091eaf61e24247872d86cbf91801993da65",
-      "revision": 28
+      "fingerprint": "59b7a470a8f5d3ea85e51304f1edda5ad03bd15d38a704cae666e118ef67aafa",
+      "revision": 29
     },
     "url:https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-santa-clara/phd-research-intern--generative-ai-for-physical-ai---2027_jr2025025": {
       "eligible": false,
@@ -92656,6 +92796,32 @@
       "fingerprint": "923bd1ce9a06a574940288de59dc1d6faad974e936ca375650635e01d6942695",
       "revision": 1
     },
+    "url:https://seagatecareers.com/job/bloomington-generative-ai-&-machine-learning-engineering-intern-(summer-2027)-mn/1449487200?ats=successfactors": {
+      "eligible": false,
+      "fingerprint": "ae45ac75dbd4e3c6b6d277d6cb9e682b5e879cd1984ca420fe6c9056dec12711",
+      "revision": 1
+    },
+    "url:https://seagatecareers.com/job/bloomington-semiconductor-equipment-engineering-summer-intern-mn/1459002600?ats=successfactors": {
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "seagate technology",
+        "degrees": [
+          "bachelor's",
+          "master's"
+        ],
+        "locations": [
+          "united states"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "semiconductor equipment engineering intern"
+      },
+      "fingerprint": "1efa091df028c428b71004f02a0b7f90f52223202f3aa36d5157016eff6d5355",
+      "revision": 1
+    },
     "url:https://seagatecareers.com/job/bloomington-summer-intern-afm-software-and-data-analytics-development-mn/1438719100": {
       "eligible": true,
       "evidence": {
@@ -92674,6 +92840,32 @@
       "fingerprint": "75d43a60a67baaaeb85ff1cbf649c1625d6610e3a62663304a8ca95810603d54",
       "revision": 0
     },
+    "url:https://seagatecareers.com/job/bloomington-summer-intern-afm-software-and-data-analytics-development-mn/1438719100?ats=successfactors": {
+      "eligible": true,
+      "evidence": {
+        "category": "software",
+        "company": "seagate technology",
+        "degrees": [
+          "bachelor's",
+          "master's"
+        ],
+        "locations": [
+          "united states"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "afm software and data analytics development intern"
+      },
+      "fingerprint": "2a706d52012686d5ef9380cf040bc803c9444fd907a7aa115f26c7315e4d86d9",
+      "revision": 1
+    },
+    "url:https://seagatecareers.com/job/bloomington-summer-intern-gpu-accelerated-atomistic-magnetic-modeling-(phd)-mn/1460325700?ats=successfactors": {
+      "eligible": false,
+      "fingerprint": "ba913420e644545f71bc88bc11bc82c098ab022210d5ee49675d71c1ebe210bb",
+      "revision": 1
+    },
     "url:https://seagatecareers.com/job/bloomington-summer-intern-machine-learning-for-corporate-strategy-mn/1439996000": {
       "eligible": true,
       "evidence": {
@@ -92690,6 +92882,21 @@
         "title": "machine learning for corporate strategy intern"
       },
       "fingerprint": "483c0866e7b72fd1a05fa7950a347c1e595d0b90cc694967fe2a55fa5c848a30",
+      "revision": 1
+    },
+    "url:https://seagatecareers.com/job/derrylondonderry-ai-machine-learning-intern/1456355900?ats=successfactors": {
+      "eligible": false,
+      "fingerprint": "6c6e8975aa0e1cffb3c1f27dfecbc2b05eee728635598ff68b1fc1b1f51b8717",
+      "revision": 1
+    },
+    "url:https://seagatecareers.com/job/derrylondonderry-it-intern/1457092000?ats=successfactors": {
+      "eligible": false,
+      "fingerprint": "be09a1236c34ecc4078206d31a63bd4ce6dcf1783eede829754a153e24d4dfc6",
+      "revision": 1
+    },
+    "url:https://seagatecareers.com/job/derrylondonderry-manufacturing-execution-systems-intern/1456793500?ats=successfactors": {
+      "eligible": false,
+      "fingerprint": "769e279aa24d4a419f93550a0b2cd1c82aaf7a87d58670a8b6f815983d8c0de2",
       "revision": 1
     },
     "url:https://seagatecareers.com/job/fremont-recording-media-r&d-intern%2c-ai-&-data-science-ca-94536/1441521800": {
@@ -92728,6 +92935,31 @@
       "fingerprint": "bb94426aad04ff7a7105d0e457540805906b439af49aeb136322b57321641400",
       "revision": 1
     },
+    "url:https://seagatecareers.com/job/fremont-software-engineering-summer-2027-intern-edge-engineering-client-software-ca-94536/1457786400?ats=successfactors": {
+      "eligible": true,
+      "evidence": {
+        "category": "software",
+        "company": "seagate technology",
+        "degrees": [
+          "bachelor's"
+        ],
+        "locations": [
+          "bloomington, mn",
+          "edina, mn",
+          "fremont, ca",
+          "longmont, co",
+          "remote in usa",
+          "shakopee, mn"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "software engineer intern - edge engineering, client software"
+      },
+      "fingerprint": "a6f42541ab542ba99831d432e9faa75a8aad7347701ee3007e510d07cb12c228",
+      "revision": 1
+    },
     "url:https://seagatecareers.com/job/longmont-embedded-software-engineer-%28bachelor's-level%2c-summer-2027-intern%29-co-80501/1440885900": {
       "eligible": true,
       "evidence": {
@@ -92744,6 +92976,81 @@
         "title": "embedded software engineer intern"
       },
       "fingerprint": "82d00cd4bb1c242b0c3e9c47cc81f3ea8339be860360bf3ef2da14c396d3e1a9",
+      "revision": 1
+    },
+    "url:https://seagatecareers.com/job/longmont-embedded-software-engineer-(bachelor's-level,-summer-2027-intern)-co-80501/1440885900?ats=successfactors": {
+      "eligible": true,
+      "evidence": {
+        "category": "hardware",
+        "company": "seagate technology",
+        "degrees": [
+          "bachelor's"
+        ],
+        "locations": [
+          "longmont, co",
+          "shakopee, mn"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "embedded software engineer intern"
+      },
+      "fingerprint": "8a7776b0c5771f0fbe9c962eefeaa1905e425dba29505a47d7bfeacdeec43520",
+      "revision": 1
+    },
+    "url:https://seagatecareers.com/job/longmont-embedded-software-engineering-intern-co-80501/1440878400?ats=successfactors": {
+      "eligible": false,
+      "fingerprint": "6e74bf343ff10143291c045af2453b8ec9ae7cae3ec444787a95d375098bae28",
+      "revision": 1
+    },
+    "url:https://seagatecareers.com/job/shakopee-physical-intelligence-engineering-intern-summer-2027-mn/1453519900?ats=successfactors": {
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "seagate technology",
+        "degrees": [
+          "bachelor's",
+          "master's",
+          "phd"
+        ],
+        "locations": [
+          "shakopee, mn"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "physical intelligence engineering intern"
+      },
+      "fingerprint": "a0913918418d53299531ee838fcdf92c0de0cefd3f5c59c18aeff259b8db334e",
+      "revision": 1
+    },
+    "url:https://seagatecareers.com/job/shakopee-physical-intelligence-engineering-intern-summer-2027-mn/1453520200?ats=successfactors": {
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "seagate technology",
+        "degrees": [
+          "bachelor's",
+          "master's",
+          "phd"
+        ],
+        "locations": [
+          "shakopee, mn"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "physical intelligence engineer intern"
+      },
+      "fingerprint": "586427be537fe5d5446c0794c4d9b69f638d4ebcacf6ba9811ae6365c5c6e8ec",
+      "revision": 1
+    },
+    "url:https://seagatecareers.com/job/shakopee-research-intern-(summer-2027),-ml-and-security-mn/1439286800?ats=successfactors": {
+      "eligible": false,
+      "fingerprint": "151d879d2e05044037c450e9445b15d0973c6f4d734690d1bc8b1a741bb64339",
       "revision": 1
     },
     "url:https://seatgeek.com/jobs/8227553?gh_jid=8227553": {
@@ -106169,6 +106476,26 @@
       "fingerprint": "475d8e2d802dc3215891a2ef067e6716fc2ba06f8db24c9dbd0f1c997a791b27",
       "revision": 1
     },
+    "url:https://www.tesla.com/careers/search/job/293543": {
+      "eligible": true,
+      "evidence": {
+        "category": "software",
+        "company": "tesla",
+        "degrees": [
+          "bachelor's"
+        ],
+        "locations": [
+          "palo alto, ca"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "software engineer intern - integration tools"
+      },
+      "fingerprint": "bace1ea3bb14ad03c4f72a9035e5126df443f98a3c9a41fd18151700c2945db4",
+      "revision": 1
+    },
     "url:https://www.tesla.com/careers/search/job/293546": {
       "eligible": true,
       "evidence": {
@@ -108688,6 +109015,10 @@
     "https://go.vansh.nyc/27b": 515,
     "https://go.vansh.nyc/27c": 515,
     "https://go.vansh.nyc/27f": 515,
+    "https://go.vansh.nyc/27h": 516,
+    "https://go.vansh.nyc/27i": 516,
+    "https://go.vansh.nyc/27j": 516,
+    "https://go.vansh.nyc/27k": 516,
     "https://go.vansh.nyc/38": 7,
     "https://go.vansh.nyc/3A": 2,
     "https://go.vansh.nyc/3F": 5,
@@ -110934,6 +111265,10 @@
     "https://go.vansh.nyc/27b": "https://job-boards.greenhouse.io/echo/jobs/4552580009",
     "https://go.vansh.nyc/27c": "https://mantech.avature.net/en_US/careers/JobDetail/67703",
     "https://go.vansh.nyc/27f": "https://riddell.rec.pro.ukg.net/RID1500RIDD/JobBoard/3b55870f-22d3-4912-8882-1f10958c70f8/OpportunityDetail?opportunityId=b0a3617a-6af0-4898-9df1-891b07f24081",
+    "https://go.vansh.nyc/27h": "https://jobs.smartrecruiters.com/BoschGroup/744000168328399",
+    "https://go.vansh.nyc/27i": "https://jobs.bmwgroup.com/job/Greenville-IT-Software-Engineer-(DataAI)-Co-Op-(Summer-2027)-Sout/1463133533/?ats=successfactors",
+    "https://go.vansh.nyc/27j": "https://jobs.bmwgroup.com/job/Woodruff-Digitalization-Software-Developer-Intern-(Summer-2027)-ID-83252/1463551533/?ats=successfactors",
+    "https://go.vansh.nyc/27k": "https://jobs.bmwgroup.com/job/Woodruff-Production-Digitalization-(Data-Computer-Science)-Intern-(Summer-2027)-ID-83252/1463531833/?ats=successfactors",
     "https://go.vansh.nyc/38": "https://tower-research.com/open-positions/?gh_jid=8044334",
     "https://go.vansh.nyc/3A": "https://akunacapital.com/careers/job/8018856/?gh_jid=8018856",
     "https://go.vansh.nyc/3F": "https://www.hudsonrivertrading.com/hrt-job/software-engineering-internship-c-or-python-summer-2027/?gh_src=",
@@ -111590,7 +111925,7 @@
     "https://go.vansh.nyc/hp": "https://jobs.ashbyhq.com/tracelabs/dec74a24-a2d5-46d2-b5b9-e7a4e3f29525/application?embed=true"
   },
   "pending": [],
-  "scan_sequence": 515,
+  "scan_sequence": 516,
   "short_baseline": [
     "https://go.vansh.nyc/8j"
   ],
