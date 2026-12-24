@@ -6784,7 +6784,6 @@
           "bachelor's"
         ],
         "locations": [
-          "boston",
           "boston, ma"
         ],
         "requirements": [],
@@ -6793,8 +6792,8 @@
         ],
         "title": "software engineer intern"
       },
-      "fingerprint": "b7ccaaa7202416c3b7b4a5c6a04960c979e259b669b8e0521dd85396ebf7bbf5",
-      "revision": 39
+      "fingerprint": "537bf968139523d33edbdc4b577a2f36bd6a47cbcf2ac3e67ccb785ba0fb7627",
+      "revision": 40
     },
     "url:https://artofproblemsolving.com/careers/job/8199296003?gh_jid=8199296003": {
       "eligible": true,
@@ -61022,6 +61021,27 @@
       "fingerprint": "031c49ef25f4ed91655f6685321b2663a2516a08dbb17f2ebdedddf529a9c214",
       "revision": 1
     },
+    "url:https://jobs.ashbyhq.com/shield/52dfdcb9-e279-49de-97d0-08b7cc33179e": {
+      "eligible": true,
+      "evidence": {
+        "category": "software",
+        "company": "shield ai",
+        "degrees": [
+          "bachelor's",
+          "master's"
+        ],
+        "locations": [
+          "arlington county, arlington, va"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "summer intern - human machine teaming"
+      },
+      "fingerprint": "6bfdbf3a83683c3a54cc8c9baa82f99af6841e8477c317a74276f561b561256c",
+      "revision": 1
+    },
     "url:https://jobs.ashbyhq.com/shield/621d736b-5ae1-4d62-8f05-088753318d29": {
       "eligible": true,
       "evidence": {
@@ -110679,6 +110699,7 @@
     "https://go.vansh.nyc/28H": 523,
     "https://go.vansh.nyc/28J": 523,
     "https://go.vansh.nyc/28L": 523,
+    "https://go.vansh.nyc/28M": 524,
     "https://go.vansh.nyc/28i": 522,
     "https://go.vansh.nyc/28o": 522,
     "https://go.vansh.nyc/28p": 522,
@@ -112961,6 +112982,7 @@
     "https://go.vansh.nyc/28H": "https://cinfin.taleo.net/careersection/ex/jobdetail.ftl?job=2601063",
     "https://go.vansh.nyc/28J": "https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4",
     "https://go.vansh.nyc/28L": "https://joinbytedance.com/search/7721601232116353333",
+    "https://go.vansh.nyc/28M": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/AI-Engineer-Intern--Summer-2027_R13516",
     "https://go.vansh.nyc/28i": "https://netapp.eightfold.ai/careers/job/46316529",
     "https://go.vansh.nyc/28o": "https://career8.successfactors.com/careers?company=murataamer&career_ns=job_listing&career_job_req_id=18028",
     "https://go.vansh.nyc/28p": "https://jobs.smartrecruiters.com/Veolia/744000168774989",
@@ -113624,7 +113646,7 @@
     "https://go.vansh.nyc/hp": "https://jobs.ashbyhq.com/tracelabs/dec74a24-a2d5-46d2-b5b9-e7a4e3f29525/application?embed=true"
   },
   "pending": [],
-  "scan_sequence": 523,
+  "scan_sequence": 524,
   "short_baseline": [
     "https://go.vansh.nyc/8j"
   ],

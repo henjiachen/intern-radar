@@ -2015,22 +2015,6 @@
       "company": "Amazon",
       "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
       "graduation_status": "unknown",
-      "id": "3da4fb9be853db6fe84597bdf7ca0a8a51be31c74f412dc33a411c7a68f30d95",
-      "locations": [
-        "Arlington County, Arlington, VA",
-        "NYC"
-      ],
-      "posted_at": "2026-10-23",
-      "priority": 11,
-      "priority_program": false,
-      "source": "simplify",
-      "title": "Associate Delivery Consultant Intern - AWS Professional Services",
-      "url": "https://amazon.jobs/en/jobs/10585774/associate-delivery-consultant-intern-aws-professional-services"
-    },
-    {
-      "company": "Amazon",
-      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
-      "graduation_status": "unknown",
       "id": "de03809963b0e74fe2306840056c89d4c33ffb81acdb355d22293b0b4271bec1",
       "locations": [
         "Bellevue, WA"
@@ -26176,6 +26160,21 @@
       "company": "Shield AI",
       "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
       "graduation_status": "unknown",
+      "id": "dc1651f3013ba8e816e6dbf575de2a7a1d51e018db65e67507742f80d389a99d",
+      "locations": [
+        "Arlington County, Arlington, VA"
+      ],
+      "posted_at": "2026-11-20",
+      "priority": 11,
+      "priority_program": false,
+      "source": "simplify",
+      "title": "Operational Analysis Intern - Operational Analysis",
+      "url": "https://jobs.ashbyhq.com/shield/683deced-ddc9-4857-8783-323994263f2a/application?embed=true"
+    },
+    {
+      "company": "Shield AI",
+      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
+      "graduation_status": "unknown",
       "id": "d9043af73d79e21daafe73cb7c29173323bf8a86150343c504d4be0195514ef3",
       "locations": [
         "Seattle, WA"
@@ -26231,6 +26230,21 @@
       "source": "simplify",
       "title": "Software Engineer Intern Co-op",
       "url": "https://jobs.ashbyhq.com/shield/a28e047a-ee12-452c-883b-ecd995d1b6b2/application?embed=true"
+    },
+    {
+      "company": "Shield AI",
+      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
+      "graduation_status": "unknown",
+      "id": "ef06f1b0ff1b8288c3290aa29cc102035ad039ce0feae7b0bd2e17306e7e1501",
+      "locations": [
+        "Arlington County, Arlington, VA"
+      ],
+      "posted_at": "2026-11-20",
+      "priority": 11,
+      "priority_program": false,
+      "source": "simplify",
+      "title": "Summer Intern - Human Machine Teaming",
+      "url": "https://jobs.ashbyhq.com/shield/52dfdcb9-e279-49de-97d0-08b7cc33179e/application?embed=true"
     },
     {
       "company": "ShopBack",
@@ -27858,21 +27872,6 @@
       "source": "simplify",
       "title": "S&A Mechanical Intern",
       "url": "https://synopsys.avature.net/careers/JobDetail/20122"
-    },
-    {
-      "company": "Synopsys",
-      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
-      "graduation_status": "unknown",
-      "id": "f681249673f280c164a2cd9d2ca97a0b7e20a364b45c5e6b0b7385d283c5b530",
-      "locations": [
-        "Canonsburg, PA"
-      ],
-      "posted_at": "2026-12-17",
-      "priority": 11,
-      "priority_program": false,
-      "source": "simplify",
-      "title": "Simulation and Analysis Design Intern",
-      "url": "https://synopsys.avature.net/careers/JobDetail/20126"
     },
     {
       "company": "Systems Planning and Analysis",
@@ -33306,21 +33305,6 @@
       "url": "https://careers.westinghousenuclear.com/job/Rock-Hill-Summer-Intern-Computer-Engineering-Software-Engineering-SC-29730/1425163200/?ats=successfactors"
     },
     {
-      "company": "Westinghouse Electric Company",
-      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
-      "graduation_status": "unknown",
-      "id": "ef4c0b1a0633290820398ebbd0ff8914c864a889378051ee0ebec11141623bdb",
-      "locations": [
-        "Cranberry Township, PA"
-      ],
-      "posted_at": "2026-12-09",
-      "priority": 11,
-      "priority_program": false,
-      "source": "simplify",
-      "title": "Summer Intern - Reporting & Analytics",
-      "url": "https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Reporting-&-Analytics-PA-16066/1457281100/?ats=successfactors"
-    },
-    {
       "company": "WhatNot",
       "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
       "graduation_status": "unknown",
@@ -33855,9 +33839,9 @@
       "url": "https://zotecpartners.applytojob.com/apply/kZD502wRCY"
     }
   ],
-  "last_checked": "2026-12-24T03:21:22.723115+00:00",
+  "last_checked": "2026-12-24T11:34:51.198179+00:00",
   "profile": "UCSD freshman \u00b7 CS \u00b7 Summer 2027 \u00b7 US",
-  "source_failures": 8,
+  "source_failures": 9,
   "sources_checked": 104,
   "version": 1
 }
