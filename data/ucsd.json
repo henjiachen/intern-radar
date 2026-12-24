@@ -6811,7 +6811,6 @@
           "bachelor's"
         ],
         "locations": [
-          "boston",
           "boston, ma"
         ],
         "requirements": [],
@@ -6820,8 +6819,8 @@
         ],
         "title": "software engineer intern"
       },
-      "fingerprint": "b7ccaaa7202416c3b7b4a5c6a04960c979e259b669b8e0521dd85396ebf7bbf5",
-      "revision": 41
+      "fingerprint": "537bf968139523d33edbdc4b577a2f36bd6a47cbcf2ac3e67ccb785ba0fb7627",
+      "revision": 42
     },
     "url:https://artofproblemsolving.com/careers/job/8199296003?gh_jid=8199296003": {
       "eligible": true,
@@ -13165,6 +13164,24 @@
       "eligible": false,
       "fingerprint": "967b57ef440fd8e59ee43032ad52ad52bae5b83d936e81dd4f37529b84d8fdc4",
       "revision": 0
+    },
+    "url:https://brooklynpubliclibrary.wd12.myworkdayjobs.com/bpl/job/central-library/suny-summer-intern--webapps-_jr2026-438": {
+      "eligible": true,
+      "evidence": {
+        "category": "software",
+        "company": "brooklyn public library",
+        "degrees": [],
+        "locations": [
+          "brooklyn, ny"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "web applications intern - web applications"
+      },
+      "fingerprint": "07a3df4cd1241e37dc3705856270f45a5fe7d8ecd02a106f0c874cdb4d83b092",
+      "revision": 1
     },
     "url:https://brucepower.wd3.myworkdayjobs.com/brucepower/job/bruce-power/data-analytics-development-student_10014343": {
       "eligible": false,
@@ -29620,6 +29637,21 @@
       "fingerprint": "63385eda316c1b04874c8d5c95f827096c548d8b5af50b30ebdf256a58ce0abf",
       "revision": 1
     },
+    "url:https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/dallas-texas/intern---data-analytics---unb_jr_2610003377-1": {
+      "eligible": false,
+      "fingerprint": "4fc705d3b02ee9221967002861d56cc3966f9032a280037155bb8df9986e560e",
+      "revision": 1
+    },
+    "url:https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/dallas-texas/intern---data-analytics_jr_2610003384-1": {
+      "eligible": false,
+      "fingerprint": "4fc705d3b02ee9221967002861d56cc3966f9032a280037155bb8df9986e560e",
+      "revision": 1
+    },
+    "url:https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/newtown-square-pennsylvania/intern---scheduling_jr_2610003874-1": {
+      "eligible": false,
+      "fingerprint": "a663962aeff7d1572166d49baf2421315e1d225b6a5166354653887185ac2fb4",
+      "revision": 1
+    },
     "url:https://ensemblehp.wd5.myworkdayjobs.com/ensemblehealthpartnerscareers/job/remote---nationwide/data-scientist--ai_r048077": {
       "eligible": false,
       "fingerprint": "2b12def317fb2de57f6ed3b93bbd98b7fbf86542a479a0edd0c3df4d5edfeaea",
@@ -38557,9 +38589,23 @@
       "revision": 1
     },
     "url:https://go.vansh.nyc/28x": {
-      "eligible": false,
-      "fingerprint": "cc95e5e13f7467bf10749d69293e672f2fd5040cb96dd60450ffd0a271b84204",
-      "revision": 1
+      "eligible": true,
+      "evidence": {
+        "category": "",
+        "company": "pcl construction",
+        "degrees": [],
+        "locations": [
+          "edmonton, canada",
+          "newark, nj"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "student ai developer intern"
+      },
+      "fingerprint": "d20915f1c802ae70f24a20a9f5425908481b2bf345a39ba8710c4557583353d6",
+      "revision": 2
     },
     "url:https://go.vansh.nyc/2k": {
       "eligible": false,
@@ -43288,6 +43334,11 @@
       "eligible": false,
       "fingerprint": "0f1361b279f7689d92998b27a5714303db761319b9673eac5f816b2bee4a9b70",
       "revision": 4
+    },
+    "url:https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/sunnyvale-california-united-states-of-america/technology-solutions-intern_1214137": {
+      "eligible": false,
+      "fingerprint": "d1f7a5769a25b708b629956dd3780409fc5308209b26b40a3264f9d621d1cd85",
+      "revision": 1
     },
     "url:https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/sunnyvale-california/ai-engineering-technical-intern_1218702": {
       "eligible": true,
@@ -70317,6 +70368,27 @@
       "fingerprint": "4303027551980aedbf5a71f1b5eb74189cb1c44188ed29e85384295e15552349",
       "revision": 1
     },
+    "url:https://jobs.pseg.com/job/newark-summer-2027-it-intern-eaps-integration-nj-07101/1461230300?ats=successfactors": {
+      "eligible": true,
+      "evidence": {
+        "category": "software",
+        "company": "public service enterprise group",
+        "degrees": [
+          "bachelor's",
+          "master's"
+        ],
+        "locations": [
+          "newark, nj"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "it intern - eaps integration"
+      },
+      "fingerprint": "05974c7ccee645f86f17cf0466b18b48004428535846bb18bd9945aff3e4cbe0",
+      "revision": 1
+    },
     "url:https://jobs.republicfinance.com/jobs/15411?icims=1&lang=en-us": {
       "eligible": true,
       "evidence": {
@@ -75940,6 +76012,11 @@
       "fingerprint": "c36d77354d4a7f7b47154a2fb3c37ecd02fd752c08a986af9283fead59c2437b",
       "revision": 1
     },
+    "url:https://kp.taleo.net/careersection/external/jobdetail.ftl?job=1468655": {
+      "eligible": false,
+      "fingerprint": "79bd8ba8353bb452044467088ad401ff1db22bd54a61136e56ac3a094bef22f5",
+      "revision": 1
+    },
     "url:https://kqed.applytojob.com/apply/5gz2elmqfy/audience-intelligence-analytics-intern": {
       "eligible": false,
       "fingerprint": "07d8071c12e8d916a0e3565249f200b9c5482001da73101d1831f6a6656274d4",
@@ -76046,6 +76123,24 @@
     "url:https://lbl.taleo.net/careersection/5/jobdetail.ftl?job=107993": {
       "eligible": false,
       "fingerprint": "fa78cb3a5a8219d04c5273e8477dbe3a4da25edfc08c5a6d3d3fd7f6557f5941",
+      "revision": 1
+    },
+    "url:https://lbwl.wd12.myworkdayjobs.com/bwlcareers/job/lansing-mi/intern--gis_jr100506": {
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "lansing board of water & light",
+        "degrees": [],
+        "locations": [
+          "lansing, mi"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "geographical information system intern"
+      },
+      "fingerprint": "9c1ce192b5b03c7270b9708ec4e9572a34f065325c52dbd45b0cc15d11515e80",
       "revision": 1
     },
     "url:https://learfield.wd5.myworkdayjobs.com/learfield/job/dallas-tx/partner-intelligence-intern_r101680-1": {
@@ -79408,6 +79503,11 @@
     "url:https://lilly.wd115.myworkdayjobs.com/cmp/job/us-indianapolis-in/ai-phd-visual-analytics-phd-intern_r-115758": {
       "eligible": false,
       "fingerprint": "53926ca090586cfa9b17b8f99443bfcefc90968186d0dfd316c69e67ea64fc00",
+      "revision": 1
+    },
+    "url:https://lithiumamericas.wd108.myworkdayjobs.com/external_careers_sg/job/reno-business-office/data-analyst-intern_jr100113": {
+      "eligible": false,
+      "fingerprint": "3d043a7410c2dcce56a95cb71f2da0971b07415c11415db2658521f9070a2fae",
       "revision": 1
     },
     "url:https://livenation.wd503.myworkdayjobs.com/lnexternalsite/job/beverly-hills-ca-usa/strategy-and-analytics-intern_jr-94525": {
@@ -96028,6 +96128,11 @@
       "fingerprint": "eb0f1b1b19f558f3bc02b482f416f56252ee9ffc0881c4d89565909b7aadd803",
       "revision": 1
     },
+    "url:https://soti.wd3.myworkdayjobs.com/soti-next-gen/job/mississauga-canada--meadowvale-office-hq/software-developer-intern--devops---may-2027-12-months-_r10826-1": {
+      "eligible": false,
+      "fingerprint": "eb8f6626d944358f925ea77aafc9a66251af4b9d136fd7b49cfcc331b103ced4",
+      "revision": 1
+    },
     "url:https://soti.wd3.myworkdayjobs.com/soti-next-gen/job/mississauga-canada--meadowvale-office-hq/software-developer-intern--may-2027---12-months-_r10677": {
       "eligible": false,
       "fingerprint": "b13610f57f6a1bf8c8b8a805867c9fbdcc29e39379ff5ef7a4c007a20a5402e1",
@@ -106933,6 +107038,44 @@
       "fingerprint": "3348f7f82faa238c1aca1c69d3e59dafdf6734d023c532670e00c7a6e574f65d",
       "revision": 0
     },
+    "url:https://www.pega.com/about/careers/24257/software-engineering-intern-customer-service-and-genai-summer-2027": {
+      "eligible": true,
+      "evidence": {
+        "category": "",
+        "company": "pegasystems",
+        "degrees": [],
+        "locations": [
+          "waltham, ma"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "software engineering intern, customer service and genai"
+      },
+      "fingerprint": "77f96ab24015fddbddbbd54f2600a56cd07b5d7d2ed692d0fe470b01944cfdb1",
+      "revision": 1
+    },
+    "url:https://www.pega.com/about/careers/24258/software-engineer-intern-genai": {
+      "eligible": true,
+      "evidence": {
+        "category": "",
+        "company": "pegasystems",
+        "degrees": [],
+        "locations": [
+          "manchester, nh",
+          "united states",
+          "waltham, ma"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "software engineer intern"
+      },
+      "fingerprint": "91f81abbdfa5512a38b065d7dc63a8724766e6ee0b489bc21f926d5a107ef039",
+      "revision": 1
+    },
     "url:https://www.pinterestcareers.com/jobs?gh_jid=7838577": {
       "eligible": true,
       "evidence": {
@@ -110950,6 +111093,8 @@
     "https://go.vansh.nyc/28s": 522,
     "https://go.vansh.nyc/28v": 522,
     "https://go.vansh.nyc/28z": 522,
+    "https://go.vansh.nyc/292": 526,
+    "https://go.vansh.nyc/295": 526,
     "https://go.vansh.nyc/38": 7,
     "https://go.vansh.nyc/3A": 2,
     "https://go.vansh.nyc/3F": 5,
@@ -113235,6 +113380,8 @@
     "https://go.vansh.nyc/28s": "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/R-D-IT-Analyst---Applied-AI-Intern_R7599",
     "https://go.vansh.nyc/28v": "https://lockheedmartin.eightfold.ai/careers/job/996477642584",
     "https://go.vansh.nyc/28z": "https://jobs.ashbyhq.com/weave/913a3ccc-03cb-4431-b069-0a351b5eabb8",
+    "https://go.vansh.nyc/292": "https://www.pega.com/about/careers/24257/software-engineering-intern-customer-service-and-genai-summer-2027",
+    "https://go.vansh.nyc/295": "https://www.pega.com/about/careers/24258/software-engineer-intern-genai",
     "https://go.vansh.nyc/38": "https://tower-research.com/open-positions/?gh_jid=8044334",
     "https://go.vansh.nyc/3A": "https://akunacapital.com/careers/job/8018856/?gh_jid=8018856",
     "https://go.vansh.nyc/3F": "https://www.hudsonrivertrading.com/hrt-job/software-engineering-internship-c-or-python-summer-2027/?gh_src=",
@@ -113891,7 +114038,7 @@
     "https://go.vansh.nyc/hp": "https://jobs.ashbyhq.com/tracelabs/dec74a24-a2d5-46d2-b5b9-e7a4e3f29525/application?embed=true"
   },
   "pending": [],
-  "scan_sequence": 525,
+  "scan_sequence": 526,
   "short_baseline": [
     "https://go.vansh.nyc/8j"
   ],
