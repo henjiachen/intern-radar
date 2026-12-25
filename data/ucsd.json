@@ -6811,6 +6811,7 @@
           "bachelor's"
         ],
         "locations": [
+          "boston",
           "boston, ma"
         ],
         "requirements": [],
@@ -6819,8 +6820,8 @@
         ],
         "title": "software engineer intern"
       },
-      "fingerprint": "537bf968139523d33edbdc4b577a2f36bd6a47cbcf2ac3e67ccb785ba0fb7627",
-      "revision": 42
+      "fingerprint": "b7ccaaa7202416c3b7b4a5c6a04960c979e259b669b8e0521dd85396ebf7bbf5",
+      "revision": 43
     },
     "url:https://artofproblemsolving.com/careers/job/8199296003?gh_jid=8199296003": {
       "eligible": true,
@@ -22076,6 +22077,11 @@
       "eligible": false,
       "fingerprint": "ee2492354d3e0ee554ea0c498253e203cd96e094a5ee136600d7fbb167739b25",
       "revision": 0
+    },
+    "url:https://careersearch.stanford.edu/hcmui/candidateexperience/en/sites/stanford/job/202053": {
+      "eligible": false,
+      "fingerprint": "929f7cdd6d1b25e189a0eb13dd50e3882f0477aee3f1489baeef9e75dd4c67a3",
+      "revision": 1
     },
     "url:https://careersen-mackenzieinvestments.icims.com/jobs/6446/job": {
       "eligible": false,
@@ -38615,6 +38621,16 @@
     "url:https://go.vansh.nyc/29b": {
       "eligible": false,
       "fingerprint": "6d4a12e6fa2585324e532fe8c32c627dedd6c05f13e95b795620998638d9a6fd",
+      "revision": 1
+    },
+    "url:https://go.vansh.nyc/29d": {
+      "eligible": false,
+      "fingerprint": "be399fbcabfb47ba491379cb59aef3339055ae80f7ba12a3db9005ae6f40d107",
+      "revision": 1
+    },
+    "url:https://go.vansh.nyc/29f": {
+      "eligible": false,
+      "fingerprint": "10a3ae4068d5ad6f1e29ab4f5bea8be1506d066c0bb99e160436dcdbf261e6bc",
       "revision": 1
     },
     "url:https://go.vansh.nyc/2k": {
@@ -85401,8 +85417,7 @@
           "phd"
         ],
         "locations": [
-          "santa clara, ca",
-          "us, ca, santa clara"
+          "santa clara, ca"
         ],
         "requirements": [],
         "terms": [
@@ -85410,8 +85425,8 @@
         ],
         "title": "autonomous vehicles and robotics intern"
       },
-      "fingerprint": "8fccb17ffe22f237259c975c402c4821dfa718be54ee3916887cbd92710c8ea7",
-      "revision": 25
+      "fingerprint": "4a1e1e8798e53d30299ea90916d479b67b6beb24de7959307aea18b892011e16",
+      "revision": 26
     },
     "url:https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-santa-clara/nvidia-2027-internships--computer-architecture_jr2023489": {
       "eligible": true,
@@ -85446,8 +85461,7 @@
           "phd"
         ],
         "locations": [
-          "santa clara, ca",
-          "us, ca, santa clara"
+          "santa clara, ca"
         ],
         "requirements": [],
         "terms": [
@@ -85455,13 +85469,13 @@
         ],
         "title": "deep learning computer architecture intern"
       },
-      "fingerprint": "19ddc534ba6c591699e61c28e4ac0f36d56f30d8ba7c066679a703898edd0e23",
-      "revision": 33
+      "fingerprint": "8400d639ec1580c35c008e40f374818983a0d235147e4bc99f1cb9ebd4bb7d21",
+      "revision": 34
     },
     "url:https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-santa-clara/nvidia-2027-internships--deep-learning_jr2023497-1": {
       "eligible": false,
-      "fingerprint": "2e130a5f2868de76bac5cc0b2014e17423cca8877d592cd66ad19bbf812cddb2",
-      "revision": 31
+      "fingerprint": "9399de29e1069a4982e2865aecb980bfa8fe1de46195e24a13fa38cdfe4cf167",
+      "revision": 32
     },
     "url:https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-santa-clara/nvidia-2027-internships--software-engineering_jr2023495": {
       "eligible": true,
@@ -85475,8 +85489,7 @@
         ],
         "locations": [
           "canada",
-          "santa clara, ca",
-          "us, ca, santa clara"
+          "santa clara, ca"
         ],
         "requirements": [],
         "terms": [
@@ -85484,13 +85497,13 @@
         ],
         "title": "software engineering intern"
       },
-      "fingerprint": "11559cba0989c3fdad9fec0d533976dd1eb3774cded59f4a53023fc637303123",
-      "revision": 34
+      "fingerprint": "08b7f10b1959656b88bfc09ddd927266fc46735ec94e85f59870e0b66d9fe933",
+      "revision": 35
     },
     "url:https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-santa-clara/nvidia-2027-internships--systems-software-engineering_jr2023492": {
       "eligible": false,
-      "fingerprint": "3bf512e1a45b0e32930183181eeb6f72a2b5c2eb6c003867fa1dde5c13798744",
-      "revision": 36
+      "fingerprint": "841e11a31695de396332da0d8756a2d660b0a6387a30ee0feaee132d86923242",
+      "revision": 37
     },
     "url:https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-santa-clara/nvidia-spring-2027-internships--developer-and-performance-technology_jr2023499": {
       "eligible": false,
@@ -85544,8 +85557,8 @@
     },
     "url:https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-santa-clara/phd-research-intern--generative-ai---2026_jr2016035": {
       "eligible": false,
-      "fingerprint": "29bd436b1c572fd8c84d0a6bc0bc6091eaf61e24247872d86cbf91801993da65",
-      "revision": 34
+      "fingerprint": "59b7a470a8f5d3ea85e51304f1edda5ad03bd15d38a704cae666e118ef67aafa",
+      "revision": 35
     },
     "url:https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-santa-clara/phd-research-intern--generative-ai-for-physical-ai---2027_jr2025025": {
       "eligible": false,
@@ -90846,6 +90859,11 @@
       "fingerprint": "47f5d489f4637214beb34eb84577922d6b9391f19974ed1cfc7d6c035fedf442",
       "revision": 1
     },
+    "url:https://recruiting.ultipro.ca/cor5005ctos/jobboard/0978b5bd-56c3-4da2-b794-f846e3f339a3/opportunitydetail?opportunityId=319d0e0f-6ca8-4703-b4fb-0eae8917a4ad": {
+      "eligible": false,
+      "fingerprint": "d3b30fc1ec9c56c384608c60062bbc7ba2243c30ec45377356b91642585a7fbe",
+      "revision": 1
+    },
     "url:https://recruiting.ultipro.ca/ham5000hamm/jobboard/d886e470-2a21-498f-9532-54d7b09cb302/opportunitydetail?opportunityId=2c69a2b5-1c1a-42cf-8ade-e9c1e0822ab6": {
       "eligible": false,
       "fingerprint": "476ee89ebb9b3e144ec82b18951fd08875a9e40c4cd643d280bee7dc05ee926a",
@@ -91166,6 +91184,11 @@
       "fingerprint": "ed49fb2c81f14f30bfaec802c7b917ed49b3281b836b8ebb367f8fe738664e3b",
       "revision": 1
     },
+    "url:https://recruiting.ultipro.com/coo5000coop/jobboard/89716f3e-90b1-4ae2-addd-f7e3010fabcd/opportunitydetail?opportunityId=51db86b9-3b5d-429b-be8e-5c87dc1af94e": {
+      "eligible": false,
+      "fingerprint": "69b7fbeeab77cef0008f092e93efdaafb508e165790a6fda9baef66bbe3aac3d",
+      "revision": 1
+    },
     "url:https://recruiting.ultipro.com/ein1000eink/jobboard/a41773f4-adab-4192-88a9-8bc27fbad529/opportunitydetail?opportunityId=b43fd832-7c8b-4e60-8fde-f28c07d4212a": {
       "eligible": false,
       "fingerprint": "4604db31728b5e144aad0d19264a8771689c8bc5a266d835a2741b514ab3e143",
@@ -91258,6 +91281,11 @@
         "title": "targeting intelligence analyst intern - paid"
       },
       "fingerprint": "d5b8716ae4007958f271468baecc88825037bd109365ebf1ef7bc28d24df1920",
+      "revision": 1
+    },
+    "url:https://recruiting.ultipro.com/ins1016/jobboard/8f8e9718-eea6-c41c-e0e9-5b8d1caea3e2/opportunitydetail?opportunityId=be65f145-245a-4ce6-bd36-41e502fe1fa9": {
+      "eligible": false,
+      "fingerprint": "0d98c502a7a0f8af75c65a7e97f8c69960019ef89e8d4f18dcb84ac30e151128",
       "revision": 1
     },
     "url:https://recruiting.ultipro.com/jew1003jewel/jobboard/1ddbeeda-8206-7c8c-a849-dd0e865383de/opportunitydetail?opportunityId=31935864-401f-416a-9671-92af3d294895": {
@@ -91368,6 +91396,11 @@
         "title": "data analyst intern"
       },
       "fingerprint": "077a75d4c98b8804db6c33431e2e72c112d79efc620fedae7f4a380c7aed357f",
+      "revision": 1
+    },
+    "url:https://recruiting.ultipro.com/met1011metrf/jobboard/15c3e95c-3b21-790a-16f3-df13fbde06e5/opportunitydetail?opportunityId=c935c3b9-179e-42a6-9e16-b724b4329981": {
+      "eligible": false,
+      "fingerprint": "bfec55ac30ddaeeb870c099303b1d7934f9725601146730e482e7960563c7450",
       "revision": 1
     },
     "url:https://recruiting.ultipro.com/mod1003mwa/jobboard/8990acfc-04f3-d65f-0565-a772e1a0157b/opportunitydetail?opportunityId=f691b9ac-4ef9-479c-8338-1b7294ee6da1": {
@@ -91916,6 +91949,11 @@
     "url:https://recruiting2.ultipro.com/inf1006cscsv/jobboard/cfbf4143-cfd9-45da-b8f8-e9d4ef4379a5/opportunitydetail?opportunityId=a2ce0cf6-5514-4817-976f-974dcc0ca215": {
       "eligible": false,
       "fingerprint": "c2436be10e88d4be4b8ab55f70f603be3b22a8202a439d56bd9505416d0fdb16",
+      "revision": 1
+    },
+    "url:https://recruiting2.ultipro.com/ken1011kent/jobboard/9cc00c26-1724-449e-bdd0-990d4bc3ccb5/opportunitydetail?opportunityId=c0f650d8-6a17-4aa5-b397-95090f5f7c71": {
+      "eligible": false,
+      "fingerprint": "b90b24e39f03f990b1520b8336534d25346bc1f41f17140530b73401bfe69370",
       "revision": 1
     },
     "url:https://recruiting2.ultipro.com/lan1015lande/jobboard/0f579f73-6154-4f97-bd67-af9997c0dc18/opportunitydetail?opportunityId=1a32f31e-654a-4b80-88e1-e7e4e7e12761": {
@@ -97945,6 +97983,7 @@
         "company": "synchrony financial",
         "degrees": [],
         "locations": [
+          "stamford hub",
           "stamford, ct"
         ],
         "requirements": [],
@@ -97953,8 +97992,8 @@
         ],
         "title": "digital technology center intern"
       },
-      "fingerprint": "e143bd7af4cbdd72a65e28d25048daea4ee900df1e286e5a591118b8e2679626",
-      "revision": 21
+      "fingerprint": "85f14041819ca0046206273cf3c854da7a31be5df3a8f5726ab52139b0c923a2",
+      "revision": 22
     },
     "url:https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/greenville-sc/ai-pioneer-internship-program---summer-2027_r59324": {
       "eligible": true,
@@ -114205,7 +114244,7 @@
     "https://go.vansh.nyc/hp": "https://jobs.ashbyhq.com/tracelabs/dec74a24-a2d5-46d2-b5b9-e7a4e3f29525/application?embed=true"
   },
   "pending": [],
-  "scan_sequence": 527,
+  "scan_sequence": 528,
   "short_baseline": [
     "https://go.vansh.nyc/8j"
   ],
