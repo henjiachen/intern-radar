@@ -5415,30 +5415,15 @@
       "company": "Beli",
       "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
       "graduation_status": "unknown",
-      "id": "b0c55e7f575ccfb7db224e75c83d530cc8f18b32e3efe83654975f3eedae4ea3",
-      "locations": [
-        "New York, NY"
-      ],
-      "posted_at": "2026-10-28",
-      "priority": 11,
-      "priority_program": false,
-      "source": "vanshb03",
-      "title": "Data Science Intern",
-      "url": "https://beli.breezy.hr/p/7faefc00059e-data-science-intern-summer-2027"
-    },
-    {
-      "company": "Beli",
-      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
-      "graduation_status": "unknown",
       "id": "8268431013e2bc7700180099ae6c731830be203cc68532ebe68a6639061586b5",
       "locations": [
-        "New York, NY"
+        "New York City, NY"
       ],
-      "posted_at": "2026-10-28",
+      "posted_at": "2026-11-11",
       "priority": 11,
       "priority_program": false,
-      "source": "vanshb03",
-      "title": "Software Engineer Intern",
+      "source": "speedyapply",
+      "title": "Software Engineer Intern - Summer 2027",
       "url": "https://beli.breezy.hr/p/2fc40eefdc15-software-engineer-intern-summer-2027"
     },
     {
@@ -8743,6 +8728,21 @@
       "source": "vanshb03",
       "title": "IT Digital/AI Intern",
       "url": "https://clarios.wd5.myworkdayjobs.com/clarioscareers/job/United-States-Wisconsin-Milwaukee/IT-Digital-AI-Intern--Summer-2027-_WD49910"
+    },
+    {
+      "company": "CLEAR",
+      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
+      "graduation_status": "unknown",
+      "id": "a691c0f7cf3667db34f00d652637527e94fa19dfda28bf3f02f5c9c502ff9ec5",
+      "locations": [
+        "NYC"
+      ],
+      "posted_at": "2026-12-27",
+      "priority": 11,
+      "priority_program": false,
+      "source": "simplify",
+      "title": "Conversational AI & Member Experience Intern",
+      "url": "https://job-boards.greenhouse.io/clear/jobs/8507036"
     },
     {
       "company": "Clearwater Analytics",
@@ -20501,6 +20501,21 @@
       "source": "simplify",
       "title": "Baseball Operations Intern - Development & Analysis",
       "url": "https://job-boards.greenhouse.io/clevelandguardiansbops/jobs/8986234002"
+    },
+    {
+      "company": "ManTech",
+      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
+      "graduation_status": "unknown",
+      "id": "671f476554e06a1952c914da92b1c61e2efc0d3070e09ddfab5df121375762e2",
+      "locations": [
+        "Lexington Park, MD"
+      ],
+      "posted_at": "2026-11-25",
+      "priority": 11,
+      "priority_program": false,
+      "source": "simplify",
+      "title": "C++ Developer Intern",
+      "url": "https://mantech.avature.net/en_US/careers/JobDetail/67268"
     },
     {
       "company": "ManTech",
@@ -34780,23 +34795,6 @@
       "url": "https://jobs.jobvite.com/tylertech/job/oMAPAfwv?nl=1&nl=1&fr=false"
     },
     {
-      "company": "Tyler Technologies",
-      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
-      "graduation_status": "unknown",
-      "id": "16dc7eb93500aa9ee329c737c74f4d38d27446e7f659c60289b0fca943b5f5ad",
-      "locations": [
-        "Yarmouth, ME",
-        "Orono, ME",
-        "Falmouth, ME"
-      ],
-      "posted_at": "2026-09-21",
-      "priority": 11,
-      "priority_program": false,
-      "source": "simplify",
-      "title": "Software Development Intern - Summer 2027",
-      "url": "https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false"
-    },
-    {
       "company": "Uber",
       "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
       "graduation_status": "unknown",
@@ -37043,9 +37041,9 @@
       "url": "https://zotecpartners.applytojob.com/apply/kZD502wRCY"
     }
   ],
-  "last_checked": "2026-12-27T08:55:14.108295+00:00",
+  "last_checked": "2026-12-27T16:16:58.663488+00:00",
   "profile": "UCSD freshman \u00b7 CS \u00b7 Summer 2027 \u00b7 US",
-  "source_failures": 8,
+  "source_failures": 5,
   "sources_checked": 104,
   "version": 1
 }
