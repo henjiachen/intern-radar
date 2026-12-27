@@ -6854,6 +6854,7 @@
           "bachelor's"
         ],
         "locations": [
+          "boston",
           "boston, ma"
         ],
         "requirements": [],
@@ -6862,8 +6863,8 @@
         ],
         "title": "software engineer intern"
       },
-      "fingerprint": "537bf968139523d33edbdc4b577a2f36bd6a47cbcf2ac3e67ccb785ba0fb7627",
-      "revision": 48
+      "fingerprint": "b7ccaaa7202416c3b7b4a5c6a04960c979e259b669b8e0521dd85396ebf7bbf5",
+      "revision": 49
     },
     "url:https://artofproblemsolving.com/careers/job/8199296003?gh_jid=8199296003": {
       "eligible": true,
@@ -22854,6 +22855,26 @@
     "url:https://careers.southwire.com/job/carrollton-senior-analyst,-quality-data-&-systems-ga-30117/1448901600?ats=successfactors": {
       "eligible": false,
       "fingerprint": "6c1155ea5305df1bd578355306db4fd1a0e8252ed91338a485c69b1f387064fe",
+      "revision": 1
+    },
+    "url:https://careers.spotlightar.com/jobs/751591-software-development-intern?ats=teamtailor": {
+      "eligible": true,
+      "evidence": {
+        "category": "software",
+        "company": "spotlight",
+        "degrees": [
+          "bachelor's"
+        ],
+        "locations": [
+          "kansas city, mo"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "software development intern"
+      },
+      "fingerprint": "20e76e40713afe289a98def8802352dd7bc7bdc32dea39c49f3cd4cb22b39ec3",
       "revision": 1
     },
     "url:https://careers.spx.com/job/burr-ridge-business-analytics-intern-illi-60527/1448884300?ats=successfactors": {
@@ -51325,6 +51346,11 @@
       "eligible": false,
       "fingerprint": "006a5a2e93b8f1323ec0a07284b393dc430e3b95474348e7685cc40fba5bfb81",
       "revision": 0
+    },
+    "url:https://job-boards.greenhouse.io/clear/jobs/8507036": {
+      "eligible": false,
+      "fingerprint": "5e0c58db06cff5f4743699bf3a03f0bd8cb91bd8acd6fdec9fb7edabe1789348",
+      "revision": 1
     },
     "url:https://job-boards.greenhouse.io/clevelandguardiansbops/jobs/8986234002": {
       "eligible": true,
@@ -105515,6 +105541,11 @@
       "fingerprint": "1b214eec4d76c4eded63e2a99625347d81b6add456dd5c11fd1e9a6c0f73c5e4",
       "revision": 1
     },
+    "url:https://trackman.recruitee.com/o/trackman-baseball-data-operations-employee-1": {
+      "eligible": false,
+      "fingerprint": "166d576c6aea5c9c2b1d0641f0cfaeb7df14684be0bceeb8d92ea9617ff44250",
+      "revision": 1
+    },
     "url:https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/davidson-north-carolina/xmlname-2027-ai---analytics-intern_jr-7591-1": {
       "eligible": true,
       "evidence": {
@@ -117071,6 +117102,7 @@
     "https://go.vansh.nyc/2b0": 535,
     "https://go.vansh.nyc/2b1": 535,
     "https://go.vansh.nyc/2b2": 535,
+    "https://go.vansh.nyc/2b6": 536,
     "https://go.vansh.nyc/38": 7,
     "https://go.vansh.nyc/3A": 2,
     "https://go.vansh.nyc/3F": 5,
@@ -119412,6 +119444,7 @@
     "https://go.vansh.nyc/2b0": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d094b427e80194b8fbcc3700f9&id=8a78879e9fd3ba5c019fd7b302796812",
     "https://go.vansh.nyc/2b1": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882605a4a9832015a4dfb52683116&id=8a7882325a6efe9e015a7095cdf75ca3",
     "https://go.vansh.nyc/2b2": "https://ventrilo.rippling-ats.com/job/690576",
+    "https://go.vansh.nyc/2b6": "https://careers.spotlightar.com/jobs/751591-software-development-intern?ats=teamtailor",
     "https://go.vansh.nyc/38": "https://tower-research.com/open-positions/?gh_jid=8044334",
     "https://go.vansh.nyc/3A": "https://akunacapital.com/careers/job/8018856/?gh_jid=8018856",
     "https://go.vansh.nyc/3F": "https://www.hudsonrivertrading.com/hrt-job/software-engineering-internship-c-or-python-summer-2027/?gh_src=",
@@ -120068,7 +120101,7 @@
     "https://go.vansh.nyc/hp": "https://jobs.ashbyhq.com/tracelabs/dec74a24-a2d5-46d2-b5b9-e7a4e3f29525/application?embed=true"
   },
   "pending": [],
-  "scan_sequence": 535,
+  "scan_sequence": 536,
   "short_baseline": [
     "https://go.vansh.nyc/8j"
   ],

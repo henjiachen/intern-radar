@@ -5048,21 +5048,6 @@
       "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8414436"
     },
     {
-      "company": "Bank of Montreal",
-      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
-      "graduation_status": "unknown",
-      "id": "5898e40ba47a2e75d795301b276d818b6c1987ca5b766aea9633a71d6c8bcae4",
-      "locations": [
-        "Chicago, IL"
-      ],
-      "posted_at": "2026-11-30",
-      "priority": 11,
-      "priority_program": false,
-      "source": "simplify",
-      "title": "Regulatory Data Analyst Co-op Intern",
-      "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860"
-    },
-    {
       "company": "Barge Design Solutions",
       "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
       "graduation_status": "unknown",
@@ -30290,6 +30275,21 @@
       "url": "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8965539002"
     },
     {
+      "company": "Spotlight",
+      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
+      "graduation_status": "unknown",
+      "id": "05c6809dfe6af6852c7b86c8b78fa314f5229a844427a7839c9d12b92f13a03c",
+      "locations": [
+        "Kansas City, MO"
+      ],
+      "posted_at": "2026-12-02",
+      "priority": 11,
+      "priority_program": false,
+      "source": "simplify",
+      "title": "Software Development Intern",
+      "url": "https://careers.spotlightar.com/jobs/751591-software-development-intern?ats=teamtailor"
+    },
+    {
       "company": "Springs Window Fashions",
       "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
       "graduation_status": "unknown",
@@ -34780,6 +34780,23 @@
       "url": "https://jobs.jobvite.com/tylertech/job/oMAPAfwv?nl=1&nl=1&fr=false"
     },
     {
+      "company": "Tyler Technologies",
+      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
+      "graduation_status": "unknown",
+      "id": "16dc7eb93500aa9ee329c737c74f4d38d27446e7f659c60289b0fca943b5f5ad",
+      "locations": [
+        "Yarmouth, ME",
+        "Orono, ME",
+        "Falmouth, ME"
+      ],
+      "posted_at": "2026-09-21",
+      "priority": 11,
+      "priority_program": false,
+      "source": "simplify",
+      "title": "Software Development Intern - Summer 2027",
+      "url": "https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false"
+    },
+    {
       "company": "Uber",
       "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
       "graduation_status": "unknown",
@@ -37026,9 +37043,9 @@
       "url": "https://zotecpartners.applytojob.com/apply/kZD502wRCY"
     }
   ],
-  "last_checked": "2026-12-27T01:35:52.770258+00:00",
+  "last_checked": "2026-12-27T08:55:14.108295+00:00",
   "profile": "UCSD freshman \u00b7 CS \u00b7 Summer 2027 \u00b7 US",
-  "source_failures": 9,
+  "source_failures": 8,
   "sources_checked": 104,
   "version": 1
 }
