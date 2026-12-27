@@ -6854,7 +6854,6 @@
           "bachelor's"
         ],
         "locations": [
-          "boston",
           "boston, ma"
         ],
         "requirements": [],
@@ -6863,8 +6862,8 @@
         ],
         "title": "software engineer intern"
       },
-      "fingerprint": "b7ccaaa7202416c3b7b4a5c6a04960c979e259b669b8e0521dd85396ebf7bbf5",
-      "revision": 47
+      "fingerprint": "537bf968139523d33edbdc4b577a2f36bd6a47cbcf2ac3e67ccb785ba0fb7627",
+      "revision": 48
     },
     "url:https://artofproblemsolving.com/careers/job/8199296003?gh_jid=8199296003": {
       "eligible": true,
@@ -27871,6 +27870,11 @@
       },
       "fingerprint": "80efe33dd10f7f1bfe14703112aab5e1ebf7108f5f10b0f440518d7c2ba4cf88",
       "revision": 3
+    },
+    "url:https://ddc.clearcompany.com/careers/jobs/2606ccbc-c0a9-ce82-412b-e04d093880a0/apply": {
+      "eligible": false,
+      "fingerprint": "475010b11d830873a83f0f393823ac9079e4b0a836893e2a3f00a09cdfe0aa88",
+      "revision": 1
     },
     "url:https://deezee.wd108.myworkdayjobs.com/deezee_careers/job/des-moines/software-development-intern_req00471": {
       "eligible": true,
@@ -78777,6 +78781,26 @@
       "fingerprint": "6cb3c9342d494d817fbe5e3f90591a57253170b2541860ab4161522415d79d12",
       "revision": 0
     },
+    "url:https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82785/application?c=kypersonnelcabinet": {
+      "eligible": false,
+      "fingerprint": "abdcbaa484aac3c1fb14fca4bd8446e10682865faf7b1de9fdb464d5a5a669f3",
+      "revision": 1
+    },
+    "url:https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82798/application?c=kypersonnelcabinet": {
+      "eligible": false,
+      "fingerprint": "766d9537afd5516f7e10f104f9d9976728780324d0f80f1fd0b78faa1515d520",
+      "revision": 1
+    },
+    "url:https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82827/application?c=kypersonnelcabinet": {
+      "eligible": false,
+      "fingerprint": "0e0b764a2e70358a5a3876a8dce39bb8abf178f844b083ef82f4212faae854ae",
+      "revision": 1
+    },
+    "url:https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82887/application?c=kypersonnelcabinet": {
+      "eligible": false,
+      "fingerprint": "5fc115865dc2e9b56ea38d83ed402c036ac7b14f4bc41c9035b9ef7ea2ed7ba8",
+      "revision": 1
+    },
     "url:https://labcorp.wd1.myworkdayjobs.com/external/job/burlington-nc/intern---tax--treasury---risk-management-data-science---analytics_2643722": {
       "eligible": false,
       "fingerprint": "88c65e6033c9859c5038f758b6f985ef7669e09b4b5de53aa6d5d1207e97ec5e",
@@ -89117,8 +89141,7 @@
           "phd"
         ],
         "locations": [
-          "santa clara, ca",
-          "us, ca, santa clara"
+          "santa clara, ca"
         ],
         "requirements": [],
         "terms": [
@@ -89126,8 +89149,8 @@
         ],
         "title": "autonomous vehicles and robotics intern"
       },
-      "fingerprint": "8fccb17ffe22f237259c975c402c4821dfa718be54ee3916887cbd92710c8ea7",
-      "revision": 29
+      "fingerprint": "4a1e1e8798e53d30299ea90916d479b67b6beb24de7959307aea18b892011e16",
+      "revision": 30
     },
     "url:https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-santa-clara/nvidia-2027-internships--computer-architecture_jr2023489": {
       "eligible": true,
@@ -89162,8 +89185,7 @@
           "phd"
         ],
         "locations": [
-          "santa clara, ca",
-          "us, ca, santa clara"
+          "santa clara, ca"
         ],
         "requirements": [],
         "terms": [
@@ -89171,13 +89193,13 @@
         ],
         "title": "deep learning computer architecture intern"
       },
-      "fingerprint": "19ddc534ba6c591699e61c28e4ac0f36d56f30d8ba7c066679a703898edd0e23",
-      "revision": 37
+      "fingerprint": "8400d639ec1580c35c008e40f374818983a0d235147e4bc99f1cb9ebd4bb7d21",
+      "revision": 38
     },
     "url:https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-santa-clara/nvidia-2027-internships--deep-learning_jr2023497-1": {
       "eligible": false,
-      "fingerprint": "2e130a5f2868de76bac5cc0b2014e17423cca8877d592cd66ad19bbf812cddb2",
-      "revision": 35
+      "fingerprint": "9399de29e1069a4982e2865aecb980bfa8fe1de46195e24a13fa38cdfe4cf167",
+      "revision": 36
     },
     "url:https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-santa-clara/nvidia-2027-internships--software-engineering_jr2023495": {
       "eligible": true,
@@ -89191,8 +89213,7 @@
         ],
         "locations": [
           "canada",
-          "santa clara, ca",
-          "us, ca, santa clara"
+          "santa clara, ca"
         ],
         "requirements": [],
         "terms": [
@@ -89200,13 +89221,13 @@
         ],
         "title": "software engineering intern"
       },
-      "fingerprint": "11559cba0989c3fdad9fec0d533976dd1eb3774cded59f4a53023fc637303123",
-      "revision": 38
+      "fingerprint": "08b7f10b1959656b88bfc09ddd927266fc46735ec94e85f59870e0b66d9fe933",
+      "revision": 39
     },
     "url:https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-santa-clara/nvidia-2027-internships--systems-software-engineering_jr2023492": {
       "eligible": false,
-      "fingerprint": "3bf512e1a45b0e32930183181eeb6f72a2b5c2eb6c003867fa1dde5c13798744",
-      "revision": 40
+      "fingerprint": "841e11a31695de396332da0d8756a2d660b0a6387a30ee0feaee132d86923242",
+      "revision": 41
     },
     "url:https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-santa-clara/nvidia-spring-2027-internships--developer-and-performance-technology_jr2023499": {
       "eligible": false,
@@ -89260,8 +89281,8 @@
     },
     "url:https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-santa-clara/phd-research-intern--generative-ai---2026_jr2016035": {
       "eligible": false,
-      "fingerprint": "29bd436b1c572fd8c84d0a6bc0bc6091eaf61e24247872d86cbf91801993da65",
-      "revision": 38
+      "fingerprint": "59b7a470a8f5d3ea85e51304f1edda5ad03bd15d38a704cae666e118ef67aafa",
+      "revision": 39
     },
     "url:https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-santa-clara/phd-research-intern--generative-ai-for-physical-ai---2027_jr2025025": {
       "eligible": false,
@@ -96378,6 +96399,49 @@
       "fingerprint": "a5fee1c72e6109e8356e1aca3ef5eceeb03914dea66e9743764e5aa33a3c4aac",
       "revision": 1
     },
+    "url:https://recruitingbypaycor.com/career/jobintroduction.action?clientId=8a7882605a4a9832015a4dfb52683116&id=8a7882325a6efe9e015a7095cdf75ca3": {
+      "eligible": true,
+      "evidence": {
+        "category": "software",
+        "company": "acs technologies",
+        "degrees": [],
+        "locations": [
+          "florence, sc",
+          "greenville, sc",
+          "south carolina"
+        ],
+        "requirements": [],
+        "terms": [
+          "n/a",
+          "summer 2027"
+        ],
+        "title": "software engineer intern"
+      },
+      "fingerprint": "99586c0072b80b0f649fc9b3d4cb207026294cdba870625849f3f44cc62e4d66",
+      "revision": 1
+    },
+    "url:https://recruitingbypaycor.com/career/jobintroduction.action?clientId=8a7882675847984a01586a96a318115f&id=8a7887a8a0abfc8001a0b5c434900421": {
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "fishbeck",
+        "degrees": [
+          "bachelor's",
+          "master's"
+        ],
+        "locations": [
+          "grand rapids, mi"
+        ],
+        "requirements": [],
+        "terms": [
+          "n/a",
+          "summer 2027"
+        ],
+        "title": "data science and ai/machine learning intern"
+      },
+      "fingerprint": "5760bf8fd39838139c6a56981a997c6a650cebedf926afbd66450ebd4a0c0be8",
+      "revision": 1
+    },
     "url:https://recruitingbypaycor.com/career/jobintroduction.action?clientId=8a7883c666139348016635c302d84cc9&id=8a7885a8a1f5f45301a2330ca75402ea": {
       "eligible": false,
       "fingerprint": "9406f86f5cb3b6d1ff16fe787a3b18469dfea63b87d817f9480551f965d3db0e",
@@ -96473,6 +96537,25 @@
     "url:https://recruitingbypaycor.com/career/jobintroduction.action?clientId=8a7883d0798f66af0179905b7890010b&id=8a7885a8a1f5f45301a20a87aadf7526": {
       "eligible": false,
       "fingerprint": "66ba0878d62f92003174d6bf0240764040b794487634c0204ffee277a6e8a726",
+      "revision": 1
+    },
+    "url:https://recruitingbypaycor.com/career/jobintroduction.action?clientId=8a7883d094b427e80194b8fbcc3700f9&id=8a78879e9fd3ba5c019fd7b302796812": {
+      "eligible": true,
+      "evidence": {
+        "category": "software",
+        "company": "advanced assembly products",
+        "degrees": [],
+        "locations": [
+          "van buren twp, mi"
+        ],
+        "requirements": [],
+        "terms": [
+          "n/a",
+          "summer 2027"
+        ],
+        "title": "ai & automation engineer intern"
+      },
+      "fingerprint": "2ea75faf352fe7b70360893c4105ed5426c7febb037b1992b767b545dc1397aa",
       "revision": 1
     },
     "url:https://recruitingbypaycor.com/career/jobintroduction.action?clientId=8a7883d095e5298a0195e9c0bc660000&id=8a78859ea2397f1201a289c610f81934": {
@@ -105594,6 +105677,11 @@
       "fingerprint": "c043cef213e08329354eb540420c38b96ebdb4f0a79733004b7f756af1544f50",
       "revision": 1
     },
+    "url:https://tri-c.csod.com/ux/ats/careersite/10/requisition/6488/application?c=tri-c": {
+      "eligible": false,
+      "fingerprint": "a41d70c1ddcaf8ec995058824ef02720ae2bf53a1a83e0907889d0dcc76e893e",
+      "revision": 1
+    },
     "url:https://triafed.com/jobs?gh_jid=5470246008": {
       "eligible": true,
       "evidence": {
@@ -107761,9 +107849,22 @@
       "revision": 1
     },
     "url:https://ventrilo.rippling-ats.com/job/690576": {
-      "eligible": false,
-      "fingerprint": "d10dbe63f97252c6421a3e75d1524e56e6e6520a2d1d037075ac5d964056aee8",
-      "revision": 1
+      "eligible": true,
+      "evidence": {
+        "category": "",
+        "company": "ventrilo.ai",
+        "degrees": [],
+        "locations": [
+          "palo alto, ca"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "software engineer intern"
+      },
+      "fingerprint": "67b36f6a8be66a603c6480246c0ac6e2faf02c7684a60c4e0fe35a4cb7c26324",
+      "revision": 2
     },
     "url:https://veradigm.wd12.myworkdayjobs.com/vr/job/raleigh-nc/client-success-analytics-intern_jr11224": {
       "eligible": false,
@@ -111345,6 +111446,24 @@
       "fingerprint": "92bfed397e4e6012fc47b4ca1b107744a46ec725a96d2627a1b82ff42a83835c",
       "revision": 1
     },
+    "url:https://www.governmentjobs.com/careers/hoffmanestates/jobs/5589424-0": {
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "village of hoffman estates",
+        "degrees": [],
+        "locations": [
+          "hoffman estates, il"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "spatial technology intern"
+      },
+      "fingerprint": "c6ca43699821eb634b0d93282547faccbdaea293fc78511eafb679ab81b9c670",
+      "revision": 1
+    },
     "url:https://www.governmentjobs.com/careers/huntsville/jobs/5584640-0": {
       "eligible": true,
       "evidence": {
@@ -111408,6 +111527,11 @@
       "fingerprint": "0b7a63c2caadc7d58ae46a2c4e6d66371eb14378207cd9eb5bd6e5cd010cf270",
       "revision": 1
     },
+    "url:https://www.governmentjobs.com/careers/scrra/jobs/5581819-0": {
+      "eligible": false,
+      "fingerprint": "8996d8e990d4c0625784ae671049c981d7956101229263c87f4fde36dbb9bc6c",
+      "revision": 1
+    },
     "url:https://www.governmentjobs.com/careers/sheboyganwi/jobs/5573415-0": {
       "eligible": false,
       "fingerprint": "8ba1f8f577f0020bfbdc57bd826e2db46ed726f93cf8b76f7633b3088b63d00f",
@@ -111430,6 +111554,11 @@
         "title": "gis engineering intern"
       },
       "fingerprint": "74e95c1528491fac7136b9bec43cf6af90e440af50430d6267907c72201525c1",
+      "revision": 1
+    },
+    "url:https://www.governmentjobs.com/careers/tampabaywater/jobs/5581153-0": {
+      "eligible": false,
+      "fingerprint": "d71bc4bd4c3d1e2cfdf89579a9bb835f5acfbcd42938f0e0bbfc029f7e48ae06",
       "revision": 1
     },
     "url:https://www.hudsonrivertrading.com/careers/job?gh_jid=8052083": {
@@ -116928,6 +117057,7 @@
     "https://go.vansh.nyc/2aV": 534,
     "https://go.vansh.nyc/2aW": 534,
     "https://go.vansh.nyc/2aX": 534,
+    "https://go.vansh.nyc/2aZ": 535,
     "https://go.vansh.nyc/2ab": 533,
     "https://go.vansh.nyc/2ac": 533,
     "https://go.vansh.nyc/2af": 533,
@@ -116938,6 +117068,9 @@
     "https://go.vansh.nyc/2ar": 533,
     "https://go.vansh.nyc/2au": 533,
     "https://go.vansh.nyc/2aw": 533,
+    "https://go.vansh.nyc/2b0": 535,
+    "https://go.vansh.nyc/2b1": 535,
+    "https://go.vansh.nyc/2b2": 535,
     "https://go.vansh.nyc/38": 7,
     "https://go.vansh.nyc/3A": 2,
     "https://go.vansh.nyc/3F": 5,
@@ -119265,6 +119398,7 @@
     "https://go.vansh.nyc/2aV": "https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/Software-Engineer-Intern--Summer-2027-_JR-2026-25889",
     "https://go.vansh.nyc/2aW": "https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/AI---Automation-Intern--Summer-2027-_JR-2026-25986",
     "https://go.vansh.nyc/2aX": "https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Wilmington-DE/AI---Automation-Intern--Summer-2027-_JR-2026-25857",
+    "https://go.vansh.nyc/2aZ": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882675847984a01586a96a318115f&id=8a7887a8a0abfc8001a0b5c434900421",
     "https://go.vansh.nyc/2ab": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Embedded-and-AI-Systems-(Group-10-02)-MA-02420/1452673700/?ats=successfactors",
     "https://go.vansh.nyc/2ac": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-AI-&-Machine-Learning-Researcher-(Group-05-52)-MA-02420/1438250000/?ats=successfactors",
     "https://go.vansh.nyc/2af": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-AI-and-Geospatial-Analysis-for-Natural-Hazards-(04-47)-MA-02420/1442894100/?ats=successfactors",
@@ -119275,6 +119409,9 @@
     "https://go.vansh.nyc/2ar": "https://jobs.hii-tsd.com/job/Columbia,-MD-Software-Engineer-Intern-(Multiple-Levels)-30069-Mary/1425423000/?ats=successfactors",
     "https://go.vansh.nyc/2au": "https://careers.nypa.gov/job/White-Plains-AI-Engineer-Intern-NY-10601/1448789900/?ats=successfactors",
     "https://go.vansh.nyc/2aw": "https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Engineering-Software-MO-63146/1424513200/?ats=successfactors",
+    "https://go.vansh.nyc/2b0": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d094b427e80194b8fbcc3700f9&id=8a78879e9fd3ba5c019fd7b302796812",
+    "https://go.vansh.nyc/2b1": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882605a4a9832015a4dfb52683116&id=8a7882325a6efe9e015a7095cdf75ca3",
+    "https://go.vansh.nyc/2b2": "https://ventrilo.rippling-ats.com/job/690576",
     "https://go.vansh.nyc/38": "https://tower-research.com/open-positions/?gh_jid=8044334",
     "https://go.vansh.nyc/3A": "https://akunacapital.com/careers/job/8018856/?gh_jid=8018856",
     "https://go.vansh.nyc/3F": "https://www.hudsonrivertrading.com/hrt-job/software-engineering-internship-c-or-python-summer-2027/?gh_src=",
@@ -119931,7 +120068,7 @@
     "https://go.vansh.nyc/hp": "https://jobs.ashbyhq.com/tracelabs/dec74a24-a2d5-46d2-b5b9-e7a4e3f29525/application?embed=true"
   },
   "pending": [],
-  "scan_sequence": 534,
+  "scan_sequence": 535,
   "short_baseline": [
     "https://go.vansh.nyc/8j"
   ],
