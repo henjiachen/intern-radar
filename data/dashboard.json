@@ -430,21 +430,6 @@
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Math-Libraries-Intern--cuEST---Summer-2027_JR2028449"
     },
     {
-      "company": "nvidia",
-      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
-      "graduation_status": "unknown",
-      "id": "f4a7bfe04fc88b9104f039c716b11d59e6e447a98ab3f43c2a4e919f9885121c",
-      "locations": [
-        "US, CA, Santa Clara"
-      ],
-      "posted_at": "",
-      "priority": 7,
-      "priority_program": false,
-      "source": "workday",
-      "title": "NVIDIA 2027 Internships: Computer Architecture",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Computer-Architecture_JR2023489"
-    },
-    {
       "company": "NVIDIA",
       "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
       "graduation_status": "unknown",
@@ -1069,36 +1054,6 @@
       "source": "simplify",
       "title": "Robotics Engineer Intern",
       "url": "https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Robotics-Engineering-Intern_R26_5977"
-    },
-    {
-      "company": "ABB",
-      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
-      "graduation_status": "unknown",
-      "id": "c2001566e2ede089533d3f4f4547e5a86b3c7c3d14d1bcbdc71b2b64e59efe9c",
-      "locations": [
-        "Cary, NC"
-      ],
-      "posted_at": "2026-10-06",
-      "priority": 11,
-      "priority_program": false,
-      "source": "simplify",
-      "title": "AI Engineering ERP Intern",
-      "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-NC-Cary/AI-Engineering--ERP-Intern--Summer-2027_JR00048711"
-    },
-    {
-      "company": "ABB",
-      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
-      "graduation_status": "unknown",
-      "id": "ea0eaa444da45dd1998683c15d767c888cb293b824231a27f5a5415279a07719",
-      "locations": [
-        "Cary, NC"
-      ],
-      "posted_at": "2026-10-06",
-      "priority": 11,
-      "priority_program": false,
-      "source": "simplify",
-      "title": "AI Engineering Intern - Business Systems",
-      "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-NC-Cary/AI-Engineering--Business-Systems-Intern--Summer-2027_JR00048714"
     },
     {
       "company": "ABB",
@@ -34665,9 +34620,9 @@
       "posted_at": "2026-11-30",
       "priority": 11,
       "priority_program": false,
-      "source": "simplify",
-      "title": "Firmware Engineer Intern",
-      "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OH-Dayton/Firmware-Engineering-Intern_R58163"
+      "source": "vanshb03",
+      "title": "Firmware Engineering Intern",
+      "url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Firmware-Engineering-Intern_R58163"
     },
     {
       "company": "Trimble",
@@ -34989,6 +34944,23 @@
       "source": "simplify",
       "title": "Software Development Intern - Summer 2027",
       "url": "https://jobs.jobvite.com/tylertech/job/oMAPAfwv?nl=1&nl=1&fr=false"
+    },
+    {
+      "company": "Tyler Technologies",
+      "graduation_detail": "\u2754 Grad year unknown \u2014 full description unavailable",
+      "graduation_status": "unknown",
+      "id": "16dc7eb93500aa9ee329c737c74f4d38d27446e7f659c60289b0fca943b5f5ad",
+      "locations": [
+        "Yarmouth, ME",
+        "Orono, ME",
+        "Falmouth, ME"
+      ],
+      "posted_at": "2026-09-21",
+      "priority": 11,
+      "priority_program": false,
+      "source": "simplify",
+      "title": "Software Development Intern - Summer 2027",
+      "url": "https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false"
     },
     {
       "company": "Tyler Technologies",
@@ -37282,9 +37254,9 @@
       "url": "https://zotecpartners.applytojob.com/apply/kZD502wRCY"
     }
   ],
-  "last_checked": "2026-12-28T01:14:45.325307+00:00",
+  "last_checked": "2026-12-28T08:18:37.213011+00:00",
   "profile": "UCSD freshman \u00b7 CS \u00b7 Summer 2027 \u00b7 US",
-  "source_failures": 6,
+  "source_failures": 9,
   "sources_checked": 104,
   "version": 1
 }
