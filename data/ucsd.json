@@ -7054,6 +7054,7 @@
           "bachelor's"
         ],
         "locations": [
+          "boston",
           "boston, ma"
         ],
         "requirements": [],
@@ -7062,8 +7063,8 @@
         ],
         "title": "software engineer intern"
       },
-      "fingerprint": "537bf968139523d33edbdc4b577a2f36bd6a47cbcf2ac3e67ccb785ba0fb7627",
-      "revision": 52
+      "fingerprint": "b7ccaaa7202416c3b7b4a5c6a04960c979e259b669b8e0521dd85396ebf7bbf5",
+      "revision": 53
     },
     "url:https://artofproblemsolving.com/careers/job/8199296003?gh_jid=8199296003": {
       "eligible": true,
@@ -9978,9 +9979,20 @@
       "revision": 1
     },
     "url:https://bah.wd1.myworkdayjobs.com/bah_jobs/job/mclean-va/university--2027-summer-games-software-developer-intern---mclean--va_r0255033": {
-      "eligible": false,
-      "fingerprint": "f26d6af77bb0ffb13270507e4b52fb5ea9849ee92508311b7d813a17affb7abc",
-      "revision": 1
+      "eligible": true,
+      "evidence": {
+        "category": "",
+        "company": "booz allen",
+        "degrees": [],
+        "locations": [
+          "mclean, va"
+        ],
+        "requirements": [],
+        "terms": [],
+        "title": "university - 2027 summer games software developer intern - mclean - va"
+      },
+      "fingerprint": "636ac0e91167d9719e2d9cc4b0ad815f0fb3240d982c1dd26ee70abda2b7cfb2",
+      "revision": 2
     },
     "url:https://bah.wd1.myworkdayjobs.com/bah_jobs/job/mclean-va/university--2027-summer-games-software-developer-intern_r0248029": {
       "eligible": true,
@@ -26047,7 +26059,6 @@
           "bachelor's"
         ],
         "locations": [
-          "atlanta",
           "atlanta, ga"
         ],
         "requirements": [],
@@ -26056,8 +26067,8 @@
         ],
         "title": "software intern"
       },
-      "fingerprint": "cfc9177c64634c08d666b8baf9896286dc9be0de455f3223d61430610e8d4e0f",
-      "revision": 30
+      "fingerprint": "9f5ebafc52d79cb5fcab953748aa33fae83aa53b6425a9b5c0a13fbf21f70f35",
+      "revision": 31
     },
     "url:https://ciena.wd5.myworkdayjobs.com/careers/job/atlanta/wavelogic-software-intern-spring-2027_r031692": {
       "eligible": false,
@@ -26121,8 +26132,8 @@
     },
     "url:https://ciena.wd5.myworkdayjobs.com/careers/job/uk--edinburgh---19a-canning-st/software-engineering-internship--summer-2027-_r032286": {
       "eligible": false,
-      "fingerprint": "4b89a6dca279c1b5e5ece06189db6fd57a029111ee417d38cafe899340a24e71",
-      "revision": 20
+      "fingerprint": "0087083c7e6fed59a41896cc645606ea35dd7062671148b743b35f6f64205827",
+      "revision": 21
     },
     "url:https://cigna.wd5.myworkdayjobs.com/cignacareers/job/bloomfield-ct/business-analytics-intern_26012472": {
       "eligible": true,
@@ -32088,6 +32099,266 @@
         "title": "ai development and testing intern"
       },
       "fingerprint": "dc1e8eab5854b2d4fb81710cfe439d250e284750559401912dfbf1018800315e",
+      "revision": 1
+    },
+    "url:https://elxb.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx/job/2382": {
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "dc water",
+        "degrees": [
+          "bachelor's"
+        ],
+        "locations": [
+          "washington, dc"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "summer intern - operations asset management"
+      },
+      "fingerprint": "e839dd3b3d0255d3ace4770eb5be910554d27e2da2833ec8369b30d3913f343e",
+      "revision": 1
+    },
+    "url:https://elxb.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx/job/2384": {
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "dc water",
+        "degrees": [
+          "bachelor's"
+        ],
+        "locations": [
+          "washington, dc"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "summer intern - lfdc inventory data"
+      },
+      "fingerprint": "a0bb96f478ff5d9cf5ad7e46d1d13ce7969c403aa06a53c63cffcaf06fdf0b3e",
+      "revision": 1
+    },
+    "url:https://elxb.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx/job/2390": {
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "dc water",
+        "degrees": [
+          "bachelor's"
+        ],
+        "locations": [
+          "washington, dc"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "summer intern - it-data and analytics"
+      },
+      "fingerprint": "66d5ae50ce12a5b0d4d141ec646241f5e1eb5818f7f10745a8dd52832493ea38",
+      "revision": 1
+    },
+    "url:https://elxb.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx/job/2392": {
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "dc water",
+        "degrees": [
+          "bachelor's",
+          "master's"
+        ],
+        "locations": [
+          "washington, dc"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "summer intern - innovation"
+      },
+      "fingerprint": "b13ff4a458ba2060277e673567a798742ef182b01af0d8ae58f37efa8aa24af3",
+      "revision": 1
+    },
+    "url:https://elxb.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx/job/2394": {
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "dc water",
+        "degrees": [],
+        "locations": [
+          "washington, dc"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "gis intern - gis"
+      },
+      "fingerprint": "6d769df2ee312f064873ae2484f6aec36d2c4a0703a4a68e468a24514dad25ab",
+      "revision": 1
+    },
+    "url:https://elxb.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx/job/2396": {
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "dc water",
+        "degrees": [
+          "bachelor's"
+        ],
+        "locations": [
+          "washington, dc"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "facilities asset data analytics intern"
+      },
+      "fingerprint": "ae471df699d89f9e31661be23db0a1e7794e0da9df68fc4898eb6736cfd526d7",
+      "revision": 1
+    },
+    "url:https://elxb.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx/job/2399": {
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "dc water",
+        "degrees": [
+          "bachelor's"
+        ],
+        "locations": [
+          "washington, dc"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "engineering and technical services planning intern - multiple teams"
+      },
+      "fingerprint": "f0ed725223fb14d2830ab1fac976e17361b06b650486397bdb32e2cd29b2d08e",
+      "revision": 1
+    },
+    "url:https://elxb.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx/job/2402": {
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "dc water",
+        "degrees": [
+          "bachelor's"
+        ],
+        "locations": [
+          "washington, dc"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "summer intern - pumping data analytics"
+      },
+      "fingerprint": "e091dcc1cf2fe1cf28b1f4f50ea8c099092b176f93a9135ad4cad94d26a49c2b",
+      "revision": 1
+    },
+    "url:https://elxb.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx/job/2404": {
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "dc water",
+        "degrees": [
+          "bachelor's"
+        ],
+        "locations": [
+          "washington, dc"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "water infrastructure intern"
+      },
+      "fingerprint": "94adfdbc77e8fdb1c41aecd1240aa801123052aac6b25d585d45b9fcd1046a60",
+      "revision": 1
+    },
+    "url:https://elxb.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx/job/2405": {
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "dc water",
+        "degrees": [
+          "bachelor's",
+          "master's"
+        ],
+        "locations": [
+          "washington, dc"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "water infrastructure intern - water infrastructure"
+      },
+      "fingerprint": "7999f11205be7976f994784c0a79e74c4f9d7144cb24b33e1a6915d546d49131",
+      "revision": 1
+    },
+    "url:https://elxb.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx/job/2406": {
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "dc water",
+        "degrees": [
+          "bachelor's",
+          "master's"
+        ],
+        "locations": [
+          "washington, dc"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "water infrastructure intern"
+      },
+      "fingerprint": "a7da14d8e3514379f8b240a41fed9b76620b217e5e9aa58ed5b6682f872627c7",
+      "revision": 1
+    },
+    "url:https://elxb.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx/job/2407": {
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "dc water",
+        "degrees": [
+          "bachelor's",
+          "master's"
+        ],
+        "locations": [
+          "washington, dc"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "water infrastructure intern"
+      },
+      "fingerprint": "a7da14d8e3514379f8b240a41fed9b76620b217e5e9aa58ed5b6682f872627c7",
+      "revision": 1
+    },
+    "url:https://elxb.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx/job/2412": {
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "dc water",
+        "degrees": [],
+        "locations": [
+          "washington, dc"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "summer intern project management information systems analyst"
+      },
+      "fingerprint": "1329d43ff30f7e2c3100aedbcbee7051c90ff25f8c31b4dd4aec09c8e0471196",
       "revision": 1
     },
     "url:https://emcins.wd5.myworkdayjobs.com/emc_careers/job/iowa---work-from-home/claims-intern---worker-s-compensation_r6548-1": {
@@ -75132,8 +75403,8 @@
     },
     "url:https://jobs.smartrecruiters.com/boschgroup/744000161339309": {
       "eligible": false,
-      "fingerprint": "888046868e2591401a1d87e86054db5907ea650b69b83f32ba98c0e8e99e10c6",
-      "revision": 2
+      "fingerprint": "6223e480bf4bae8015f677435a97906e56662b890ad3ae34d1b521640139eac2",
+      "revision": 3
     },
     "url:https://jobs.smartrecruiters.com/boschgroup/744000161793229": {
       "eligible": false,
@@ -75318,27 +75589,9 @@
       "revision": 1
     },
     "url:https://jobs.smartrecruiters.com/boschgroup/744000168532854": {
-      "eligible": true,
-      "evidence": {
-        "category": "software",
-        "company": "bosch home comfort",
-        "degrees": [
-          "bachelor's",
-          "master's"
-        ],
-        "locations": [
-          "sunnyvale, ca",
-          "sunnyvale, ca, united states"
-        ],
-        "requirements": [],
-        "terms": [
-          "n/a",
-          "summer 2027"
-        ],
-        "title": "software engineer intern - agentic ai platform"
-      },
-      "fingerprint": "cf82df2e01fae17d6f2e7864ee027fb58d8b91fbe4e85abe51ad642db4c71e8f",
-      "revision": 1
+      "eligible": false,
+      "fingerprint": "3e6c682f75a9b0e7d49f1fa86fe2af5fb43f7c5f3751f759424ee8c299a00259",
+      "revision": 2
     },
     "url:https://jobs.smartrecruiters.com/boschgroup/744000168532854-software-engineering-intern-agentic-ai-platform?oga=true": {
       "eligible": false,
@@ -90780,8 +91033,7 @@
           "phd"
         ],
         "locations": [
-          "santa clara, ca",
-          "us, ca, santa clara"
+          "santa clara, ca"
         ],
         "requirements": [],
         "terms": [
@@ -90789,8 +91041,8 @@
         ],
         "title": "autonomous vehicles and robotics intern"
       },
-      "fingerprint": "8fccb17ffe22f237259c975c402c4821dfa718be54ee3916887cbd92710c8ea7",
-      "revision": 35
+      "fingerprint": "4a1e1e8798e53d30299ea90916d479b67b6beb24de7959307aea18b892011e16",
+      "revision": 36
     },
     "url:https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-santa-clara/nvidia-2027-internships--computer-architecture_jr2023489": {
       "eligible": true,
@@ -90825,8 +91077,7 @@
           "phd"
         ],
         "locations": [
-          "santa clara, ca",
-          "us, ca, santa clara"
+          "santa clara, ca"
         ],
         "requirements": [],
         "terms": [
@@ -90834,13 +91085,13 @@
         ],
         "title": "deep learning computer architecture intern"
       },
-      "fingerprint": "19ddc534ba6c591699e61c28e4ac0f36d56f30d8ba7c066679a703898edd0e23",
-      "revision": 43
+      "fingerprint": "8400d639ec1580c35c008e40f374818983a0d235147e4bc99f1cb9ebd4bb7d21",
+      "revision": 44
     },
     "url:https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-santa-clara/nvidia-2027-internships--deep-learning_jr2023497-1": {
       "eligible": false,
-      "fingerprint": "2e130a5f2868de76bac5cc0b2014e17423cca8877d592cd66ad19bbf812cddb2",
-      "revision": 41
+      "fingerprint": "9399de29e1069a4982e2865aecb980bfa8fe1de46195e24a13fa38cdfe4cf167",
+      "revision": 42
     },
     "url:https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-santa-clara/nvidia-2027-internships--software-engineering_jr2023495": {
       "eligible": true,
@@ -90854,8 +91105,7 @@
         ],
         "locations": [
           "canada",
-          "santa clara, ca",
-          "us, ca, santa clara"
+          "santa clara, ca"
         ],
         "requirements": [],
         "terms": [
@@ -90863,13 +91113,13 @@
         ],
         "title": "software engineering intern"
       },
-      "fingerprint": "11559cba0989c3fdad9fec0d533976dd1eb3774cded59f4a53023fc637303123",
-      "revision": 44
+      "fingerprint": "08b7f10b1959656b88bfc09ddd927266fc46735ec94e85f59870e0b66d9fe933",
+      "revision": 45
     },
     "url:https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-santa-clara/nvidia-2027-internships--systems-software-engineering_jr2023492": {
       "eligible": false,
-      "fingerprint": "3bf512e1a45b0e32930183181eeb6f72a2b5c2eb6c003867fa1dde5c13798744",
-      "revision": 46
+      "fingerprint": "841e11a31695de396332da0d8756a2d660b0a6387a30ee0feaee132d86923242",
+      "revision": 47
     },
     "url:https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-santa-clara/nvidia-spring-2027-internships--developer-and-performance-technology_jr2023499": {
       "eligible": false,
@@ -90898,8 +91148,8 @@
     },
     "url:https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-santa-clara/phd-research-intern--autonomous-systems-and-physical-ai-research---2027_jr2024171": {
       "eligible": false,
-      "fingerprint": "b8326cfe9f9a3fac961ba15628d7954c6942be30225296dda996156917a953cc",
-      "revision": 1
+      "fingerprint": "6494c1cbe3d65ba67d313fa940ac92fe05570b7752fea988d6ac471e85b9563e",
+      "revision": 2
     },
     "url:https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-santa-clara/phd-research-intern--cross-disciplinary-vision-science---summer-2027_jr2026499": {
       "eligible": false,
@@ -90923,13 +91173,13 @@
     },
     "url:https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-santa-clara/phd-research-intern--generative-ai---2026_jr2016035": {
       "eligible": false,
-      "fingerprint": "29bd436b1c572fd8c84d0a6bc0bc6091eaf61e24247872d86cbf91801993da65",
-      "revision": 44
+      "fingerprint": "59b7a470a8f5d3ea85e51304f1edda5ad03bd15d38a704cae666e118ef67aafa",
+      "revision": 45
     },
     "url:https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-santa-clara/phd-research-intern--generative-ai-for-physical-ai---2027_jr2025025": {
       "eligible": false,
-      "fingerprint": "6120e63fa16ee1f4d5fd4163911dcd77731482279ded2879f510c848fa6f91f7",
-      "revision": 1
+      "fingerprint": "387b1223533d36fbd27859c3f2a3de5485e382b165049e091140de0a7ed4ee51",
+      "revision": 2
     },
     "url:https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-santa-clara/phd-research-intern--learning-embodied-skills-from-human-data---2027_jr2025405": {
       "eligible": false,
@@ -105204,6 +105454,11 @@
       "fingerprint": "c6fea7bbd815f8d63f1aab6dd5b2e0e0d0d6a2ae4c261740bae102f26274e71e",
       "revision": 0
     },
+    "url:https://symbotic.wd504.myworkdayjobs.com/symbotic/job/usa-wilmington--ma---hq/software-engineer_r7963": {
+      "eligible": false,
+      "fingerprint": "52ff08cdc15341ada39f7b58a45b120034a845f5cc3c2aeb9bea7e8447302197",
+      "revision": 1
+    },
     "url:https://symphony.com/company/apply?gh_jid=8121113": {
       "eligible": false,
       "fingerprint": "89c5a52ee6ec05787f381976bb2b20fc16ddbbdbe720020254bb52b0da3bdf28",
@@ -105221,7 +105476,6 @@
         "company": "synchrony financial",
         "degrees": [],
         "locations": [
-          "stamford hub",
           "stamford, ct"
         ],
         "requirements": [],
@@ -105230,8 +105484,8 @@
         ],
         "title": "digital technology center intern"
       },
-      "fingerprint": "85f14041819ca0046206273cf3c854da7a31be5df3a8f5726ab52139b0c923a2",
-      "revision": 28
+      "fingerprint": "e143bd7af4cbdd72a65e28d25048daea4ee900df1e286e5a591118b8e2679626",
+      "revision": 29
     },
     "url:https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/greenville-sc/ai-pioneer-internship-program---summer-2027_r59324": {
       "eligible": true,
@@ -122975,7 +123229,7 @@
     "https://go.vansh.nyc/hp": "https://jobs.ashbyhq.com/tracelabs/dec74a24-a2d5-46d2-b5b9-e7a4e3f29525/application?embed=true"
   },
   "pending": [],
-  "scan_sequence": 546,
+  "scan_sequence": 547,
   "short_baseline": [
     "https://go.vansh.nyc/8j"
   ],
