@@ -7329,8 +7329,8 @@
     },
     "url:https://asml.wd3.myworkdayjobs.com/asmlext1/job/san-diego-ca-usa/internship-euv-software-engineer_j-00359439": {
       "eligible": false,
-      "fingerprint": "ec7e061236414b45eadc6d38c5f4be66ed4c27c8f8387c0fa03bcf3b410e72a7",
-      "revision": 1
+      "fingerprint": "4946183fd15fb52332395deebac247396448ae27e7713c49f685fa4cefe9053d",
+      "revision": 2
     },
     "url:https://asml.wd3.myworkdayjobs.com/asmlext1/job/san-diego-ca-usa/internship-operational-efficiency-engineer_j-00358669": {
       "eligible": true,
@@ -46420,22 +46420,21 @@
       "eligible": true,
       "evidence": {
         "category": "ai/ml/data",
-        "company": "hp inc.",
+        "company": "hewlett packard (hp)",
         "degrees": [
           "bachelor's"
         ],
         "locations": [
-          "san francisco, ca",
-          "sf"
+          "san francisco, ca"
         ],
         "requirements": [],
         "terms": [
           "summer 2027"
         ],
-        "title": "software engineer intern - aiml platform - hp iq"
+        "title": "software engineering intern, aiml platform"
       },
-      "fingerprint": "6da0a879a32cd3ff5728a57b3497bfd85f0ddfa7c1a28e99f2595e7ec91159f0",
-      "revision": 2
+      "fingerprint": "82a75be0c231a336bc2f7e9ba5dbc7c87a5cf7ea5e465849c9b278f9b31b44cd",
+      "revision": 3
     },
     "url:https://hp.wd5.myworkdayjobs.com/externalcareersite/job/san-francisco-california-united-states-of-america/software-engineering-intern--connectivity---hp-iq_uni4812-1": {
       "eligible": true,
@@ -46470,23 +46469,22 @@
       "eligible": true,
       "evidence": {
         "category": "software",
-        "company": "hp inc.",
+        "company": "hewlett packard (hp)",
         "degrees": [
           "bachelor's",
           "master's"
         ],
         "locations": [
-          "san francisco, ca",
-          "sf"
+          "san francisco, ca"
         ],
         "requirements": [],
         "terms": [
           "summer 2027"
         ],
-        "title": "software engineer intern - product & developer productivity"
+        "title": "software engineering intern, product & developer productivity"
       },
-      "fingerprint": "01667bc7029a1dc8c820aa386e65952770dfe83c58ae37e16dbf992475f49da2",
-      "revision": 2
+      "fingerprint": "e5ea62c1a5e76ac2bd9a68d03b50beac6c75020d1e1ed9bc3e7466ab8256296b",
+      "revision": 3
     },
     "url:https://hp.wd5.myworkdayjobs.com/externalcareersite/job/san-francisco-california-united-states-of-america/software-systems-intern_uni4801-1": {
       "eligible": false,
@@ -46615,22 +46613,21 @@
       "eligible": true,
       "evidence": {
         "category": "ai/ml/data",
-        "company": "hp inc.",
+        "company": "hp",
         "degrees": [
           "bachelor's"
         ],
         "locations": [
-          "san francisco, ca",
-          "sf"
+          "san francisco, ca"
         ],
         "requirements": [],
         "terms": [
           "summer 2027"
         ],
-        "title": "software engineer intern - aiml platform - hp iq"
+        "title": "software engineering intern - aiml platform - hp iq"
       },
-      "fingerprint": "6da0a879a32cd3ff5728a57b3497bfd85f0ddfa7c1a28e99f2595e7ec91159f0",
-      "revision": 6
+      "fingerprint": "49ef7f16cd5714538184401fd3682526e5b6d115db1efc948001f86481785be4",
+      "revision": 7
     },
     "url:https://hp.wd5.myworkdayjobs.com/exteu-ac-careersite/job/san-francisco-california-united-states-of-america/software-engineering-intern--connectivity---hp-iq_uni4812": {
       "eligible": false,
@@ -46664,23 +46661,22 @@
       "eligible": true,
       "evidence": {
         "category": "software",
-        "company": "hp inc.",
+        "company": "hp",
         "degrees": [
           "bachelor's",
           "master's"
         ],
         "locations": [
-          "san francisco, ca",
-          "sf"
+          "san francisco, ca"
         ],
         "requirements": [],
         "terms": [
           "summer 2027"
         ],
-        "title": "software engineer intern - product & developer productivity"
+        "title": "software engineering intern - product & developer productivity - hp iq"
       },
-      "fingerprint": "01667bc7029a1dc8c820aa386e65952770dfe83c58ae37e16dbf992475f49da2",
-      "revision": 6
+      "fingerprint": "5f830c93e348aeb994c1357636332021a8e479029aeada3687c9208cf6e676fa",
+      "revision": 7
     },
     "url:https://hp.wd5.myworkdayjobs.com/exteu-ac-careersite/job/san-francisco-california-united-states-of-america/software-systems-intern_uni4801": {
       "eligible": false,
@@ -68534,6 +68530,26 @@
       "fingerprint": "9db5ebb84ad1022c184c248ec3478872dc121a1954c6a6bd8a2ac270328f2229",
       "revision": 1
     },
+    "url:https://jobs.dayforcehcm.com/en-us/shamrocktc/candidateportal/jobs/4664": {
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "shamrock trading",
+        "degrees": [
+          "bachelor's"
+        ],
+        "locations": [
+          "overland park, ks"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "analytics engineer intern"
+      },
+      "fingerprint": "d2746f714edddea16bf4c06e084e3596d71f8a2d061c6e28037eda22ef63a87d",
+      "revision": 1
+    },
     "url:https://jobs.dayforcehcm.com/en-us/twentysixd/esacareersite/jobs/10780": {
       "eligible": true,
       "evidence": {
@@ -78770,6 +78786,11 @@
       "fingerprint": "175245e1889950c3f2bf38c7b0d41cd07ae4cb96a409525ca214840e2d0c4c86",
       "revision": 1
     },
+    "url:https://jobs.ubs.com/tgnewui/search/home/homewithpreload?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355773": {
+      "eligible": false,
+      "fingerprint": "497b8d0c1b20c9df8da418694b61e71b7c70f5e03a2c64e41bbfde0038b53c54",
+      "revision": 1
+    },
     "url:https://jobs.uhsinc.com/jobs/367247?icims=1": {
       "eligible": true,
       "evidence": {
@@ -79088,6 +79109,27 @@
         "title": "student data science and engineering intern - data science and engineering"
       },
       "fingerprint": "78693e42645b1e409c374cd633a346d0da61881e9b22816668884fc165ce89db",
+      "revision": 1
+    },
+    "url:https://join.cnh.com/job/oak-brook-firmware-software-intern-il-60521/1375614455?ats=successfactors": {
+      "eligible": true,
+      "evidence": {
+        "category": "hardware",
+        "company": "cnh industrial",
+        "degrees": [
+          "bachelor's",
+          "master's"
+        ],
+        "locations": [
+          "oak brook, il"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "firmware software intern"
+      },
+      "fingerprint": "c7b4ae44888e73f1ca2991a5be8e16e942fc718847bb8600482ab590fde22f87",
       "revision": 1
     },
     "url:https://joinbytedance.com/search/7600201731980675333": {
@@ -110063,6 +110105,7 @@
         ],
         "locations": [
           "remote",
+          "remote in usa",
           "united states"
         ],
         "requirements": [],
@@ -110071,8 +110114,8 @@
         ],
         "title": "data engineer intern"
       },
-      "fingerprint": "9b2ab1b68d672c7248f0735949ba2952baafd19d5a22bbb7cca518c22584e0ce",
-      "revision": 2
+      "fingerprint": "afc4bc4534846afb146d307b601ba095d146903e5497546a38bc2c3c6a44c90c",
+      "revision": 3
     },
     "url:https://uottawa.wd3.myworkdayjobs.com/uottawa_external_career_site/job/ottawa-on/assistant-e--au-dveloppement-d-outils-pdagogiques-interactifs-et-d-ia_jr41657": {
       "eligible": false,
@@ -117089,8 +117132,8 @@
     },
     "url:https://www.samsara.com/company/careers/roles/8082093?gh_jid=8082093": {
       "eligible": false,
-      "fingerprint": "d2711337b8762fa7d1fd1eec12927b879f8cabe6912ff3c4a1debcf3935bfb5e",
-      "revision": 3
+      "fingerprint": "e303a21aee0ebe12688375ae48451e040c853780ce9b9eaf4d009e2cb28372cd",
+      "revision": 4
     },
     "url:https://www.samsara.com/company/careers/roles/8226602?gh_jid=8226602": {
       "eligible": false,
@@ -121055,6 +121098,8 @@
     "https://go.vansh.nyc/2dI": 549,
     "https://go.vansh.nyc/2dL": 550,
     "https://go.vansh.nyc/2dM": 550,
+    "https://go.vansh.nyc/2dP": 551,
+    "https://go.vansh.nyc/2dQ": 551,
     "https://go.vansh.nyc/2df": 548,
     "https://go.vansh.nyc/2dm": 549,
     "https://go.vansh.nyc/2do": 549,
@@ -123452,6 +123497,8 @@
     "https://go.vansh.nyc/2dI": "https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Engineering-Intern---AI-Enablement_145846",
     "https://go.vansh.nyc/2dL": "https://nuro.ai/careersitem?gh_jid=8470421",
     "https://go.vansh.nyc/2dM": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Legal-Operations-Intern--BS-BA---Summer-2027_2605582",
+    "https://go.vansh.nyc/2dP": "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530",
+    "https://go.vansh.nyc/2dQ": "https://join.cnh.com/job/Oak-Brook-Firmware-Software-Intern-IL-60521/1375614455/?ats=successfactors",
     "https://go.vansh.nyc/2df": "https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Internship---R-D-Software-Development--Hybrid--Boston-_R11359",
     "https://go.vansh.nyc/2dm": "https://careers.genmab.com/global/en/job/R18979",
     "https://go.vansh.nyc/2do": "https://careers.brooksrunning.com/us/en/job/P-100095",
@@ -124114,7 +124161,7 @@
     "https://go.vansh.nyc/hp": "https://jobs.ashbyhq.com/tracelabs/dec74a24-a2d5-46d2-b5b9-e7a4e3f29525/application?embed=true"
   },
   "pending": [],
-  "scan_sequence": 550,
+  "scan_sequence": 551,
   "short_baseline": [
     "https://go.vansh.nyc/8j"
   ],
