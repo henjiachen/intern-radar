@@ -25576,11 +25576,6 @@
       "fingerprint": "23420135ee7ce2d2e0498e6a70f336200aad97926fd1353b893c56d8d7aa1a5a",
       "revision": 0
     },
-    "url:https://cboe.wd1.myworkdayjobs.com/external_career_cboe/job/chicago-il/software-engineer-intern_r-4654": {
-      "eligible": false,
-      "fingerprint": "d6db8d3a810fb631ca9f1c0347a620b1551baf2a2c9dc451945e1b6d00943fec",
-      "revision": 1
-    },
     "url:https://cboe.wd1.myworkdayjobs.com/external_career_cboe/job/kansas-city-mo/data-pipeline-engineer-intern_r-4738": {
       "eligible": false,
       "fingerprint": "9261d3d3aed783fd4e1f1afdbe152c3c8ce8c73455edd7fbfe51e0c072ee68f8",
@@ -28652,7 +28647,6 @@
         "company": "cvs health",
         "degrees": [],
         "locations": [
-          "new york city, ny",
           "new york, ny"
         ],
         "requirements": [],
@@ -28661,8 +28655,8 @@
         ],
         "title": "software engineering intern, data & intelligence"
       },
-      "fingerprint": "20dfa9af80e6ee93e2fa7044f7481dcbda2d66130300e0f76713be7b1e18e012",
-      "revision": 2
+      "fingerprint": "af09e05fa98970270e7f32cee985631fdb542e615e6f55e5ceec1e8cbe640161",
+      "revision": 3
     },
     "url:https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/ny---new-york/innovation---technology-internship--software-engineering--data---intelligence-summer-2027-undergrad_r1081114": {
       "eligible": true,
@@ -29099,7 +29093,8 @@
           "bachelor's"
         ],
         "locations": [
-          "pittsburgh, pa"
+          "pittsburgh, pa",
+          "usa"
         ],
         "requirements": [],
         "terms": [
@@ -29107,8 +29102,8 @@
         ],
         "title": "software engineer intern - corporate internship"
       },
-      "fingerprint": "2f9e036bac2ab01f89195204f6e865d6aacad4e5326c7f58db001f18a5253d16",
-      "revision": 0
+      "fingerprint": "74c14c9db8d361fce145c5aa282400dd9bc44c628e776f5a3cc9b639e06c31f0",
+      "revision": 1
     },
     "url:https://dimensional.wd5.myworkdayjobs.com/dfa_careers/job/austin/internship-in-global-client-group---data-and-tools--undergraduate---master-s-_2026-9003": {
       "eligible": true,
@@ -32326,6 +32321,22 @@
         "title": "clinical analytics intern"
       },
       "fingerprint": "573f08392e643c8c8fc2a658b60e8c62b10b6fda2f889ef48eb8749b7cd5cf82",
+      "revision": 1
+    },
+    "url:https://elhe.fa.us8.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1002/job/2517": {
+      "eligible": true,
+      "evidence": {
+        "category": "",
+        "company": "idaho national laboratory",
+        "degrees": [],
+        "locations": [
+          "idaho falls, id"
+        ],
+        "requirements": [],
+        "terms": [],
+        "title": "embedded software engineering intern - summer 2027"
+      },
+      "fingerprint": "ecbb2662f28d1c0e88726a818c78185292984e810d429c06ffee09d3c2203f16",
       "revision": 1
     },
     "url:https://elhe.fa.us8.oraclecloud.com/hcmui/candidateexperience/en/sites/intern/job/2092": {
@@ -42364,6 +42375,11 @@
       "fingerprint": "3f989a9a431389f020682a822b5b4213969f93bdd9b3d5f69b823fd114c22757",
       "revision": 1
     },
+    "url:https://go.vansh.nyc/2e8": {
+      "eligible": false,
+      "fingerprint": "808f08a12abb41b136524a4a86dfbabe59bdf2eecc11632d44718d18a93bffd2",
+      "revision": 1
+    },
     "url:https://go.vansh.nyc/2k": {
       "eligible": false,
       "fingerprint": "490ea40bbe41f8ff17f87877dd900b6e59e36e9dff437d5d0e4313dc8f93cbcd",
@@ -46744,6 +46760,11 @@
       },
       "fingerprint": "bece62595310c130f540abcab842a8acebcf677590ffbcef69f26563a6fb76a6",
       "revision": 2
+    },
+    "url:https://hp.wd5.myworkdayjobs.com/externalcareersite/job/spring-texas-united-states-of-america/software-product-security-engineer-intern_uni4740-1": {
+      "eligible": false,
+      "fingerprint": "b58a1bb5f32301ecc8cd135aaca45a5a335e2db1ba769a5c5282dd78d25f30a7",
+      "revision": 1
     },
     "url:https://hp.wd5.myworkdayjobs.com/externalcareersite/job/vancouver-washington-united-states-of-america/ai-applied-engineering-intern_uni4670": {
       "eligible": false,
@@ -63190,8 +63211,7 @@
         ],
         "locations": [
           "la",
-          "torrance, ca",
-          "torrance, ca +1"
+          "torrance, ca"
         ],
         "requirements": [],
         "terms": [
@@ -63201,8 +63221,8 @@
         ],
         "title": "software engineer intern"
       },
-      "fingerprint": "a1ae735bc4792cd6507786d493a1ac1f2b7470f9a0cf2c6028ddd7feabb79807",
-      "revision": 1
+      "fingerprint": "d7d93662f433df45a38692308c0c6c334b52756ae4b6116c6cd3661c7db5be32",
+      "revision": 2
     },
     "url:https://jobs.ashbyhq.com/hadrian-automation/f718bcfe-3f5b-4682-a294-697499caf813": {
       "eligible": true,
@@ -66671,8 +66691,8 @@
     },
     "url:https://jobs.ashbyhq.com/the-exploration-company/e23f19f1-b5fa-408a-822c-c6c37631a2fe": {
       "eligible": false,
-      "fingerprint": "b2109063af21c9c686be8036411610857eebb594b26baee0a3bd0186c734add9",
-      "revision": 0
+      "fingerprint": "cd331223bca1bfa095ecc81eb5bbff29682c96dc3a881f55559b28b9bd54e356",
+      "revision": 1
     },
     "url:https://jobs.ashbyhq.com/the-robotics-company/a85ed44f-f321-42fb-ad09-f67f930e6cde": {
       "eligible": false,
@@ -68369,6 +68389,11 @@
     "url:https://jobs.dayforcehcm.com/en-us/archwellhealth/candidateportal/jobs/30583": {
       "eligible": false,
       "fingerprint": "23673f13b9d7f0205bde31c7a528b8770b76aaef47bea57f1d6e67b85924dec4",
+      "revision": 1
+    },
+    "url:https://jobs.dayforcehcm.com/en-us/asburyauto/asburycareersite/jobs/88983": {
+      "eligible": false,
+      "fingerprint": "06c96d90ce435b59a9dbe9dc1d47d88152dfd10419d528f93a15d869534003c4",
       "revision": 1
     },
     "url:https://jobs.dayforcehcm.com/en-us/asrcfh/candidateportal/jobs/31982": {
@@ -77834,6 +77859,11 @@
       "eligible": false,
       "fingerprint": "a5bba117a0c70c1e6f79ac5f19d82adaeeee593169a2dd6117229603b25b016b",
       "revision": 3
+    },
+    "url:https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000160967354-sap-ixp-intern-full-stack-software-engineer?oga=true": {
+      "eligible": false,
+      "fingerprint": "f38432825604120314553d4a2a1192e3a443f1770af52311cea6a209d2e5c59c",
+      "revision": 1
     },
     "url:https://jobs.smartrecruiters.com/servicenow/744000155345689": {
       "eligible": false,
@@ -97119,6 +97149,11 @@
       "fingerprint": "a75101a94b500a536a421c8e48120fadc16d1fd7d8036196b489fcc45bbdd244",
       "revision": 1
     },
+    "url:https://recruiting.paylocity.com/recruiting/jobs/details/456762": {
+      "eligible": false,
+      "fingerprint": "2edb3d751233184c1f45a6402b3d3e1e85f66076efa77fdf01758e84fde20d61",
+      "revision": 1
+    },
     "url:https://recruiting.paylocity.com/recruiting/jobs/details/4572599": {
       "eligible": false,
       "fingerprint": "7104e77f15554483d4ac584b0861fdde235e06d848f4243af371d97f58946c59",
@@ -97613,6 +97648,11 @@
         "title": "consumer insights intern"
       },
       "fingerprint": "ac5a60dae16376109c1162d3e4d16146726a6ce99e7441ab3964145681e436a5",
+      "revision": 1
+    },
+    "url:https://recruiting.paylocity.com/recruiting/jobs/details/4746207": {
+      "eligible": false,
+      "fingerprint": "c7df3129f29c89b58ca145e63b954d7bba22f513051d89b55c157b1899fe7639",
       "revision": 1
     },
     "url:https://recruiting.paylocity.com/recruiting/jobs/details/4746318": {
@@ -98693,6 +98733,22 @@
     "url:https://recruiting2.ultipro.com/boi1001bois/jobboard/d37b562e-1487-4cc9-8cc4-d95be5cacd55/opportunitydetail?opportunityId=d89b2c0c-72f1-4514-be38-7811b328abad": {
       "eligible": false,
       "fingerprint": "d6dce149105bd6491bb0c86eed9ec221c987be5b27902fb33510d784250d53e6",
+      "revision": 1
+    },
+    "url:https://recruiting2.ultipro.com/buc1007bucc/jobboard/7bae581a-2d4c-4084-95b1-d533dea8a3b1/opportunitydetail?opportunityId=19c620b3-f274-464d-a1bd-3ce7bb93a4a1": {
+      "eligible": true,
+      "evidence": {
+        "category": "",
+        "company": "buckle",
+        "degrees": [],
+        "locations": [
+          "kearney, ne"
+        ],
+        "requirements": [],
+        "terms": [],
+        "title": "software engineering internship - summer 2027"
+      },
+      "fingerprint": "16b09abd9afe771599bf32c8487241bd4bb3cb0565c19b04099f24296b23fadb",
       "revision": 1
     },
     "url:https://recruiting2.ultipro.com/cal1001cala/jobboard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/opportunitydetail?opportunityId=63353a2a-47a7-4b97-9015-c34af4213bcf": {
@@ -106485,7 +106541,6 @@
         "company": "synchrony financial",
         "degrees": [],
         "locations": [
-          "stamford hub",
           "stamford, ct"
         ],
         "requirements": [],
@@ -106494,8 +106549,8 @@
         ],
         "title": "digital technology center intern"
       },
-      "fingerprint": "85f14041819ca0046206273cf3c854da7a31be5df3a8f5726ab52139b0c923a2",
-      "revision": 32
+      "fingerprint": "e143bd7af4cbdd72a65e28d25048daea4ee900df1e286e5a591118b8e2679626",
+      "revision": 33
     },
     "url:https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/greenville-sc/ai-pioneer-internship-program---summer-2027_r59324": {
       "eligible": true,
@@ -114224,6 +114279,16 @@
       "fingerprint": "89ea25a881c55442ea7a11ca38e12384cb30a2eb3e725567df388a05322d26a2",
       "revision": 1
     },
+    "url:https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&jobId=575682": {
+      "eligible": false,
+      "fingerprint": "f09cdcdd22d076ff6bb6031b04c13a5458312b3d9c9c71591e19680518e45a29",
+      "revision": 1
+    },
+    "url:https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&jobId=575683": {
+      "eligible": false,
+      "fingerprint": "ba65af791c39f72809118cf56ac490ea656cb907c9f565773f01a85d2f8649ed",
+      "revision": 1
+    },
     "url:https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&jobId=9207519357554_295&requisitionId=9207519357554_295": {
       "eligible": true,
       "evidence": {
@@ -114488,6 +114553,11 @@
     "url:https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=9201093101124_368&requisitionId=9201093101124_368": {
       "eligible": false,
       "fingerprint": "97454cd07338dfc46121b0bc4018c759d2b12006db9dcb5cbf8adffa1e1132b0",
+      "revision": 1
+    },
+    "url:https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ee890b7a-c9a4-4880-b61b-79abf60f096e&jobId=526642": {
+      "eligible": false,
+      "fingerprint": "39f54566130933f449f8af3a9713dfa7f2885167cb1b553a48020ef13729edc5",
       "revision": 1
     },
     "url:https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=eebd886f-daae-4f3a-8a1b-d9c9a65d9d49&jobId=9207151167384_1&requisitionId=9207151167384_1": {
@@ -124630,7 +124700,7 @@
     "https://go.vansh.nyc/hp": "https://jobs.ashbyhq.com/tracelabs/dec74a24-a2d5-46d2-b5b9-e7a4e3f29525/application?embed=true"
   },
   "pending": [],
-  "scan_sequence": 554,
+  "scan_sequence": 555,
   "short_baseline": [
     "https://go.vansh.nyc/8j"
   ],
