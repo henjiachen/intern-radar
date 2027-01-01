@@ -12921,9 +12921,20 @@
       "revision": 1
     },
     "url:https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src%3D&gh_jid=8417735": {
-      "eligible": false,
-      "fingerprint": "d59c6d4790b529ecc09078ba64ae30b10ca214b19a77b86b609e146a3a78695d",
-      "revision": 1
+      "eligible": true,
+      "evidence": {
+        "category": "",
+        "company": "robinhood",
+        "degrees": [],
+        "locations": [
+          "menlo park, ca"
+        ],
+        "requirements": [],
+        "terms": [],
+        "title": "software engineering intern - ios - summer 2027"
+      },
+      "fingerprint": "a2cfe29fcedf49247f82afe6f616c89bbf2f0cd78b0c4bfa481d18d3f0ecfef2",
+      "revision": 2
     },
     "url:https://boards.greenhouse.io/spacex/jobs/8621756002": {
       "eligible": false,
@@ -26365,7 +26376,6 @@
           "bachelor's"
         ],
         "locations": [
-          "atlanta",
           "atlanta, ga"
         ],
         "requirements": [],
@@ -26374,8 +26384,8 @@
         ],
         "title": "software intern"
       },
-      "fingerprint": "cfc9177c64634c08d666b8baf9896286dc9be0de455f3223d61430610e8d4e0f",
-      "revision": 34
+      "fingerprint": "9f5ebafc52d79cb5fcab953748aa33fae83aa53b6425a9b5c0a13fbf21f70f35",
+      "revision": 35
     },
     "url:https://ciena.wd5.myworkdayjobs.com/careers/job/atlanta/wavelogic-software-intern-spring-2027_r031692": {
       "eligible": false,
@@ -26439,8 +26449,8 @@
     },
     "url:https://ciena.wd5.myworkdayjobs.com/careers/job/uk--edinburgh---19a-canning-st/software-engineering-internship--summer-2027-_r032286": {
       "eligible": false,
-      "fingerprint": "4b89a6dca279c1b5e5ece06189db6fd57a029111ee417d38cafe899340a24e71",
-      "revision": 24
+      "fingerprint": "0087083c7e6fed59a41896cc645606ea35dd7062671148b743b35f6f64205827",
+      "revision": 25
     },
     "url:https://cigna.wd5.myworkdayjobs.com/cignacareers/job/bloomfield-ct/business-analytics-intern_26012472": {
       "eligible": true,
@@ -64705,8 +64715,8 @@
     },
     "url:https://jobs.ashbyhq.com/regent/1da518a0-9030-48d1-a58c-15d1f88f0eaa": {
       "eligible": false,
-      "fingerprint": "c35e29b0f1e80e5a9f50c11b974dc997b698a75c9901d3afb7fc272075ca5388",
-      "revision": 1
+      "fingerprint": "5489fd258b5a8720b73366942cc29a107b114eff32d449684e1d5b63870b25ff",
+      "revision": 2
     },
     "url:https://jobs.ashbyhq.com/regent/8c76e568-34ce-49d0-ade8-fcc6bdf656cf": {
       "eligible": false,
@@ -84823,9 +84833,25 @@
       "revision": 2
     },
     "url:https://lifetime.wd1.myworkdayjobs.com/lifetime/job/corporate-office/ai-software-engineer---internship_r-178181": {
-      "eligible": false,
-      "fingerprint": "e7fa2fc16777f6c6bb30e15bfe2e3f98a22e7dca44370eaba2026e3155ce4b0f",
-      "revision": 1
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "life time",
+        "degrees": [
+          "bachelor's"
+        ],
+        "locations": [
+          "united states"
+        ],
+        "requirements": [],
+        "terms": [
+          "n/a",
+          "summer 2027"
+        ],
+        "title": "machine learning intern"
+      },
+      "fingerprint": "4be00f01d3a56dccbb6b3b3fdfb48d279cfdb8c3b71d5158c610cae46c223122",
+      "revision": 2
     },
     "url:https://lifetime.wd1.myworkdayjobs.com/lifetime/job/corporate-office/digital-analytics-intern_r-177991": {
       "eligible": false,
@@ -85243,10 +85269,10 @@
         "terms": [
           "summer 2027"
         ],
-        "title": "software engineer intern - space"
+        "title": "software engineer intern, space"
       },
-      "fingerprint": "72d5b8f51911738dabf15451d728722777a9ef37fb50e3851074fc5a8f9ee421",
-      "revision": 1
+      "fingerprint": "63b04129bf8768a251b74597239aba3ca9bb2d147f520dd21a7829680d60e1bb",
+      "revision": 2
     },
     "url:https://lockheedmartin.eightfold.ai/careers/job/996477783263": {
       "eligible": true,
@@ -106374,7 +106400,6 @@
         "company": "synchrony financial",
         "degrees": [],
         "locations": [
-          "stamford hub",
           "stamford, ct"
         ],
         "requirements": [],
@@ -106383,8 +106408,8 @@
         ],
         "title": "digital technology center intern"
       },
-      "fingerprint": "85f14041819ca0046206273cf3c854da7a31be5df3a8f5726ab52139b0c923a2",
-      "revision": 30
+      "fingerprint": "e143bd7af4cbdd72a65e28d25048daea4ee900df1e286e5a591118b8e2679626",
+      "revision": 31
     },
     "url:https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/greenville-sc/ai-pioneer-internship-program---summer-2027_r59324": {
       "eligible": true,
@@ -121381,12 +121406,15 @@
     "https://go.vansh.nyc/2dU": 552,
     "https://go.vansh.nyc/2dV": 552,
     "https://go.vansh.nyc/2dW": 552,
+    "https://go.vansh.nyc/2dY": 553,
+    "https://go.vansh.nyc/2dZ": 553,
     "https://go.vansh.nyc/2df": 548,
     "https://go.vansh.nyc/2dm": 549,
     "https://go.vansh.nyc/2do": 549,
     "https://go.vansh.nyc/2dp": 549,
     "https://go.vansh.nyc/2ds": 549,
     "https://go.vansh.nyc/2dy": 549,
+    "https://go.vansh.nyc/2e1": 553,
     "https://go.vansh.nyc/38": 7,
     "https://go.vansh.nyc/3A": 2,
     "https://go.vansh.nyc/3F": 5,
@@ -123783,12 +123811,15 @@
     "https://go.vansh.nyc/2dU": "https://recruiting.ultipro.com/ida1000/JobBoard/26bbbd4e-7790-a471-7482-a40a1f3f8f25/OpportunityDetail?opportunityId=602951ff-db67-4966-a074-cafd1ec6f76b",
     "https://go.vansh.nyc/2dV": "https://recruiting.ultipro.com/ida1000/JobBoard/26bbbd4e-7790-a471-7482-a40a1f3f8f25/OpportunityDetail?opportunityId=b195a139-b611-4674-8005-f858619dc686",
     "https://go.vansh.nyc/2dW": "https://overwatchimaging.bamboohr.com/careers/102",
+    "https://go.vansh.nyc/2dY": "https://lifetime.wd1.myworkdayjobs.com/lifetime/job/Corporate-Office/AI-Software-Engineer---Internship_R-178181",
+    "https://go.vansh.nyc/2dZ": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Software-Engineer-Intern--Power-Electronics-_J2470637",
     "https://go.vansh.nyc/2df": "https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Internship---R-D-Software-Development--Hybrid--Boston-_R11359",
     "https://go.vansh.nyc/2dm": "https://careers.genmab.com/global/en/job/R18979",
     "https://go.vansh.nyc/2do": "https://careers.brooksrunning.com/us/en/job/P-100095",
     "https://go.vansh.nyc/2dp": "https://careers.brooksrunning.com/us/en/job/P-100099",
     "https://go.vansh.nyc/2ds": "https://jobs.lever.co/woven-by-toyota/8a2a89e6-21ea-48ae-b62e-fec680b8aedd",
     "https://go.vansh.nyc/2dy": "https://careers.quality-ai.com/job/Santa-Clara-Internship-%C2%A0Software-Development-Intern-CA-95054/62740044/?ats=successfactors",
+    "https://go.vansh.nyc/2e1": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Melbourne-FL/Software-Quality-Assurance-Engineering-Intern_9586",
     "https://go.vansh.nyc/38": "https://tower-research.com/open-positions/?gh_jid=8044334",
     "https://go.vansh.nyc/3A": "https://akunacapital.com/careers/job/8018856/?gh_jid=8018856",
     "https://go.vansh.nyc/3F": "https://www.hudsonrivertrading.com/hrt-job/software-engineering-internship-c-or-python-summer-2027/?gh_src=",
@@ -124445,7 +124476,7 @@
     "https://go.vansh.nyc/hp": "https://jobs.ashbyhq.com/tracelabs/dec74a24-a2d5-46d2-b5b9-e7a4e3f29525/application?embed=true"
   },
   "pending": [],
-  "scan_sequence": 552,
+  "scan_sequence": 553,
   "short_baseline": [
     "https://go.vansh.nyc/8j"
   ],
