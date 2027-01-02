@@ -26373,6 +26373,7 @@
           "bachelor's"
         ],
         "locations": [
+          "atlanta",
           "atlanta, ga"
         ],
         "requirements": [],
@@ -26381,8 +26382,8 @@
         ],
         "title": "software intern"
       },
-      "fingerprint": "9f5ebafc52d79cb5fcab953748aa33fae83aa53b6425a9b5c0a13fbf21f70f35",
-      "revision": 35
+      "fingerprint": "cfc9177c64634c08d666b8baf9896286dc9be0de455f3223d61430610e8d4e0f",
+      "revision": 36
     },
     "url:https://ciena.wd5.myworkdayjobs.com/careers/job/atlanta/wavelogic-software-intern-spring-2027_r031692": {
       "eligible": false,
@@ -26446,8 +26447,8 @@
     },
     "url:https://ciena.wd5.myworkdayjobs.com/careers/job/uk--edinburgh---19a-canning-st/software-engineering-internship--summer-2027-_r032286": {
       "eligible": false,
-      "fingerprint": "0087083c7e6fed59a41896cc645606ea35dd7062671148b743b35f6f64205827",
-      "revision": 25
+      "fingerprint": "4b89a6dca279c1b5e5ece06189db6fd57a029111ee417d38cafe899340a24e71",
+      "revision": 26
     },
     "url:https://cigna.wd5.myworkdayjobs.com/cignacareers/job/bloomfield-ct/business-analytics-intern_26012472": {
       "eligible": true,
@@ -42380,6 +42381,11 @@
       "fingerprint": "808f08a12abb41b136524a4a86dfbabe59bdf2eecc11632d44718d18a93bffd2",
       "revision": 1
     },
+    "url:https://go.vansh.nyc/2ec": {
+      "eligible": false,
+      "fingerprint": "2f03a9d64c2c6c9772a3f89506746b93e4a5fcd5867c330b67193d8d1d714686",
+      "revision": 1
+    },
     "url:https://go.vansh.nyc/2k": {
       "eligible": false,
       "fingerprint": "490ea40bbe41f8ff17f87877dd900b6e59e36e9dff437d5d0e4313dc8f93cbcd",
@@ -44043,6 +44049,26 @@
       "eligible": false,
       "fingerprint": "fe30732ee84f64d1328f4dd6a6d1672aeeeea284cbc61d37e9a6da83fae2e612",
       "revision": 0
+    },
+    "url:https://greenheckgroup.myworkdayjobs.com/external/job/schofield-wi/data-analyst-co-op_jr104734-1": {
+      "eligible": true,
+      "evidence": {
+        "category": "ai/ml/data",
+        "company": "greenheck group",
+        "degrees": [
+          "bachelor's"
+        ],
+        "locations": [
+          "schofield, wi"
+        ],
+        "requirements": [],
+        "terms": [
+          "summer 2027"
+        ],
+        "title": "data analyst co-op"
+      },
+      "fingerprint": "f0c11e95e4304944585ed9822875a696e04cc6385f848bb6ba0bc84db0158a0f",
+      "revision": 1
     },
     "url:https://greenheckgroup.wd5.myworkdayjobs.com/external/job/schofield-wi/application-developer-co-op_jr104721": {
       "eligible": true,
@@ -72261,6 +72287,11 @@
       },
       "fingerprint": "d32193fd8dfe04b3dffcaef408009a041142269397546cf907a19edf691b3a56",
       "revision": 3
+    },
+    "url:https://jobs.lever.co/clovirtualfashion/1e8133b5-68e8-422e-b9b2-696d29f24731": {
+      "eligible": false,
+      "fingerprint": "1dc3b08cb6a5fb9ab954d9095e67925bb5a6ef1e135416779c2705cf6576ec5e",
+      "revision": 1
     },
     "url:https://jobs.lever.co/clovirtualfashion/e36ab33d-d2d3-4a97-aaca-d7f7441a35d4": {
       "eligible": false,
@@ -106541,6 +106572,7 @@
         "company": "synchrony financial",
         "degrees": [],
         "locations": [
+          "stamford hub",
           "stamford, ct"
         ],
         "requirements": [],
@@ -106549,8 +106581,8 @@
         ],
         "title": "digital technology center intern"
       },
-      "fingerprint": "e143bd7af4cbdd72a65e28d25048daea4ee900df1e286e5a591118b8e2679626",
-      "revision": 33
+      "fingerprint": "85f14041819ca0046206273cf3c854da7a31be5df3a8f5726ab52139b0c923a2",
+      "revision": 34
     },
     "url:https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/greenville-sc/ai-pioneer-internship-program---summer-2027_r59324": {
       "eligible": true,
@@ -110539,7 +110571,6 @@
         ],
         "locations": [
           "remote",
-          "remote in usa",
           "united states"
         ],
         "requirements": [],
@@ -110548,8 +110579,8 @@
         ],
         "title": "data engineer intern"
       },
-      "fingerprint": "afc4bc4534846afb146d307b601ba095d146903e5497546a38bc2c3c6a44c90c",
-      "revision": 3
+      "fingerprint": "9b2ab1b68d672c7248f0735949ba2952baafd19d5a22bbb7cca518c22584e0ce",
+      "revision": 4
     },
     "url:https://uottawa.wd3.myworkdayjobs.com/uottawa_external_career_site/job/ottawa-on/assistant-e--au-dveloppement-d-outils-pdagogiques-interactifs-et-d-ia_jr41657": {
       "eligible": false,
@@ -113452,6 +113483,11 @@
         "title": "machine learning engineering intern"
       },
       "fingerprint": "6347e1984e82b7342ec5aa075ad1bc6425b8d8711115d35333dd9f7489c000f1",
+      "revision": 1
+    },
+    "url:https://wingswept.bamboohr.com/careers/10": {
+      "eligible": false,
+      "fingerprint": "f48abf6b8dde20fa43384e97f1d6ea58eb1eabcb937078f8c1192064a05b0f51",
       "revision": 1
     },
     "url:https://withum.wd108.myworkdayjobs.com/cr_career_site/job/whippany/technology-innovation-summer-internship-2027_jr-100748": {
@@ -124700,7 +124736,7 @@
     "https://go.vansh.nyc/hp": "https://jobs.ashbyhq.com/tracelabs/dec74a24-a2d5-46d2-b5b9-e7a4e3f29525/application?embed=true"
   },
   "pending": [],
-  "scan_sequence": 555,
+  "scan_sequence": 556,
   "short_baseline": [
     "https://go.vansh.nyc/8j"
   ],
